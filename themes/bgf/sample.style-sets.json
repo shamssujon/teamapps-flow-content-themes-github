@@ -50,9 +50,6 @@
           "type": "SECTION",
           "contentNodeId": 11,
           "style": "default",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -131,9 +128,6 @@
           "type": "SECTION",
           "contentNodeId": 22,
           "style": "turquoise",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -212,9 +206,6 @@
           "type": "SECTION",
           "contentNodeId": 33,
           "style": "orange",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -293,9 +284,6 @@
           "type": "SECTION",
           "contentNodeId": 44,
           "style": "teal",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -374,9 +362,6 @@
           "type": "SECTION",
           "contentNodeId": 55,
           "style": "blue",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -455,9 +440,6 @@
           "type": "SECTION",
           "contentNodeId": 66,
           "style": "green",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -536,9 +518,6 @@
           "type": "SECTION",
           "contentNodeId": 77,
           "style": "purple",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",
@@ -617,9 +596,6 @@
           "type": "SECTION",
           "contentNodeId": 88,
           "style": "lime",
-          "classes": [
-            "surface"
-          ],
           "childNodes": [
             {
               "type": "HEADLINE",

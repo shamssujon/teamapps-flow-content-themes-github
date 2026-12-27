@@ -3,7 +3,7 @@
        xsi:noNamespaceSchemaLocation="../../theme.xsd"
        id="bgf"
        name="BGF Theme"
-       description="BGF theme: colour style tokens only, colour-named style sets (default, turquoise, orange, teal, blue, green, purple, lime), Quattrocento Sans typography, no dark mode.">
+       description="BGF theme: colour style tokens only, colour-named style sets (default, white, turquoise, orange, teal, blue, green, purple, lime); a section background is its style set color-background with a visible color-foreground; curved-mask sections and images; Quattrocento Sans typography, no dark mode.">
     <styles>
         <tokens>
             <token name="color-white" type="COLOR"/>
@@ -11,6 +11,7 @@
             <token name="color-primary" type="COLOR"/>
             <token name="color-secondary" type="COLOR"/>
             <token name="color-background" type="COLOR"/>
+            <token name="color-background-strong" type="COLOR"/>
             <token name="color-foreground" type="COLOR"/>
             <token name="color-foreground-strong" type="COLOR"/>
             <token name="color-muted" type="COLOR"/>
@@ -34,6 +35,30 @@
                     <token name="color-primary" value="#00a4b7"/>
                     <token name="color-secondary" value="#63c3d1"/>
                     <token name="color-background" value="#ffffff"/>
+                    <token name="color-background-strong" value="#003150"/>
+                    <token name="color-foreground" value="#003150"/>
+                    <token name="color-foreground-strong" value="#003150"/>
+                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-subtle" value="#e5f3f6"/>
+                    <token name="color-border" value="#addbe4"/>
+                    <token name="color-link" value="#00636e"/>
+                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-success" value="#4c846c"/>
+                    <token name="color-warning" value="#d47000"/>
+                    <token name="color-danger" value="#c0392b"/>
+                    <token name="color-page-bg" value="#ffffff"/>
+                    <token name="color-header-bg" value="#ffffff"/>
+                    <token name="color-footer-bg" value="#003150"/>
+                </light>
+            </set>
+            <set name="white">
+                <light>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000000"/>
+                    <token name="color-primary" value="#00a4b7"/>
+                    <token name="color-secondary" value="#63c3d1"/>
+                    <token name="color-background" value="#ffffff"/>
+                    <token name="color-background-strong" value="#003150"/>
                     <token name="color-foreground" value="#003150"/>
                     <token name="color-foreground-strong" value="#003150"/>
                     <token name="color-muted" value="#4a6a7d"/>
@@ -55,14 +80,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#00a4b7"/>
                     <token name="color-secondary" value="#63c3d1"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#00a4b7"/>
+                    <token name="color-background-strong" value="#00636e"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#addbe4"/>
                     <token name="color-subtle" value="#e5f3f6"/>
                     <token name="color-border" value="#addbe4"/>
-                    <token name="color-link" value="#00636e"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#addbe4"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -77,14 +103,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#d47000"/>
                     <token name="color-secondary" value="#e49d57"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#d47000"/>
+                    <token name="color-background-strong" value="#a85a00"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#f7ddc4"/>
                     <token name="color-subtle" value="#fdf3e7"/>
                     <token name="color-border" value="#f7ddc4"/>
-                    <token name="color-link" value="#a85a00"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#f7ddc4"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -99,14 +126,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#00636e"/>
                     <token name="color-secondary" value="#008b99"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#00636e"/>
+                    <token name="color-background-strong" value="#00454d"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#addbe4"/>
                     <token name="color-subtle" value="#e5f3f6"/>
                     <token name="color-border" value="#00a4b7"/>
-                    <token name="color-link" value="#00636e"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#addbe4"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -121,14 +149,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#436b9c"/>
                     <token name="color-secondary" value="#799abd"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#436b9c"/>
+                    <token name="color-background-strong" value="#2f4d73"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#c0d2e5"/>
                     <token name="color-subtle" value="#eaf1f8"/>
                     <token name="color-border" value="#c0d2e5"/>
-                    <token name="color-link" value="#436b9c"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#c0d2e5"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -143,14 +172,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#4c846c"/>
                     <token name="color-secondary" value="#88b5a1"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#4c846c"/>
+                    <token name="color-background-strong" value="#38614f"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#bbd8c6"/>
                     <token name="color-subtle" value="#ecf4ef"/>
                     <token name="color-border" value="#bbd8c6"/>
-                    <token name="color-link" value="#3d6b57"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#bbd8c6"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -165,14 +195,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#564770"/>
                     <token name="color-secondary" value="#8777a1"/>
-                    <token name="color-background" value="#ffffff"/>
-                    <token name="color-foreground" value="#003150"/>
-                    <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-background" value="#564770"/>
+                    <token name="color-background-strong" value="#3e3352"/>
+                    <token name="color-foreground" value="#ffffff"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#cdc3d0"/>
                     <token name="color-subtle" value="#f1eef4"/>
                     <token name="color-border" value="#cdc3d0"/>
-                    <token name="color-link" value="#564770"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#cdc3d0"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -187,14 +218,15 @@
                     <token name="color-black" value="#000000"/>
                     <token name="color-primary" value="#90ba1e"/>
                     <token name="color-secondary" value="#b4cf59"/>
-                    <token name="color-background" value="#ffffff"/>
+                    <token name="color-background" value="#90ba1e"/>
+                    <token name="color-background-strong" value="#6f8f14"/>
                     <token name="color-foreground" value="#003150"/>
                     <token name="color-foreground-strong" value="#003150"/>
-                    <token name="color-muted" value="#4a6a7d"/>
+                    <token name="color-muted" value="#3d5a00"/>
                     <token name="color-subtle" value="#f4f8e3"/>
                     <token name="color-border" value="#e0e9b5"/>
-                    <token name="color-link" value="#5f7d12"/>
-                    <token name="color-link-hover" value="#003150"/>
+                    <token name="color-link" value="#003150"/>
+                    <token name="color-link-hover" value="#6f8f14"/>
                     <token name="color-success" value="#4c846c"/>
                     <token name="color-warning" value="#d47000"/>
                     <token name="color-danger" value="#c0392b"/>
@@ -351,17 +383,27 @@
         <component name="section">
             <content>SECTION</content>
             <classes>
-                <class>surface</class>
-                <class>band</class>
-                <class>band-strong</class>
-                <class>band-white</class>
-                <class>angled-left</class>
-                <class>angled-right</class>
-                <class>hero</class>
-                <class>outlined</class>
-                <class>max-width-narrow</class>
-                <class>max-width-wide</class>
-                <class>max-width-full</class>
+                <class>curved-mask</class>
+                <class>curved-mask-left</class>
+                <class>curved-mask-right</class>
+                <class>full-width</class>
+                <class>bg-background</class>
+                <class>bg-background-strong</class>
+                <class>bg-subtle</class>
+                <class>bg-secondary</class>
+                <class>bg-border</class>
+                <class>bg-primary</class>
+                <class>bg-white</class>
+                <class>bg-black</class>
+                <class>bg-foreground</class>
+                <class>bg-foreground-strong</class>
+                <class>bg-muted</class>
+                <class>bg-page-bg</class>
+                <class>bg-header-bg</class>
+                <class>bg-footer-bg</class>
+                <class>bg-success</class>
+                <class>bg-warning</class>
+                <class>bg-danger</class>
             </classes>
         </component>
         <component name="container">
@@ -370,6 +412,23 @@
                 <class>max-width-narrow</class>
                 <class>max-width-wide</class>
                 <class>max-width-full</class>
+                <class>bg-background</class>
+                <class>bg-background-strong</class>
+                <class>bg-subtle</class>
+                <class>bg-secondary</class>
+                <class>bg-border</class>
+                <class>bg-primary</class>
+                <class>bg-white</class>
+                <class>bg-black</class>
+                <class>bg-foreground</class>
+                <class>bg-foreground-strong</class>
+                <class>bg-muted</class>
+                <class>bg-page-bg</class>
+                <class>bg-header-bg</class>
+                <class>bg-footer-bg</class>
+                <class>bg-success</class>
+                <class>bg-warning</class>
+                <class>bg-danger</class>
             </classes>
         </component>
         <component name="two_column_layout">
@@ -515,6 +574,14 @@
                 <class>text-warning</class>
                 <class>text-danger</class>
                 <class>footer__heading</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="table">
@@ -579,6 +646,14 @@
                 <class>two-columns</class>
                 <class>three-columns</class>
                 <class>mt-4</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="text">
@@ -594,6 +669,14 @@
                 <class>text-success</class>
                 <class>text-warning</class>
                 <class>text-danger</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="quote">
@@ -615,6 +698,14 @@
                 <class>text-success</class>
                 <class>text-warning</class>
                 <class>text-danger</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="comment">
@@ -676,6 +767,15 @@
                 <class>compact</class>
                 <class>spacious</class>
                 <class>social-list</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
+                <class>size-large</class>
             </classes>
         </component>
         <component name="list_item">
@@ -690,6 +790,14 @@
                 <class>text-success</class>
                 <class>text-warning</class>
                 <class>text-danger</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="link">
@@ -715,6 +823,14 @@
                 <class>text-success</class>
                 <class>text-warning</class>
                 <class>text-danger</class>
+                            <class>text-secondary</class>
+                <class>text-background</class>
+                <class>text-background-strong</class>
+                <class>text-subtle</class>
+                <class>text-border</class>
+                <class>text-foreground-strong</class>
+                <class>text-black</class>
+                <class>text-link</class>
             </classes>
         </component>
         <component name="anchor">
@@ -760,8 +876,9 @@
                 <class>align-right</class>
                 <class>rounded</class>
                 <class>shadowed</class>
-                <class>curved-left</class>
-                <class>curved-right</class>
+                <class>curved-mask</class>
+                <class>curved-mask-left</class>
+                <class>curved-mask-right</class>
                 <class>hero-image</class>
                 <class>framed</class>
                 <class>icon</class>

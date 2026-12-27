@@ -142,17 +142,18 @@
           "altText": "Hero",
           "classes": [
             "hero-image",
-            "curved-right"
+            "curved-mask",
+            "curved-mask-right"
           ]
         },
         {
           "type": "SECTION",
           "contentNodeId": 38,
-          "style": "lime",
+          "style": "white",
           "classes": [
-            "band-white",
-            "angled-left",
-            "hero"
+            "curved-mask",
+            "curved-mask-left",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -167,14 +168,18 @@
                   "contentNodeId": 23,
                   "text": "Hilfe und Heilung auf geistigem Wege durch die Lehre Bruno Grönings",
                   "level": 1,
-                  "style": "turquoise"
+                  "classes": [
+                    "text-primary"
+                  ]
                 },
                 {
                   "type": "HEADLINE",
                   "contentNodeId": 24,
                   "text": "medizinisch nachweisbar",
                   "level": 2,
-                  "style": "turquoise"
+                  "classes": [
+                    "text-primary"
+                  ]
                 },
                 {
                   "type": "LIST",
@@ -244,6 +249,12 @@
                         "items": []
                       }
                     }
+                  ],
+                  "attributes": {
+                    "marker": "square"
+                  },
+                  "classes": [
+                    "size-large"
                   ]
                 }
               ]
@@ -254,9 +265,6 @@
           "type": "SECTION",
           "contentNodeId": 42,
           "style": "lime",
-          "classes": [
-            "band"
-          ],
           "childNodes": [
             {
               "type": "SECTION",
@@ -291,8 +299,9 @@
           "contentNodeId": 49,
           "style": "turquoise",
           "classes": [
-            "band",
-            "angled-right"
+            "curved-mask",
+            "curved-mask-right",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -351,10 +360,11 @@
         {
           "type": "SECTION",
           "contentNodeId": 80,
-          "style": "turquoise",
+          "style": "white",
           "classes": [
-            "band-white",
-            "angled-left"
+            "curved-mask",
+            "curved-mask-left",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -533,8 +543,9 @@
           "contentNodeId": 85,
           "style": "orange",
           "classes": [
-            "band-strong",
-            "angled-right"
+            "curved-mask",
+            "curved-mask-right",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -577,8 +588,9 @@
           "contentNodeId": 90,
           "style": "teal",
           "classes": [
-            "band-strong",
-            "angled-left"
+            "curved-mask",
+            "curved-mask-left",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -621,8 +633,9 @@
           "contentNodeId": 95,
           "style": "blue",
           "classes": [
-            "band",
-            "angled-right"
+            "curved-mask",
+            "curved-mask-right",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -665,8 +678,9 @@
           "contentNodeId": 100,
           "style": "green",
           "classes": [
-            "band",
-            "angled-left"
+            "curved-mask",
+            "curved-mask-left",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -709,8 +723,9 @@
           "contentNodeId": 105,
           "style": "purple",
           "classes": [
-            "band-strong",
-            "angled-right"
+            "curved-mask",
+            "curved-mask-right",
+            "bg-secondary"
           ],
           "childNodes": [
             {
@@ -751,10 +766,11 @@
         {
           "type": "SECTION",
           "contentNodeId": 110,
-          "style": "lime",
+          "style": "white",
           "classes": [
-            "band-white",
-            "angled-left"
+            "curved-mask",
+            "curved-mask-left",
+            "bg-secondary"
           ],
           "childNodes": [
             {

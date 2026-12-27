@@ -59,8 +59,15 @@ Renders existing containers directly, injects containers around other nodes, and
 <th:block th:fragment="renderContainerNodes(nodes, containerClass)">
     <th:block th:each="node : ${nodes}" th:with="nodeTemplate=${tmplUtil.componentTmplName(node)}">
         <th:block th:switch="${nodeTemplate}">
-            <th:block th:case="'cmp_section'">
-                <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderContainerNodes(${node.childNodes}, ${containerClass})})}"></th:block>
+            <th:block th:case="'cmp_section'"
+                      th:with="containerNodes=${tmplUtil.filterNodesByComponent(node.childNodes, true, 'cmp_container')},
+                               fullWidth=${node.classes != null and #lists.contains(node.classes, 'full-width')}">
+                <th:block th:if="${fullWidth or !#lists.isEmpty(containerNodes)}">
+                    <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderNodes(${node.childNodes})})}"></th:block>
+                </th:block>
+                <th:block th:if="${!fullWidth and #lists.isEmpty(containerNodes)}">
+                    <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderContainer(null, ${containerClass}, ~{components :: renderNodes(${node.childNodes})})})}"></th:block>
+                </th:block>
             </th:block>
             <th:block th:case="'cmp_container'">
                 <th:block th:replace="~{components :: cmp_container(${node})}"></th:block>
@@ -311,8 +318,17 @@ Renders a generic semantic section.
 Available fields:
 - node.childNodes: ordered section content nodes
 */-->
-<th:block th:fragment="cmp_section(node)">
-    <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderNodes(${node.childNodes})})}"></th:block>
+<th:block th:fragment="cmp_section(node)"
+          th:with="containerNodes=${tmplUtil.filterNodesByComponent(node.childNodes, true, 'cmp_container')},
+                   fullWidth=${node.classes != null and #lists.contains(node.classes, 'full-width')}">
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    <th:block th:if="${fullWidth or !#lists.isEmpty(containerNodes)}">
+        <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderNodes(${node.childNodes})})}"></th:block>
+    </th:block>
+    <th:block th:if="${!fullWidth and #lists.isEmpty(containerNodes)}">
+        <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderContainer(null, null, ~{components :: renderNodes(${node.childNodes})})})}"></th:block>
+    </th:block>
 </th:block>
 
 <!--/*

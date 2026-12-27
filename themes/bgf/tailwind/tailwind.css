@@ -60,6 +60,7 @@
   --color-secondary: #63c3d1;
 
   --color-background: #ffffff;
+  --color-background-strong: #003150;
   --color-foreground: #003150;
   --color-foreground-strong: #003150;
   --color-muted: #4a6a7d;
@@ -632,29 +633,22 @@
     @apply text-lg leading-7 md:text-xl;
   }
 
-  /* Section component */
+  /* Section component: normal padding, no background of its own.
+     A section carrying a style set gets that set's color-background and
+     color-foreground; bg-* token classes override the background. */
   .cmp-section {
-    @apply py-12 lg:py-20 text-foreground;
+    @apply py-12 lg:py-20;
+    color: var(--color-foreground);
+  }
 
-    &.surface {
-      @apply rounded-2xl bg-subtle px-5 py-5 shadow-sm md:px-6 md:py-6;
-    }
+  /* full-width sections get no auto container (see cmp_section template). */
+  .cmp-section.full-width {
+    @apply w-full;
+  }
 
-    &.outlined {
-      @apply border border-border;
-    }
-
-    &.max-width-narrow {
-      @apply max-w-3xl;
-    }
-
-    &.max-width-wide {
-      @apply max-w-5xl;
-    }
-
-    &.max-width-full {
-      @apply max-w-none;
-    }
+  :where(.cmp-section[data-style-set]) {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
   }
 
   /* Grid Layout component */
@@ -1071,6 +1065,14 @@
 
     &[data-marker="square"] {
       list-style-type: square;
+
+      li::marker {
+        color: var(--color-primary);
+      }
+    }
+
+    &.size-large {
+      @apply text-lg font-bold lg:text-2xl;
     }
 
     &.social-list {
@@ -1988,126 +1990,65 @@
     }
   }
 
-  /* BGF section bands: tinted or strong full-bleed bands with the angled/curved motif */
-  .cmp-section {
-    &.band,
-    &.band-strong,
-    &.band-white {
-      @apply relative py-14 lg:py-20;
-      isolation: isolate;
+  /* BGF curved mask: diagonal bottom edge with one huge rounded corner.
+     curved-mask carries the general masking, curved-mask-left/right the direction;
+     both must be present. On a section the style-set color-background colours the
+     ::before curve layer, while bg-* on the section colours the section element
+     itself (the seam showing in the cut-out, matched to the section below). */
+  .cmp-section.curved-mask {
+    @apply relative overflow-hidden pb-20 pt-14 md:pb-28 lg:pb-36 lg:pt-16 xl:pb-52 xl:pt-20;
+    isolation: isolate;
 
-      > .cmp-container {
-        @apply relative z-10;
-      }
-
-      .cmp-link {
-        @apply relative z-20 inline-block font-bold underline underline-offset-4;
-      }
-
-      .cmp-image {
-        @apply mt-16 block;
-      }
-
-      &::before {
-        content: "";
-        @apply absolute inset-0 -z-10 bg-subtle shadow-md;
-      }
+    > .cmp-container {
+      @apply relative z-10;
     }
 
-    &.band-strong {
-      &::before {
-        @apply bg-primary;
-      }
-
-      .cmp-headline,
-      .cmp-paragraph,
-      .cmp-text,
-      .cmp-quote {
-        @apply text-white;
-      }
-
-      .cmp-link {
-        @apply font-bold text-white underline decoration-white/70 underline-offset-4 hover:decoration-white;
-      }
+    .cmp-link {
+      @apply relative z-20 font-bold;
     }
 
-    /* White panel over the section mid colour, as on the old homepage. */
-    &.band-white {
-      background-color: var(--color-secondary);
-
-      &::before {
-        @apply bg-background;
-      }
+    .cmp-image {
+      @apply mt-16 block;
     }
 
-    &.angled-left,
-    &.angled-right {
-      @apply overflow-hidden pb-20 pt-14 md:pb-28 lg:pb-36 lg:pt-16 xl:pb-52 xl:pt-20;
+    &::before {
+      content: "";
+      @apply absolute inset-0 -z-10 shadow-md;
+      background-color: var(--color-background);
     }
 
-    &.angled-left::before {
+    &.curved-mask-left::before {
       transform-origin: bottom right;
       transform: skewY(4deg);
       border-bottom-left-radius: 4rem;
     }
 
-    &.angled-right::before {
+    &.curved-mask-right::before {
       transform-origin: bottom left;
       transform: skewY(-4deg);
       border-bottom-right-radius: 4rem;
     }
 
     @media (min-width: 1024px) {
-      &.angled-left::before {
-        border-bottom-left-radius: 6rem;
-      }
-
-      &.angled-right::before {
-        border-bottom-right-radius: 6rem;
-      }
+      &.curved-mask-left::before { border-bottom-left-radius: 6rem; }
+      &.curved-mask-right::before { border-bottom-right-radius: 6rem; }
     }
 
     @media (min-width: 1280px) {
-      &.angled-left::before {
-        border-bottom-left-radius: 10rem;
-      }
-
-      &.angled-right::before {
-        border-bottom-right-radius: 10rem;
-      }
-    }
-
-    &.hero {
-      @apply py-14 lg:py-20;
-
-      h1.cmp-headline,
-      h2.cmp-headline {
-        @apply text-primary;
-      }
-
-      .cmp-paragraph {
-        @apply text-xl leading-relaxed;
-      }
-
-      .cmp-list {
-        @apply list-none space-y-2 ps-0 text-lg font-bold lg:text-2xl;
-
-        .cmp-list_item {
-          @apply flex items-start gap-3;
-
-          &::before {
-            content: "";
-            @apply mt-[0.35em] inline-block size-[0.7em] shrink-0 bg-secondary;
-          }
-        }
-      }
+      &.curved-mask-left::before { border-bottom-left-radius: 10rem; }
+      &.curved-mask-right::before { border-bottom-right-radius: 10rem; }
     }
   }
 
-  /* BGF curved image crop (hero portrait motif) */
+  /* Links inside sections are bold and underlined, as in the design. */
+  .cmp-section .cmp-link {
+    @apply font-bold underline underline-offset-4;
+  }
+
+  /* BGF curved-mask image crop (same classes as sections) */
   .cmp-image {
-    &.curved-left,
-    &.curved-right {
+    &.curved-mask.curved-mask-left,
+    &.curved-mask.curved-mask-right {
       @apply relative overflow-hidden shadow-md;
 
       img {
@@ -2115,7 +2056,7 @@
       }
     }
 
-    &.curved-left {
+    &.curved-mask.curved-mask-left {
       transform-origin: bottom right;
       transform: skewY(4deg);
       border-bottom-left-radius: 4rem;
@@ -2126,7 +2067,7 @@
       }
     }
 
-    &.curved-right {
+    &.curved-mask.curved-mask-right {
       transform-origin: bottom left;
       transform: skewY(-4deg);
       border-bottom-right-radius: 4rem;
@@ -2138,7 +2079,7 @@
     }
 
     @media (max-width: 767px) {
-      &.curved-left {
+      &.curved-mask.curved-mask-left {
         transform: skewY(1.5deg);
         border-bottom-left-radius: 4rem;
 
@@ -2147,7 +2088,7 @@
         }
       }
 
-      &.curved-right {
+      &.curved-mask.curved-mask-right {
         transform: skewY(-1.5deg);
         border-bottom-right-radius: 4rem;
 
@@ -2177,4 +2118,46 @@
   .cmp-content_header.sticky { @apply sticky top-0 z-40; }
   .cmp-paragraph.mt-4 { @apply mt-4; }
   .text-start { text-align: start; }
+}
+
+@layer utilities {
+  /* Token colour classes: bg-*/text-* follow the current style set. */
+  .bg-white { background-color: var(--color-white); }
+  .bg-black { background-color: var(--color-black); }
+  .bg-primary { background-color: var(--color-primary); }
+  .bg-secondary { background-color: var(--color-secondary); }
+  .bg-background { background-color: var(--color-background); }
+  .bg-background-strong { background-color: var(--color-background-strong); }
+  .bg-foreground { background-color: var(--color-foreground); }
+  .bg-foreground-strong { background-color: var(--color-foreground-strong); }
+  .bg-muted { background-color: var(--color-muted); }
+  .bg-subtle { background-color: var(--color-subtle); }
+  .bg-border { background-color: var(--color-border); }
+  .bg-link { background-color: var(--color-link); }
+  .bg-link-hover { background-color: var(--color-link-hover); }
+  .bg-success { background-color: var(--color-success); }
+  .bg-warning { background-color: var(--color-warning); }
+  .bg-danger { background-color: var(--color-danger); }
+  .bg-page-bg { background-color: var(--color-page-bg); }
+  .bg-header-bg { background-color: var(--color-header-bg); }
+  .bg-footer-bg { background-color: var(--color-footer-bg); }
+  .text-white { color: var(--color-white); }
+  .text-black { color: var(--color-black); }
+  .text-primary { color: var(--color-primary); }
+  .text-secondary { color: var(--color-secondary); }
+  .text-background { color: var(--color-background); }
+  .text-background-strong { color: var(--color-background-strong); }
+  .text-foreground { color: var(--color-foreground); }
+  .text-foreground-strong { color: var(--color-foreground-strong); }
+  .text-muted { color: var(--color-muted); }
+  .text-subtle { color: var(--color-subtle); }
+  .text-border { color: var(--color-border); }
+  .text-link { color: var(--color-link); }
+  .text-link-hover { color: var(--color-link-hover); }
+  .text-success { color: var(--color-success); }
+  .text-warning { color: var(--color-warning); }
+  .text-danger { color: var(--color-danger); }
+  .text-page-bg { color: var(--color-page-bg); }
+  .text-header-bg { color: var(--color-header-bg); }
+  .text-footer-bg { color: var(--color-footer-bg); }
 }
