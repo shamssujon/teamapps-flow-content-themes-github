@@ -90,12 +90,22 @@ Available fields:
 - node.childNodes: ordered header content nodes
 */-->
 <th:block th:fragment="cmp_content_header(node)"
-          th:with="injectedContainersDisabled=${node.attributes['injected-containers-disabled'] == 'true'}">
+          th:with="injectedContainersDisabled=${node.attributes['injected-containers-disabled'] == 'true'},
+                   containerNodes=${tmplUtil.filterNodesByComponent(node.childNodes, true, 'cmp_container')},
+                   containerNode=${#lists.isEmpty(containerNodes) ? null : containerNodes[0]},
+                   headerChildNodes=${containerNode != null ? containerNode.childNodes : node.childNodes}">
     <header class="cmp cmp-content_header" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}"
-            th:with="filteredNodes=${tmplUtil.filterNodesByComponent(node.childNodes, false, 'cmp_search_bar', 'cmp_menu', 'cmp_headline')}">
-        <th:block th:replace="${injectedContainersDisabled}
-                ? ~{components :: renderContentHeader(${node.childNodes})}
-                : ~{components :: renderContainer(null, ${node.attributes['injected-containers-class']}, ~{components :: renderContentHeader(${node.childNodes})})}"></th:block>
+            th:with="filteredNodes=${tmplUtil.filterNodesByComponent(node.childNodes, false, 'cmp_search_bar', 'cmp_menu', 'cmp_headline', 'cmp_container')}">
+        <!-- Explicit container component in the header wraps the composed header layout. -->
+        <th:block th:if="${containerNode != null}">
+            <th:block th:replace="~{components :: renderContainer(${containerNode}, null, ~{components :: renderContentHeader(${headerChildNodes})})}"></th:block>
+        </th:block>
+        <th:block th:if="${containerNode == null and injectedContainersDisabled}">
+            <th:block th:replace="~{components :: renderContentHeader(${headerChildNodes})}"></th:block>
+        </th:block>
+        <th:block th:if="${containerNode == null and !injectedContainersDisabled}">
+            <th:block th:replace="~{components :: renderContainer(null, ${node.attributes['injected-containers-class']}, ~{components :: renderContentHeader(${headerChildNodes})})}"></th:block>
+        </th:block>
         <th:block th:replace="${injectedContainersDisabled}
                 ? ~{components :: renderNodes(${filteredNodes})}
                 : ~{components :: renderContainerNodes(${filteredNodes}, ${node.attributes['injected-containers-class']})}"></th:block>

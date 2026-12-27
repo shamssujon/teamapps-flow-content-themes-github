@@ -9,112 +9,121 @@
       "contentNodeId": 1,
       "childNodes": [
         {
-          "type": "HEADLINE",
-          "contentNodeId": 2,
-          "text": "Bruno Gröning Freundeskreis",
-          "level": 6
-        },
-        {
-          "type": "MENU",
-          "contentNodeId": 3,
-          "menuType": "MAIN_MENU",
-          "items": [
+          "type": "SECTION",
+          "contentNodeId": 9001,
+          "attributes": {
+            "component": "container"
+          },
+          "childNodes": [
             {
-              "type": "MENU_ITEM",
-              "contentNodeId": 4,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 5,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Bruno Gröning"
-              }
+              "type": "HEADLINE",
+              "contentNodeId": 2,
+              "text": "Bruno Gröning Freundeskreis",
+              "level": 6
             },
             {
-              "type": "MENU_ITEM",
-              "contentNodeId": 6,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 7,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Freundeskreis"
-              }
+              "type": "MENU",
+              "contentNodeId": 3,
+              "menuType": "MAIN_MENU",
+              "items": [
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 4,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 5,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Bruno Gröning"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 6,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 7,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Freundeskreis"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 8,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 9,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Heilungen"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 10,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 11,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Erfahrungen"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 12,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 13,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Medien"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 14,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 15,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Aktuelles"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 16,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 17,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Kontakt & Termine"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 18,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 19,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Fußzeile"
+                  }
+                }
+              ]
             },
             {
-              "type": "MENU_ITEM",
-              "contentNodeId": 8,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 9,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Heilungen"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 10,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 11,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Erfahrungen"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 12,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 13,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Medien"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 14,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 15,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Aktuelles"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 16,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 17,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Kontakt & Termine"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 18,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 19,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Fußzeile"
+              "type": "SEARCH_BAR",
+              "contentNodeId": 20,
+              "attributes": {
+                "placeholder": "Search"
               }
             }
           ]
-        },
-        {
-          "type": "SEARCH_BAR",
-          "contentNodeId": 20,
-          "attributes": {
-            "placeholder": "Search"
-          }
         }
       ],
       "attributes": {
@@ -147,86 +156,95 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 23,
-              "text": "Hilfe und Heilung auf geistigem Wege durch die Lehre Bruno Grönings",
-              "level": 1,
-              "style": "turquoise"
-            },
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 24,
-              "text": "medizinisch nachweisbar",
-              "level": 2,
-              "style": "turquoise"
-            },
-            {
-              "type": "LIST",
-              "contentNodeId": 25,
-              "orderedList": false,
-              "items": [
+              "type": "SECTION",
+              "contentNodeId": 9002,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
                 {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 26,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 27,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 28,
-                        "text": "Was die alten Völker in allen Hochkulturen wussten"
-                      }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 29,
-                    "orderedList": false,
-                    "items": []
-                  }
+                  "type": "HEADLINE",
+                  "contentNodeId": 23,
+                  "text": "Hilfe und Heilung auf geistigem Wege durch die Lehre Bruno Grönings",
+                  "level": 1,
+                  "style": "turquoise"
                 },
                 {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 30,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 31,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 32,
-                        "text": "Was berühmte Ärzte der Neuzeit (Paracelsus, Hahnemann ...) nutzten"
-                      }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 33,
-                    "orderedList": false,
-                    "items": []
-                  }
+                  "type": "HEADLINE",
+                  "contentNodeId": 24,
+                  "text": "medizinisch nachweisbar",
+                  "level": 2,
+                  "style": "turquoise"
                 },
                 {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 34,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 35,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 36,
-                        "text": "Was die Wissenschaft in einigen grundlegenden Entdeckungen bestätigen konnte"
+                  "type": "LIST",
+                  "contentNodeId": 25,
+                  "orderedList": false,
+                  "items": [
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 26,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 27,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 28,
+                            "text": "Was die alten Völker in allen Hochkulturen wussten"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 29,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 37,
-                    "orderedList": false,
-                    "items": []
-                  }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 30,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 31,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 32,
+                            "text": "Was berühmte Ärzte der Neuzeit (Paracelsus, Hahnemann ...) nutzten"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 33,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 34,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 35,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 36,
+                            "text": "Was die Wissenschaft in einigen grundlegenden Entdeckungen bestätigen konnte"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 37,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -241,19 +259,28 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 39,
-              "text": "Es gibt eine höhere Kraft, die die Grundlage alles Lebendigen ist und Heilung geben kann!",
-              "level": 3
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 40,
+              "type": "SECTION",
+              "contentNodeId": 9003,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 41,
-                  "text": "Bruno Gröning nannte sie Lebenskraft, Heilkraft, Heilstrom oder die göttliche Kraft. Er hatte davon ein sehr genaues intuitives Wissen, das er durch seine einfache Lehre für alle Menschen nutzbar gemacht hat. Der Bruno Gröning-Freundeskreis ist ein Zusammenschluss von Menschen, die Hilfe und Heilung durch die Aufnahme dieser heute weitgehend vergessenen natürlichen Heilkraft erlebt haben."
+                  "type": "HEADLINE",
+                  "contentNodeId": 39,
+                  "text": "Es gibt eine höhere Kraft, die die Grundlage alles Lebendigen ist und Heilung geben kann!",
+                  "level": 3
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 40,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 41,
+                      "text": "Bruno Gröning nannte sie Lebenskraft, Heilkraft, Heilstrom oder die göttliche Kraft. Er hatte davon ein sehr genaues intuitives Wissen, das er durch seine einfache Lehre für alle Menschen nutzbar gemacht hat. Der Bruno Gröning-Freundeskreis ist ein Zusammenschluss von Menschen, die Hilfe und Heilung durch die Aufnahme dieser heute weitgehend vergessenen natürlichen Heilkraft erlebt haben."
+                    }
+                  ]
                 }
               ]
             }
@@ -269,46 +296,55 @@
           ],
           "childNodes": [
             {
-              "type": "IMAGE",
-              "contentNodeId": 43,
-              "collectionId": "images/bruno-0.jpg",
-              "resourceId": 101,
-              "altText": "Bruno Gröning",
-              "classes": [
-                "rounded"
-              ]
-            },
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 44,
-              "text": "Bruno Gröning",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 45,
+              "type": "SECTION",
+              "contentNodeId": 9004,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 46,
-                  "text": "Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“"
+                  "type": "IMAGE",
+                  "contentNodeId": 43,
+                  "collectionId": "images/bruno-0.jpg",
+                  "resourceId": 101,
+                  "altText": "Bruno Gröning",
+                  "classes": [
+                    "rounded"
+                  ]
+                },
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 44,
+                  "text": "Bruno Gröning",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 45,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 46,
+                      "text": "Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“"
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 47,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Mehr erfahren"
+                },
+                {
+                  "type": "QUOTE",
+                  "contentNodeId": 48,
+                  "text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.",
+                  "attributes": {
+                    "author": "Bruno Gröning"
+                  }
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 47,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 48,
-              "text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.",
-              "attributes": {
-                "author": "Bruno Gröning"
-              }
             }
           ]
         },
@@ -322,162 +358,171 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 50,
-              "text": "Kurz und knapp",
-              "level": 2
-            },
-            {
-              "type": "LIST",
-              "contentNodeId": 51,
-              "orderedList": false,
-              "items": [
+              "type": "SECTION",
+              "contentNodeId": 9005,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
                 {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 52,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 53,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 54,
-                        "text": "PHÄNOMENAL — Vom Danziger Arbeiter zum Weltereignis"
-                      }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 55,
-                    "orderedList": false,
-                    "items": []
-                  }
+                  "type": "HEADLINE",
+                  "contentNodeId": 50,
+                  "text": "Kurz und knapp",
+                  "level": 2
                 },
                 {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 56,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 57,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 58,
-                        "text": "WUNDERVOLL — Lahme gehen, Blinde sehen, Taube hören"
+                  "type": "LIST",
+                  "contentNodeId": 51,
+                  "orderedList": false,
+                  "items": [
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 52,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 53,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 54,
+                            "text": "PHÄNOMENAL — Vom Danziger Arbeiter zum Weltereignis"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 55,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 59,
-                    "orderedList": false,
-                    "items": []
-                  }
-                },
-                {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 60,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 61,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 62,
-                        "text": "UMSTRITTEN — Ein Phänomen in der gesellschaftlichen Kontroverse"
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 56,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 57,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 58,
+                            "text": "WUNDERVOLL — Lahme gehen, Blinde sehen, Taube hören"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 59,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 63,
-                    "orderedList": false,
-                    "items": []
-                  }
-                },
-                {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 64,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 65,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 66,
-                        "text": "HEILSAM — Sein Wort bannt die Krankheit"
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 60,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 61,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 62,
+                            "text": "UMSTRITTEN — Ein Phänomen in der gesellschaftlichen Kontroverse"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 63,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 67,
-                    "orderedList": false,
-                    "items": []
-                  }
-                },
-                {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 68,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 69,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 70,
-                        "text": "LEHRREICH — Seine Lehre führt den Menschen zu seinem Heil"
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 64,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 65,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 66,
+                            "text": "HEILSAM — Sein Wort bannt die Krankheit"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 67,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 71,
-                    "orderedList": false,
-                    "items": []
-                  }
-                },
-                {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 72,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 73,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 74,
-                        "text": "KRAFTVOLL — Sender einer Heilwelle und Transformator von Lebensenergie"
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 68,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 69,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 70,
+                            "text": "LEHRREICH — Seine Lehre führt den Menschen zu seinem Heil"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 71,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 75,
-                    "orderedList": false,
-                    "items": []
-                  }
-                },
-                {
-                  "type": "LIST_ITEM",
-                  "contentNodeId": 76,
-                  "paragraphNode": {
-                    "type": "PARAGRAPH",
-                    "contentNodeId": 77,
-                    "childNodes": [
-                      {
-                        "type": "TEXT",
-                        "contentNodeId": 78,
-                        "text": "GÖTTLICH — Wegweiser und Brückenbauer zum göttlichen Weg"
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 72,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 73,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 74,
+                            "text": "KRAFTVOLL — Sender einer Heilwelle und Transformator von Lebensenergie"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 75,
+                        "orderedList": false,
+                        "items": []
                       }
-                    ]
-                  },
-                  "subList": {
-                    "type": "LIST",
-                    "contentNodeId": 79,
-                    "orderedList": false,
-                    "items": []
-                  }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 76,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 77,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 78,
+                            "text": "GÖTTLICH — Wegweiser und Brückenbauer zum göttlichen Weg"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 79,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -493,28 +538,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 81,
-              "text": "Der Freundeskreis",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 82,
+              "type": "SECTION",
+              "contentNodeId": 9006,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 83,
-                  "text": "Gemeinschaften in vielen Ländern, Einführungsvorträge und die Möglichkeit, den Heilstrom selbst zu erleben."
+                  "type": "HEADLINE",
+                  "contentNodeId": 81,
+                  "text": "Der Freundeskreis",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 82,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 83,
+                      "text": "Gemeinschaften in vielen Ländern, Einführungsvorträge und die Möglichkeit, den Heilstrom selbst zu erleben."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 84,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Mehr erfahren"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 84,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Mehr erfahren"
             }
           ]
         },
@@ -528,28 +582,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 86,
-              "text": "Die Heilungen",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 87,
+              "type": "SECTION",
+              "contentNodeId": 9007,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 88,
-                  "text": "Medizinisch nachweisbare Heilungen — dokumentiert und von Ärzten geprüft."
+                  "type": "HEADLINE",
+                  "contentNodeId": 86,
+                  "text": "Die Heilungen",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 87,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 88,
+                      "text": "Medizinisch nachweisbare Heilungen — dokumentiert und von Ärzten geprüft."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 89,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Mehr erfahren"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 89,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Mehr erfahren"
             }
           ]
         },
@@ -563,28 +626,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 91,
-              "text": "Erfahrungen",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 92,
+              "type": "SECTION",
+              "contentNodeId": 9008,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 93,
-                  "text": "Berichte von Menschen, die Hilfe und Heilung erlebt haben."
+                  "type": "HEADLINE",
+                  "contentNodeId": 91,
+                  "text": "Erfahrungen",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 92,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 93,
+                      "text": "Berichte von Menschen, die Hilfe und Heilung erlebt haben."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 94,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Alle Erfahrungsberichte"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 94,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Alle Erfahrungsberichte"
             }
           ]
         },
@@ -598,28 +670,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 96,
-              "text": "Bücher & Medien",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 97,
+              "type": "SECTION",
+              "contentNodeId": 9009,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 98,
-                  "text": "Bücher, Filme und Vorträge zur Lehre Bruno Grönings."
+                  "type": "HEADLINE",
+                  "contentNodeId": 96,
+                  "text": "Bücher & Medien",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 97,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 98,
+                      "text": "Bücher, Filme und Vorträge zur Lehre Bruno Grönings."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 99,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Mehr erfahren"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 99,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Mehr erfahren"
             }
           ]
         },
@@ -633,28 +714,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 101,
-              "text": "Aktuelles",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 102,
+              "type": "SECTION",
+              "contentNodeId": 9010,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 103,
-                  "text": "Neuigkeiten, Termine und Berichte aus dem Freundeskreis."
+                  "type": "HEADLINE",
+                  "contentNodeId": 101,
+                  "text": "Aktuelles",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 102,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 103,
+                      "text": "Neuigkeiten, Termine und Berichte aus dem Freundeskreis."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 104,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Alle Meldungen"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 104,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Alle Meldungen"
             }
           ]
         },
@@ -668,28 +758,37 @@
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 106,
-              "text": "Kontakt & Termine",
-              "level": 2
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 107,
+              "type": "SECTION",
+              "contentNodeId": 9011,
+              "attributes": {
+                "component": "container"
+              },
               "childNodes": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 108,
-                  "text": "Finden Sie eine Gemeinschaft in Ihrer Nähe oder besuchen Sie einen Einführungsvortrag."
+                  "type": "HEADLINE",
+                  "contentNodeId": 106,
+                  "text": "Kontakt & Termine",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 107,
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 108,
+                      "text": "Finden Sie eine Gemeinschaft in Ihrer Nähe oder besuchen Sie einen Einführungsvortrag."
+                    }
+                  ]
+                },
+                {
+                  "type": "LINK",
+                  "contentNodeId": 109,
+                  "anchorType": "EXTERNAL",
+                  "url": "#",
+                  "text": "Kontakt aufnehmen"
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 109,
-              "anchorType": "EXTERNAL",
-              "url": "#",
-              "text": "Kontakt aufnehmen"
             }
           ]
         }
@@ -703,53 +802,62 @@
       "contentNodeId": 111,
       "childNodes": [
         {
-          "type": "MENU",
-          "contentNodeId": 112,
-          "menuType": "FOOTER_MENU",
-          "items": [
+          "type": "SECTION",
+          "contentNodeId": 9012,
+          "attributes": {
+            "component": "container"
+          },
+          "childNodes": [
             {
-              "type": "MENU_ITEM",
-              "contentNodeId": 113,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 114,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Impressum"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 115,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 116,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Haftungsausschluss"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 117,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 118,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Datenschutz"
-              }
-            },
-            {
-              "type": "MENU_ITEM",
-              "contentNodeId": 119,
-              "linkNode": {
-                "type": "LINK",
-                "contentNodeId": 120,
-                "anchorType": "EXTERNAL",
-                "url": "#",
-                "text": "Zurück zur Startseite"
-              }
+              "type": "MENU",
+              "contentNodeId": 112,
+              "menuType": "FOOTER_MENU",
+              "items": [
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 113,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 114,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Impressum"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 115,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 116,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Haftungsausschluss"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 117,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 118,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Datenschutz"
+                  }
+                },
+                {
+                  "type": "MENU_ITEM",
+                  "contentNodeId": 119,
+                  "linkNode": {
+                    "type": "LINK",
+                    "contentNodeId": 120,
+                    "anchorType": "EXTERNAL",
+                    "url": "#",
+                    "text": "Zurück zur Startseite"
+                  }
+                }
+              ]
             }
           ]
         }

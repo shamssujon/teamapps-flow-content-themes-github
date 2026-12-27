@@ -95,7 +95,7 @@
     @apply relative z-30 bg-header-bg py-2 lg:py-4 xl:py-6;
 
     .header__inner {
-      @apply relative mx-auto flex items-center justify-between gap-0 px-5 lg:flex-col lg:gap-5;
+      @apply relative flex items-center justify-between gap-0 lg:flex-col lg:gap-5;
     }
 
     .header__brand {
@@ -157,7 +157,7 @@
       @apply flex shrink-0 items-center gap-2 xl:gap-3;
 
       @media (min-width: 1024px) {
-        @apply absolute end-5 bottom-0;
+        @apply absolute end-0 bottom-0;
       }
 
       @media (max-width: 1023px) {
@@ -560,7 +560,7 @@
 
   /* Container component */
   .cmp-container {
-    @apply container mx-auto max-w-7xl px-4;
+    @apply mx-auto w-full max-w-[1280px] px-5;
 
     &.max-width-narrow {
       @apply max-w-3xl;
@@ -1993,11 +1993,11 @@
     &.band,
     &.band-strong,
     &.band-white {
-      @apply relative px-5 py-14 lg:py-20;
+      @apply relative py-14 lg:py-20;
       isolation: isolate;
 
-      > * {
-        @apply relative z-10 mx-auto w-full max-w-[1280px];
+      > .cmp-container {
+        @apply relative z-10;
       }
 
       .cmp-link {
