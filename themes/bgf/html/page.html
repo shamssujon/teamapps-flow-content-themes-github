@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--/*
+Page template purpose:
+- Provides the outer HTML document wrapper for rendering one PageContent instance.
+- Owns document-level concerns such as title, stylesheet inclusion, and the page-root style-set.
+- Delegates actual content-node rendering to components.html via the ordered page root nodes.
+
+Available template variables:
+- page: The current PageContent object.
+  Page attributes:
+  - pageId: stable page identifier
+  - path: resolved output path for the page
+  - title: document title shown in the browser/tab chrome
+  - style: selected page style-set, used as the page-level style fallback
+  - rootNodes: ordered root content nodes for the page body
+- nodes: Convenience alias for page.rootNodes, preserving the caller-defined root-node order for rendering.
+- cssAssets: Ordered list of theme stylesheet URLs that should be linked into the page head.
+- styleSetCss: Generated CSS variable rules for all merged built-in and runtime style sets.
+- tmplUtil: Template helper utilities shared with component templates.
+  Available helpers:
+  - pageStyleSet(): resolves the effective page style-set with default fallback
+  - styleSet(node): resolves a style-set override if one is defined and valid
+  - styleTokens(node): exposes resolved light-mode style tokens for a node
+  - componentName(node): resolves the component name for a node
+  - componentTmplName(node): resolves the Thymeleaf fragment name for a node
+  - componentClasses(node): composes the rendered CSS classes for a node
+  - unsupportedComponent(node): builds the fallback text for unsupported nodes
+  - debug(obj): dumps debug information for a node or object
+- linkUtil: Link helper utilities.
+  Available helpers:
+  - href(linkNode): resolves the href for a LinkNode
+  - href(anchorNode): resolves the href for an AnchorNode
+  - elementId(node): builds the DOM id for a content node
+- assetsUtil: Asset URL helper utilities.
+  Available helpers:
+  - imageSrc(node): resolves the preview/media URL for an ImageNode
+  - videoSrc(node): resolves the preview/media URL for a VideoNode
+  - audioSrc(node): resolves the preview/media URL for an AudioNode
+  - assetSrc(collection, resourceId): resolves a generic asset URL from collection and resource id
+*/-->
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${page.title}">TeamApps generated static Website</title>
+    <link rel="stylesheet" th:each="cssAsset : ${cssAssets}" th:href="${cssAsset}">
+    <style data-teamapps-style-sets="generated" th:if="${styleSetCss != null and !styleSetCss.isEmpty()}" th:utext="${styleSetCss}"></style>
+</head>
+<body class="page-root" th:attr="data-style-set=${tmplUtil.pageStyleSet()}">
+    <th:block th:replace="~{components :: renderNodes(${nodes})}"></th:block>
+
+    <!-- Scripts -->
+ <script src="../assets/js/highlight.min.js" th:src="@{assets/js/highlight.min.js}"></script>
+ <script src="../assets/js/scripts.js" th:src="@{assets/js/scripts.js}"></script>
+</body>
+</html>
+

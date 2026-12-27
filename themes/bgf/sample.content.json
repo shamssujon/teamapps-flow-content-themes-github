@@ -1,0 +1,717 @@
+{
+  "pageId": "bgf-style-sets",
+  "path": "/bgf/style-sets",
+  "title": "BGF Style Sets",
+  "style": "default",
+  "rootNodes": [
+    {
+      "type": "CONTENT_HEADER",
+      "contentNodeId": 90,
+      "childNodes": [
+        {
+          "type": "HEADLINE",
+          "contentNodeId": 89,
+          "text": "BGF Theme",
+          "level": 6
+        }
+      ]
+    },
+    {
+      "type": "CONTENT_BODY",
+      "contentNodeId": 95,
+      "childNodes": [
+        {
+          "type": "SECTION",
+          "contentNodeId": 94,
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 91,
+              "text": "BGF Style Sets",
+              "level": 1
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 93,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 92,
+                  "text": "Step 1 preview: eight colour-named style sets, colour tokens only, Quattrocento Sans, no dark mode. Each band below selects its style set at node level."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 11,
+          "style": "default",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 1,
+              "text": "Neutral",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 3,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 2,
+                  "text": "Style set “default” (neutral): navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 5,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 4,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 6,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 8,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 7,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 9,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 10,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 22,
+          "style": "turquoise",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 12,
+              "text": "Bruno Gröning — Turquoise",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 14,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 13,
+                  "text": "Style set “turquoise”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 16,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 15,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 17,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 19,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 18,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 20,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 21,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 33,
+          "style": "orange",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 23,
+              "text": "Freundeskreis — Orange",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 25,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 24,
+                  "text": "Style set “orange”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 27,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 26,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 28,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 30,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 29,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 31,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 32,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 44,
+          "style": "teal",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 34,
+              "text": "Heilungen — Teal",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 36,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 35,
+                  "text": "Style set “teal”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 38,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 37,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 39,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 41,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 40,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 42,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 43,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 55,
+          "style": "blue",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 45,
+              "text": "Erfahrungen — Blue",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 47,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 46,
+                  "text": "Style set “blue”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 49,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 48,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 50,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 52,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 51,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 53,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 54,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 66,
+          "style": "green",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 56,
+              "text": "Medien — Green",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 58,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 57,
+                  "text": "Style set “green”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 60,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 59,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 61,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 63,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 62,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 64,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 65,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 77,
+          "style": "purple",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 67,
+              "text": "Aktuelles — Purple",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 69,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 68,
+                  "text": "Style set “purple”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 71,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 70,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 72,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 74,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 73,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 75,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 76,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 88,
+          "style": "lime",
+          "classes": [
+            "surface"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 78,
+              "text": "Kontakt & Termine — Lime",
+              "level": 2,
+              "classes": [
+                "text-primary"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 80,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 79,
+                  "text": "Style set “lime”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                }
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 82,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 81,
+                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                }
+              ]
+            },
+            {
+              "type": "QUOTE",
+              "contentNodeId": 83,
+              "text": "Ein Zitat in kursiver Quattrocento Sans.",
+              "attributes": {
+                "author": "BGF"
+              }
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 85,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 84,
+                  "text": "Mehr erfahren"
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 86,
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Mehr erfahren"
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 87,
+              "classes": [
+                "btn",
+                "btn-primary"
+              ],
+              "anchorType": "EXTERNAL",
+              "url": "https://example.org/",
+              "text": "Primäre Aktion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "CONTENT_FOOTER",
+      "contentNodeId": 98,
+      "childNodes": [
+        {
+          "type": "PARAGRAPH",
+          "contentNodeId": 97,
+          "childNodes": [
+            {
+              "type": "TEXT",
+              "contentNodeId": 96,
+              "text": "Impressum · Haftungsausschluss · Datenschutz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
