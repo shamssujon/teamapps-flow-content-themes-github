@@ -38,11 +38,12 @@ Available template variables:
   - audioSrc(node): resolves the preview/media URL for an AudioNode
   - assetSrc(collection, resourceId): resolves a generic asset URL from collection and resource id
 */-->
-<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<html lang="de" xmlns:th="https://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title th:text="${page.title}">TeamApps generated static Website</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" th:href="@{assets/images/favicon.svg}">
     <link rel="stylesheet" th:each="cssAsset : ${cssAssets}" th:href="${cssAsset}">
     <style data-teamapps-style-sets="generated" th:if="${styleSetCss != null and !styleSetCss.isEmpty()}" th:utext="${styleSetCss}"></style>
 </head>

@@ -1,3 +1,36 @@
+if (window.hljs) {
+  document.querySelectorAll(".cmp-code").forEach((codeBlock) => {
+    const code = codeBlock.querySelector("pre code");
+    if (!code) return;
+
+    window.hljs.highlightElement(code);
+
+    const languageLabel = codeBlock.querySelector(".cmp-code__language");
+    const detectedLanguage = code.result?.language || codeBlock.dataset.codeLanguage;
+    if (languageLabel && detectedLanguage) {
+      languageLabel.textContent = detectedLanguage;
+    }
+
+    const copyButton = codeBlock.querySelector("[data-code-copy]");
+    if (copyButton) {
+      copyButton.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(code.textContent || "");
+          copyButton.textContent = "Copied";
+          window.setTimeout(() => {
+            copyButton.textContent = "Copy";
+          }, 1600);
+        } catch {
+          copyButton.textContent = "Failed";
+          window.setTimeout(() => {
+            copyButton.textContent = "Copy";
+          }, 1600);
+        }
+      });
+    }
+  });
+}
+
 (() => {
   const COLLAPSIBLE_SELECTOR = ".cmp-collapsible_section";
   const TOGGLE_SELECTOR = ".cmp-collapsible_section__toggle";
@@ -464,12 +497,14 @@
     if (!hamburger || !offcanvas) return;
 
     const open = () => {
+      hamburger.setAttribute("aria-expanded", "true");
       offcanvas.classList.add(OPEN_CLASS);
       backdrop?.classList.add(OPEN_CLASS);
       document.body.style.overflow = "hidden";
     };
 
     const close = () => {
+      hamburger.setAttribute("aria-expanded", "false");
       offcanvas.classList.remove(OPEN_CLASS);
       backdrop?.classList.remove(OPEN_CLASS);
       document.body.style.overflow = "";
@@ -485,22 +520,20 @@
       }
     });
 
-    // Accordion toggle for submenus inside offcanvas
-    offcanvas.querySelectorAll(".has-submenu > .nav-link").forEach((link) => {
-      link.addEventListener("click", (e) => {
-        const parent = link.closest(".has-submenu");
-        if (!parent) return;
-        e.preventDefault();
-
-        const menu = parent.closest(".cmp-menu");
-        if (menu) {
-          menu.querySelectorAll(".has-submenu.is-open").forEach((openItem) => {
-            if (openItem !== parent) openItem.classList.remove("is-open");
-          });
-        }
-
-        parent.classList.toggle("is-open");
-      });
+    // Accordion toggle for submenus inside offcanvas (delegated: menu node is relocated)
+    offcanvas.addEventListener("click", (e) => {
+      const link = e.target.closest(".has-submenu > .nav-link");
+      if (!link || !offcanvas.contains(link)) return;
+      const parent = link.closest(".has-submenu");
+      if (!parent) return;
+      e.preventDefault();
+      const menu = parent.closest(".cmp-menu");
+      if (menu) {
+        menu.querySelectorAll(".has-submenu.is-open").forEach((openItem) => {
+          if (openItem !== parent) openItem.classList.remove("is-open");
+        });
+      }
+      parent.classList.toggle("is-open");
     });
   };
 
@@ -508,5 +541,51 @@
     document.addEventListener("DOMContentLoaded", initOffcanvas, { once: true });
   } else {
     initOffcanvas();
+  }
+})();
+
+// BGF header: relocate menu/search into the off-canvas on mobile (rendered once,
+// so no duplicate IDs), search trigger toggles the search field on desktop.
+(() => {
+  const initHeader = () => {
+    const header = document.querySelector(".cmp-content_header");
+    if (!header) return;
+    const nav = header.querySelector(".header__nav");
+    const menu = nav?.querySelector(".cmp-menu");
+    const searchField = header.querySelector(".header__search-field");
+    const search = searchField?.querySelector(".cmp-search_bar");
+    const menuSlot = header.querySelector(".offcanvas__menu-slot");
+    const searchSlot = header.querySelector(".offcanvas__search-slot");
+    const mq = window.matchMedia("(max-width: 1023px)");
+    const relocate = () => {
+      if (mq.matches) {
+        if (menu && menuSlot) menuSlot.appendChild(menu);
+        if (search && searchSlot) searchSlot.appendChild(search);
+      } else {
+        if (menu && nav) nav.appendChild(menu);
+        if (search && searchField) searchField.appendChild(search);
+      }
+    };
+    relocate();
+    mq.addEventListener?.("change", relocate);
+
+    const trigger = header.querySelector(".header__search-trigger");
+    trigger?.addEventListener("click", () => {
+      const open = header.classList.toggle("search-open");
+      trigger.setAttribute("aria-expanded", String(open));
+      if (open) searchField?.querySelector("input")?.focus();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && header.classList.contains("search-open")) {
+        header.classList.remove("search-open");
+        trigger?.setAttribute("aria-expanded", "false");
+        trigger?.focus();
+      }
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initHeader, { once: true });
+  } else {
+    initHeader();
   }
 })();

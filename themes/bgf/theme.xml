@@ -352,6 +352,12 @@
             <content>SECTION</content>
             <classes>
                 <class>surface</class>
+                <class>band</class>
+                <class>band-strong</class>
+                <class>band-white</class>
+                <class>angled-left</class>
+                <class>angled-right</class>
+                <class>hero</class>
                 <class>outlined</class>
                 <class>max-width-narrow</class>
                 <class>max-width-wide</class>
@@ -754,6 +760,9 @@
                 <class>align-right</class>
                 <class>rounded</class>
                 <class>shadowed</class>
+                <class>curved-left</class>
+                <class>curved-right</class>
+                <class>hero-image</class>
                 <class>framed</class>
                 <class>icon</class>
             </classes>

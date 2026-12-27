@@ -1,648 +1,502 @@
 {
-  "pageId": "bgf-style-sets",
-  "path": "/bgf/style-sets",
-  "title": "BGF Style Sets",
+  "pageId": "bgf-home-preview",
+  "path": "/",
+  "title": "Bruno Gröning Freundeskreis",
   "style": "default",
   "rootNodes": [
     {
       "type": "CONTENT_HEADER",
-      "contentNodeId": 90,
+      "contentNodeId": 1,
       "childNodes": [
         {
           "type": "HEADLINE",
-          "contentNodeId": 89,
-          "text": "BGF Theme",
+          "contentNodeId": 2,
+          "text": "Bruno Gröning Freundeskreis",
           "level": 6
+        },
+        {
+          "type": "MENU",
+          "contentNodeId": 3,
+          "menuType": "MAIN_MENU",
+          "items": [
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 4,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 5,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Bruno Gröning"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 6,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 7,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Freundeskreis"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 8,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 9,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Heilungen"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 10,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 11,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Erfahrungen"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 12,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 13,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Medien"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 14,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 15,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Aktuelles"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 16,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 17,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Kontakt & Termine"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 18,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 19,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Fußzeile"
+              }
+            }
+          ]
+        },
+        {
+          "type": "SEARCH_BAR",
+          "contentNodeId": 20,
+          "attributes": {
+            "placeholder": "Search"
+          }
         }
-      ]
+      ],
+      "attributes": {
+        "injected-containers-disabled": "true"
+      }
     },
     {
       "type": "CONTENT_BODY",
-      "contentNodeId": 95,
+      "contentNodeId": 21,
       "childNodes": [
         {
-          "type": "SECTION",
-          "contentNodeId": 94,
-          "childNodes": [
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 91,
-              "text": "BGF Style Sets",
-              "level": 1
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 93,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 92,
-                  "text": "Step 1 preview: eight colour-named style sets, colour tokens only, Quattrocento Sans, no dark mode. Each band below selects its style set at node level."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 11,
-          "style": "default",
-          "classes": [
-            "surface"
-          ],
-          "childNodes": [
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 1,
-              "text": "Neutral",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 3,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 2,
-                  "text": "Style set “default” (neutral): navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 5,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 4,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 6,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 8,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 7,
-                  "text": "Mehr erfahren"
-                }
-              ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 9,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 10,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
+          "type": "IMAGE",
           "contentNodeId": 22,
-          "style": "turquoise",
+          "collectionId": "images/hero-1.jpg",
+          "resourceId": 101,
+          "altText": "Hero",
           "classes": [
-            "surface"
-          ],
-          "childNodes": [
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 12,
-              "text": "Bruno Gröning — Turquoise",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 14,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 13,
-                  "text": "Style set “turquoise”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 16,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 15,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 17,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 19,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 18,
-                  "text": "Mehr erfahren"
-                }
-              ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 20,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 21,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
-            }
+            "hero-image",
+            "curved-right"
           ]
         },
         {
           "type": "SECTION",
-          "contentNodeId": 33,
-          "style": "orange",
+          "contentNodeId": 38,
+          "style": "lime",
           "classes": [
-            "surface"
+            "band-white",
+            "angled-left",
+            "hero"
           ],
           "childNodes": [
             {
               "type": "HEADLINE",
               "contentNodeId": 23,
-              "text": "Freundeskreis — Orange",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
+              "text": "Hilfe und Heilung auf geistigem Wege durch die Lehre Bruno Grönings",
+              "level": 1,
+              "style": "turquoise"
             },
             {
-              "type": "PARAGRAPH",
+              "type": "HEADLINE",
+              "contentNodeId": 24,
+              "text": "medizinisch nachweisbar",
+              "level": 2,
+              "style": "turquoise"
+            },
+            {
+              "type": "LIST",
               "contentNodeId": 25,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
+              "orderedList": false,
+              "items": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 24,
-                  "text": "Style set “orange”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 27,
-              "childNodes": [
-                {
-                  "type": "TEXT",
+                  "type": "LIST_ITEM",
                   "contentNodeId": 26,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 28,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 30,
-              "childNodes": [
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 27,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 28,
+                        "text": "Was die alten Völker in allen Hochkulturen wussten"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 29,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 29,
-                  "text": "Mehr erfahren"
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 30,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 31,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 32,
+                        "text": "Was berühmte Ärzte der Neuzeit (Paracelsus, Hahnemann ...) nutzten"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 33,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
+                {
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 34,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 35,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 36,
+                        "text": "Was die Wissenschaft in einigen grundlegenden Entdeckungen bestätigen konnte"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 37,
+                    "orderedList": false,
+                    "items": []
+                  }
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 31,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 32,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
             }
           ]
         },
         {
           "type": "SECTION",
-          "contentNodeId": 44,
-          "style": "teal",
+          "contentNodeId": 42,
+          "style": "lime",
           "classes": [
-            "surface"
+            "band"
           ],
           "childNodes": [
             {
               "type": "HEADLINE",
-              "contentNodeId": 34,
-              "text": "Heilungen — Teal",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 36,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 35,
-                  "text": "Style set “teal”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 38,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 37,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
               "contentNodeId": 39,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
+              "text": "Es gibt eine höhere Kraft, die die Grundlage alles Lebendigen ist und Heilung geben kann!",
+              "level": 3
             },
             {
               "type": "PARAGRAPH",
-              "contentNodeId": 41,
+              "contentNodeId": 40,
               "childNodes": [
                 {
                   "type": "TEXT",
-                  "contentNodeId": 40,
-                  "text": "Mehr erfahren"
+                  "contentNodeId": 41,
+                  "text": "Bruno Gröning nannte sie Lebenskraft, Heilkraft, Heilstrom oder die göttliche Kraft. Er hatte davon ein sehr genaues intuitives Wissen, das er durch seine einfache Lehre für alle Menschen nutzbar gemacht hat. Der Bruno Gröning-Freundeskreis ist ein Zusammenschluss von Menschen, die Hilfe und Heilung durch die Aufnahme dieser heute weitgehend vergessenen natürlichen Heilkraft erlebt haben."
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 42,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 43,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
             }
           ]
         },
         {
           "type": "SECTION",
-          "contentNodeId": 55,
-          "style": "blue",
+          "contentNodeId": 49,
+          "style": "turquoise",
           "classes": [
-            "surface"
+            "band",
+            "angled-right"
           ],
           "childNodes": [
             {
-              "type": "HEADLINE",
-              "contentNodeId": 45,
-              "text": "Erfahrungen — Blue",
-              "level": 2,
+              "type": "IMAGE",
+              "contentNodeId": 43,
+              "collectionId": "images/bruno-0.jpg",
+              "resourceId": 101,
+              "altText": "Bruno Gröning",
               "classes": [
-                "text-primary"
+                "rounded"
               ]
             },
             {
+              "type": "HEADLINE",
+              "contentNodeId": 44,
+              "text": "Bruno Gröning",
+              "level": 2
+            },
+            {
               "type": "PARAGRAPH",
-              "contentNodeId": 47,
-              "classes": [
-                "lead"
-              ],
+              "contentNodeId": 45,
               "childNodes": [
                 {
                   "type": "TEXT",
                   "contentNodeId": 46,
-                  "text": "Style set “blue”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
+                  "text": "Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“"
                 }
               ]
             },
             {
-              "type": "PARAGRAPH",
-              "contentNodeId": 49,
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 48,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
+              "type": "LINK",
+              "contentNodeId": 47,
+              "anchorType": "EXTERNAL",
+              "url": "#",
+              "text": "Mehr erfahren"
             },
             {
               "type": "QUOTE",
+              "contentNodeId": 48,
+              "text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.",
+              "attributes": {
+                "author": "Bruno Gröning"
+              }
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 80,
+          "style": "turquoise",
+          "classes": [
+            "band-white",
+            "angled-left"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
               "contentNodeId": 50,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
+              "text": "Kurz und knapp",
+              "level": 2
             },
             {
-              "type": "PARAGRAPH",
-              "contentNodeId": 52,
-              "childNodes": [
+              "type": "LIST",
+              "contentNodeId": 51,
+              "orderedList": false,
+              "items": [
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 51,
-                  "text": "Mehr erfahren"
-                }
-              ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 53,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 54,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 66,
-          "style": "green",
-          "classes": [
-            "surface"
-          ],
-          "childNodes": [
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 56,
-              "text": "Medien — Green",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 58,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 52,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 53,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 54,
+                        "text": "PHÄNOMENAL — Vom Danziger Arbeiter zum Weltereignis"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 55,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 57,
-                  "text": "Style set “green”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 60,
-              "childNodes": [
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 56,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 57,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 58,
+                        "text": "WUNDERVOLL — Lahme gehen, Blinde sehen, Taube hören"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 59,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 59,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 61,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 63,
-              "childNodes": [
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 60,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 61,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 62,
+                        "text": "UMSTRITTEN — Ein Phänomen in der gesellschaftlichen Kontroverse"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 63,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 62,
-                  "text": "Mehr erfahren"
-                }
-              ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 64,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 65,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 77,
-          "style": "purple",
-          "classes": [
-            "surface"
-          ],
-          "childNodes": [
-            {
-              "type": "HEADLINE",
-              "contentNodeId": 67,
-              "text": "Aktuelles — Purple",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 69,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 64,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 65,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 66,
+                        "text": "HEILSAM — Sein Wort bannt die Krankheit"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 67,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
+                  "type": "LIST_ITEM",
                   "contentNodeId": 68,
-                  "text": "Style set “purple”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 71,
-              "childNodes": [
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 69,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 70,
+                        "text": "LEHRREICH — Seine Lehre führt den Menschen zu seinem Heil"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 71,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 70,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
-                }
-              ]
-            },
-            {
-              "type": "QUOTE",
-              "contentNodeId": 72,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 74,
-              "childNodes": [
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 72,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 73,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 74,
+                        "text": "KRAFTVOLL — Sender einer Heilwelle und Transformator von Lebensenergie"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 75,
+                    "orderedList": false,
+                    "items": []
+                  }
+                },
                 {
-                  "type": "TEXT",
-                  "contentNodeId": 73,
-                  "text": "Mehr erfahren"
+                  "type": "LIST_ITEM",
+                  "contentNodeId": 76,
+                  "paragraphNode": {
+                    "type": "PARAGRAPH",
+                    "contentNodeId": 77,
+                    "childNodes": [
+                      {
+                        "type": "TEXT",
+                        "contentNodeId": 78,
+                        "text": "GÖTTLICH — Wegweiser und Brückenbauer zum göttlichen Weg"
+                      }
+                    ]
+                  },
+                  "subList": {
+                    "type": "LIST",
+                    "contentNodeId": 79,
+                    "orderedList": false,
+                    "items": []
+                  }
                 }
               ]
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 75,
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Mehr erfahren"
-            },
-            {
-              "type": "LINK",
-              "contentNodeId": 76,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
-              "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
             }
           ]
         },
         {
           "type": "SECTION",
-          "contentNodeId": 88,
-          "style": "lime",
+          "contentNodeId": 85,
+          "style": "orange",
           "classes": [
-            "surface"
+            "band-strong",
+            "angled-right"
           ],
           "childNodes": [
             {
               "type": "HEADLINE",
-              "contentNodeId": 78,
-              "text": "Kontakt & Termine — Lime",
-              "level": 2,
-              "classes": [
-                "text-primary"
-              ]
-            },
-            {
-              "type": "PARAGRAPH",
-              "contentNodeId": 80,
-              "classes": [
-                "lead"
-              ],
-              "childNodes": [
-                {
-                  "type": "TEXT",
-                  "contentNodeId": 79,
-                  "text": "Style set “lime”: navy text on the light tint, primary colour for headings, links and buttons. Quattrocento Sans throughout."
-                }
-              ]
+              "contentNodeId": 81,
+              "text": "Der Freundeskreis",
+              "level": 2
             },
             {
               "type": "PARAGRAPH",
@@ -650,68 +504,259 @@
               "childNodes": [
                 {
                   "type": "TEXT",
-                  "contentNodeId": 81,
-                  "text": "Body text at 18px. The quick brown fox jumps over the lazy dog — äöü ÄÖÜ ß. Italic and bold come from the self-hosted font files."
+                  "contentNodeId": 83,
+                  "text": "Gemeinschaften in vielen Ländern, Einführungsvorträge und die Möglichkeit, den Heilstrom selbst zu erleben."
                 }
               ]
             },
             {
-              "type": "QUOTE",
-              "contentNodeId": 83,
-              "text": "Ein Zitat in kursiver Quattrocento Sans.",
-              "attributes": {
-                "author": "BGF"
-              }
+              "type": "LINK",
+              "contentNodeId": 84,
+              "anchorType": "EXTERNAL",
+              "url": "#",
+              "text": "Mehr erfahren"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 90,
+          "style": "teal",
+          "classes": [
+            "band-strong",
+            "angled-left"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 86,
+              "text": "Die Heilungen",
+              "level": 2
             },
             {
               "type": "PARAGRAPH",
-              "contentNodeId": 85,
+              "contentNodeId": 87,
               "childNodes": [
                 {
                   "type": "TEXT",
-                  "contentNodeId": 84,
-                  "text": "Mehr erfahren"
+                  "contentNodeId": 88,
+                  "text": "Medizinisch nachweisbare Heilungen — dokumentiert und von Ärzten geprüft."
                 }
               ]
             },
             {
               "type": "LINK",
-              "contentNodeId": 86,
+              "contentNodeId": 89,
               "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
+              "url": "#",
               "text": "Mehr erfahren"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 95,
+          "style": "blue",
+          "classes": [
+            "band",
+            "angled-right"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 91,
+              "text": "Erfahrungen",
+              "level": 2
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 92,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 93,
+                  "text": "Berichte von Menschen, die Hilfe und Heilung erlebt haben."
+                }
+              ]
             },
             {
               "type": "LINK",
-              "contentNodeId": 87,
-              "classes": [
-                "btn",
-                "btn-primary"
-              ],
+              "contentNodeId": 94,
               "anchorType": "EXTERNAL",
-              "url": "https://example.org/",
-              "text": "Primäre Aktion"
+              "url": "#",
+              "text": "Alle Erfahrungsberichte"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 100,
+          "style": "green",
+          "classes": [
+            "band",
+            "angled-left"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 96,
+              "text": "Bücher & Medien",
+              "level": 2
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 97,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 98,
+                  "text": "Bücher, Filme und Vorträge zur Lehre Bruno Grönings."
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 99,
+              "anchorType": "EXTERNAL",
+              "url": "#",
+              "text": "Mehr erfahren"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 105,
+          "style": "purple",
+          "classes": [
+            "band-strong",
+            "angled-right"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 101,
+              "text": "Aktuelles",
+              "level": 2
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 102,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 103,
+                  "text": "Neuigkeiten, Termine und Berichte aus dem Freundeskreis."
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 104,
+              "anchorType": "EXTERNAL",
+              "url": "#",
+              "text": "Alle Meldungen"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 110,
+          "style": "lime",
+          "classes": [
+            "band-white",
+            "angled-left"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 106,
+              "text": "Kontakt & Termine",
+              "level": 2
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 107,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 108,
+                  "text": "Finden Sie eine Gemeinschaft in Ihrer Nähe oder besuchen Sie einen Einführungsvortrag."
+                }
+              ]
+            },
+            {
+              "type": "LINK",
+              "contentNodeId": 109,
+              "anchorType": "EXTERNAL",
+              "url": "#",
+              "text": "Kontakt aufnehmen"
             }
           ]
         }
-      ]
+      ],
+      "attributes": {
+        "injected-containers-disabled": "true"
+      }
     },
     {
       "type": "CONTENT_FOOTER",
-      "contentNodeId": 98,
+      "contentNodeId": 111,
       "childNodes": [
         {
-          "type": "PARAGRAPH",
-          "contentNodeId": 97,
-          "childNodes": [
+          "type": "MENU",
+          "contentNodeId": 112,
+          "menuType": "FOOTER_MENU",
+          "items": [
             {
-              "type": "TEXT",
-              "contentNodeId": 96,
-              "text": "Impressum · Haftungsausschluss · Datenschutz"
+              "type": "MENU_ITEM",
+              "contentNodeId": 113,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 114,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Impressum"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 115,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 116,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Haftungsausschluss"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 117,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 118,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Datenschutz"
+              }
+            },
+            {
+              "type": "MENU_ITEM",
+              "contentNodeId": 119,
+              "linkNode": {
+                "type": "LINK",
+                "contentNodeId": 120,
+                "anchorType": "EXTERNAL",
+                "url": "#",
+                "text": "Zurück zur Startseite"
+              }
             }
           ]
         }
-      ]
+      ],
+      "attributes": {
+        "injected-containers-disabled": "true"
+      }
     }
   ]
 }
