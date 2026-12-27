@@ -1,0 +1,808 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="../../theme.xsd"
+       id="default"
+       name="Default Theme"
+       description="Baseline MVP theme with full component and style-set coverage.">
+    <styles>
+        <tokens>
+            <token name="font-sans" type="FONT_FAMILY"/>
+            <token name="font-heading" type="FONT_FAMILY"/>
+            <token name="color-white" type="COLOR"/>
+            <token name="color-black" type="COLOR"/>
+            <token name="color-primary" type="COLOR"/>
+            <token name="color-secondary" type="COLOR"/>
+            <token name="color-background" type="COLOR"/>
+            <token name="color-foreground" type="COLOR"/>
+            <token name="color-foreground-strong" type="COLOR"/>
+            <token name="color-muted" type="COLOR"/>
+            <token name="color-subtle" type="COLOR"/>
+            <token name="color-border" type="COLOR"/>
+            <token name="color-link" type="COLOR"/>
+            <token name="color-link-hover" type="COLOR"/>
+            <token name="color-success" type="COLOR"/>
+            <token name="color-warning" type="COLOR"/>
+            <token name="color-danger" type="COLOR"/>
+            <token name="color-page-bg" type="COLOR"/>
+            <token name="color-header-bg" type="COLOR"/>
+            <token name="color-footer-bg" type="COLOR"/>
+        </tokens>
+
+        <sets>
+            <set name="default">
+                <light>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000"/>
+                    <token name="color-primary" value="#1e293b"/>
+                    <token name="color-secondary" value="#64748b"/>
+                    <token name="color-background" value="#ffffff"/>
+                    <token name="color-foreground" value="#334155"/>
+                    <token name="color-foreground-strong" value="#0f172a"/>
+                    <token name="color-muted" value="#64748b"/>
+                    <token name="color-subtle" value="#f8fafc"/>
+                    <token name="color-border" value="#e2e8f0"/>
+                    <token name="color-link" value="#1e293b"/>
+                    <token name="color-link-hover" value="#1e40af"/>
+                    <token name="color-success" value="#16a34a"/>
+                    <token name="color-warning" value="#d97706"/>
+                    <token name="color-danger" value="#dc2626"/>
+                    <token name="color-page-bg" value="#f8fafc"/>
+                    <token name="color-header-bg" value="#ffffff"/>
+                    <token name="color-footer-bg" value="#ffffff"/>
+                </light>
+                <dark>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000"/>
+                    <token name="color-primary" value="#ffffff"/>
+                    <token name="color-secondary" value="#94a3b8"/>
+                    <token name="color-background" value="#1e293b"/>
+                    <token name="color-foreground" value="#f1f5f9"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#94a3b8"/>
+                    <token name="color-subtle" value="#0f172a"/>
+                    <token name="color-border" value="#334155"/>
+                    <token name="color-link" value="#ffffff"/>
+                    <token name="color-link-hover" value="#1d4ed8"/>
+                    <token name="color-success" value="#4ade80"/>
+                    <token name="color-warning" value="#fbbf24"/>
+                    <token name="color-danger" value="#f87171"/>
+                    <token name="color-page-bg" value="#0f172a"/>
+                    <token name="color-header-bg" value="#1e293b"/>
+                    <token name="color-footer-bg" value="#1e293b"/>
+                </dark>
+            </set>
+            <set name="blue">
+                <light>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000000"/>
+                    <token name="color-primary" value="#2563eb"/>
+                    <token name="color-secondary" value="#1e3a8a"/>
+                    <token name="color-background" value="#ffffff"/>
+                    <token name="color-foreground" value="#334155"/>
+                    <token name="color-foreground-strong" value="#172554"/>
+                    <token name="color-muted" value="#64748b"/>
+                    <token name="color-subtle" value="#eff6ff"/>
+                    <token name="color-border" value="#dbeafe"/>
+                    <token name="color-link" value="#2563eb"/>
+                    <token name="color-link-hover" value="#1d4ed8"/>
+                    <token name="color-success" value="#16a34a"/>
+                    <token name="color-warning" value="#d97706"/>
+                    <token name="color-danger" value="#dc2626"/>
+                    <token name="color-page-bg" value="#eff6ff"/>
+                    <token name="color-header-bg" value="#172554"/>
+                    <token name="color-footer-bg" value="#172554"/>
+                </light>
+                <dark>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000000"/>
+                    <token name="color-primary" value="#3b82f6"/>
+                    <token name="color-secondary" value="#1e3a8a"/>
+                    <token name="color-background" value="#172554"/>
+                    <token name="color-foreground" value="#dbeafe"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#64748b"/>
+                    <token name="color-subtle" value="#0f172a"/>
+                    <token name="color-border" value="#1e40af"/>
+                    <token name="color-link" value="#3b82f6"/>
+                    <token name="color-link-hover" value="#93c5fd"/>
+                    <token name="color-success" value="#4ade80"/>
+                    <token name="color-warning" value="#fbbf24"/>
+                    <token name="color-danger" value="#f87171"/>
+                    <token name="color-page-bg" value="#0f172a"/>
+                    <token name="color-header-bg" value="#172554"/>
+                    <token name="color-footer-bg" value="#172554"/>
+                </dark>
+            </set>
+            <set name="gold">
+                <light>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000000"/>
+                    <token name="color-primary" value="#d97706"/>
+                    <token name="color-secondary" value="#78350f"/>
+                    <token name="color-background" value="#ffffff"/>
+                    <token name="color-foreground" value="#44403c"/>
+                    <token name="color-foreground-strong" value="#1c1917"/>
+                    <token name="color-muted" value="#78716c"/>
+                    <token name="color-subtle" value="#fffbeb"/>
+                    <token name="color-border" value="#fef3c7"/>
+                    <token name="color-link" value="#d97706"/>
+                    <token name="color-link-hover" value="#b45309"/>
+                    <token name="color-success" value="#16a34a"/>
+                    <token name="color-warning" value="#ca8a04"/>
+                    <token name="color-danger" value="#dc2626"/>
+                    <token name="color-page-bg" value="#fffbeb"/>
+                    <token name="color-header-bg" value="#d97706"/>
+                    <token name="color-footer-bg" value="#d97706"/>
+                </light>
+                <dark>
+                    <token name="font-sans" value="Inter, system-ui, sans-serif"/>
+                    <token name="font-heading" value="Inter, system-ui, sans-serif"/>
+                    <token name="color-white" value="#ffffff"/>
+                    <token name="color-black" value="#000000"/>
+                    <token name="color-primary" value="#fbbf24"/>
+                    <token name="color-secondary" value="#b45309"/>
+                    <token name="color-background" value="#292524"/>
+                    <token name="color-foreground" value="#e7e5e4"/>
+                    <token name="color-foreground-strong" value="#ffffff"/>
+                    <token name="color-muted" value="#a8a29e"/>
+                    <token name="color-subtle" value="#1c1917"/>
+                    <token name="color-border" value="#57534e"/>
+                    <token name="color-link" value="#fbbf24"/>
+                    <token name="color-link-hover" value="#f59e0b"/>
+                    <token name="color-success" value="#4ade80"/>
+                    <token name="color-warning" value="#facc15"/>
+                    <token name="color-danger" value="#f87171"/>
+                    <token name="color-page-bg" value="#1c1917"/>
+                    <token name="color-header-bg" value="#d97706"/>
+                    <token name="color-footer-bg" value="#d97706"/>
+                </dark>
+            </set>
+        </sets>
+    </styles>
+
+    <components>
+        <component name="content_header">
+            <content>CONTENT_HEADER</content>
+            <attributes>
+                <attribute name="injected-containers-disabled" description="Set to true to render child nodes directly without a layout container." default="false">
+                    <option value="true"/>
+                    <option value="false"/>
+                </attribute>
+                <attribute name="injected-containers-class" description="Optional CSS class appended to the layout container, defining the children max-width.">
+                    <option value="max-width-narrow"/>
+                    <option value="max-width-wide"/>
+                    <option value="max-width-full"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>sticky</class>
+                <class>surface</class>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="content_footer">
+            <content>CONTENT_FOOTER</content>
+            <attributes>
+                <attribute name="injected-containers-disabled" description="Set to true to render child nodes directly without a layout container." default="false">
+                    <option value="true"/>
+                    <option value="false"/>
+                </attribute>
+                <attribute name="injected-containers-class" description="Optional CSS class appended to the layout container, defining the children max-width.">
+                    <option value="max-width-narrow"/>
+                    <option value="max-width-wide"/>
+                    <option value="max-width-full"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>surface</class>
+                <class>centered</class>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="content_body">
+            <content>CONTENT_BODY</content>
+            <attributes>
+                <attribute name="injected-containers-disabled" description="Set to true to render child nodes directly without a layout container." default="false">
+                    <option value="true"/>
+                    <option value="false"/>
+                </attribute>
+                <attribute name="injected-containers-class" description="Optional CSS class appended to the layout container, defining the children max-width.">
+                    <option value="max-width-narrow"/>
+                    <option value="max-width-wide"/>
+                    <option value="max-width-full"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="sheet">
+            <content>SHEET</content>
+            <classes>
+                <class>aspect-square</class>
+                <class>aspect-video</class>
+            </classes>
+        </component>
+        <component name="slide">
+            <content>SLIDE</content>
+            <attributes>
+                <attribute name="aspect-ratio" default="4:3" description="Aspect ratio of the slide frame.">
+                    <option value="1:1"/>
+                    <option value="4:3"/>
+                    <option value="16:9"/>
+                    <option value="3:2"/>
+                </attribute>
+                <attribute name="width" description="Explicit CSS width of the slide container (e.g. 600px, 50vw). Defaults to filling available space."/>
+                <attribute name="bg-image" description="URL for the slide background image. Set as CSS background covering the full slide area."/>
+                <attribute name="overlay" default="false" description="Enable semi-transparent dark overlay over the background image for improved text readability.">
+                    <option value="true"/>
+                    <option value="false"/>
+                </attribute>
+                <attribute name="content-align-x" description="Optional horizontal alignment override for child content. When unset, children retain their own alignment.">
+                    <option value="left"/>
+                    <option value="center"/>
+                    <option value="right"/>
+                </attribute>
+                <attribute name="content-align-y" default="center" description="Vertical alignment of content within the slide frame.">
+                    <option value="top"/>
+                    <option value="center"/>
+                    <option value="bottom"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>hero</class>
+                <class>surface</class>
+                <class>shadowed</class>
+            </classes>
+        </component>
+        <component name="search_bar">
+            <content>SEARCH_BAR</content>
+            <attributes>
+                <attribute name="placeholder" description="Optional placeholder text shown for the search field."/>
+                <attribute name="aria-label" description="Optional label for better assistive technology support."/>
+            </attributes>
+            <classes>
+                <class>variant-inline</class>
+                <class>outlined</class>
+                <class>rounded</class>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="menu">
+            <content>MENU</content>
+            <attributes>
+                <attribute name="aria-label" description="Optional label for better assistive technology support."/>
+            </attributes>
+            <classes>
+                <class>variant-inline</class>
+                <class>compact</class>
+            </classes>
+        </component>
+        <component name="menu_item">
+            <content>MENU_ITEM</content>
+            <attributes>
+                <!-- Forwarded from this item's nested link node (see cmp_menu_item fragment). -->
+                <attribute name="target" description="Optional target for the rendered menu link.">
+                    <option value="_self"/>
+                    <option value="_blank"/>
+                    <option value="_parent"/>
+                    <option value="_top"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>highlighted</class>
+                <class>muted</class>
+            </classes>
+        </component>
+        <component name="section">
+            <content>SECTION</content>
+            <classes>
+                <class>outlined</class>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="container">
+            <content>SECTION</content>
+            <classes>
+                <class>max-width-narrow</class>
+                <class>max-width-wide</class>
+                <class>max-width-full</class>
+            </classes>
+        </component>
+        <component name="two_column_layout">
+            <content>TWO_COLUMN_LAYOUT</content>
+            <classes>
+                <class>compact</class>
+                <class>spacious</class>
+            </classes>
+        </component>
+        <component name="three_column_layout">
+            <content>THREE_COLUMN_LAYOUT</content>
+            <classes>
+                <class>compact</class>
+                <class>spacious</class>
+            </classes>
+        </component>
+        <component name="column_node">
+            <content>COLUMN_NODE</content>
+            <classes>
+                <class>surface</class>
+                <class>centered</class>
+            </classes>
+        </component>
+        <component name="card_layout">
+            <content>CARD_LAYOUT</content>
+            <classes>
+                <class>compact</class>
+                <class>spacious</class>
+            </classes>
+        </component>
+        <component name="card">
+            <content>CARD</content>
+            <!-- <classes>
+                <class>surface</class>
+                <class>shadowed</class>
+                <class>rounded</class>
+                <class>align-center</class>
+                <class>align-end</class>
+            </classes> -->
+        </component>
+        <component name="tab_layout">
+            <content>TAB_LAYOUT</content>
+            <classes>
+                <class>align-left</class>
+                <class>align-center</class>
+                <class>align-right</class>
+                <class>vertical</class>
+                <class>boxed</class>
+            </classes>
+        </component>
+        <component name="tab">
+            <content>TAB</content>
+            <classes>
+                <class>active</class>
+                <class>highlighted</class>
+            </classes>
+        </component>
+        <component name="time_line_layout">
+            <content>TIME_LINE_LAYOUT</content>
+            <classes>
+                <class>alternating</class>
+                <class>horizontal</class>
+                <class>compact</class>
+                <class>spacious</class>
+            </classes>
+        </component>
+        <component name="time_line_item">
+            <content>TIME_LINE_ITEM</content>
+            <classes>
+                <class>highlighted</class>
+                <class>muted</class>
+            </classes>
+        </component>
+        <component name="accordion_layout">
+            <content>ACCORDION_LAYOUT</content>
+            <classes>
+                <class>horizontal</class>
+                <class>separated</class>
+                <class>bordered</class>
+            </classes>
+        </component>
+        <component name="accordion_item">
+            <content>ACCORDION_ITEM</content>
+            <classes>
+                <class>active</class>
+                <class>highlighted</class>
+            </classes>
+        </component>
+        <component name="grid_layout">
+            <content>GRID_LAYOUT</content>
+            <classes>
+                <class>compact</class>
+                <class>spacious</class>
+                <class>masonry</class>
+                <class>cols-2</class>
+                <class>cols-3</class>
+                <class>cols-4</class>
+                <class>space-below</class>
+                <class>space-above</class>
+            </classes>
+        </component>
+        <component name="grid_item">
+            <content>GRID_ITEM</content>
+            <classes>
+                <class>surface</class>
+                <class>rounded</class>
+                <class>centered</class>
+                <class>zoom</class>
+                <class>aspect-square</class>
+                <class>aspect-video</class>
+                <class>aspect-4-3</class>
+                <class>aspect-3-2</class>
+                <class>aspect-2-3</class>
+                <class>aspect-9-16</class>
+            </classes>
+        </component>
+        <component name="dropdown">
+            <content>DROPDOWN</content>
+            <attributes>
+                <attribute name="placeholder" description="Optional helper text shown for searchable dropdown variants."/>
+            </attributes>
+            <classes>
+                <class>compact</class>
+                <class>spacious</class>
+                <class>outlined</class>
+            </classes>
+        </component>
+        <component name="dropdown_item">
+            <content>DROPDOWN_ITEM</content>
+            <classes>
+                <class>highlighted</class>
+                <class>muted</class>
+            </classes>
+        </component>
+        <component name="headline">
+            <content>HEADLINE</content>
+            <classes>
+                <class>text-center</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+                <class>footer__heading</class>
+            </classes>
+        </component>
+        <component name="table">
+            <content>TABLE</content>
+            <classes>
+                <class>table-separated</class>
+                <class>table-borderless</class>
+                <class>table-striped</class>
+                <class>table-hover</class>
+                <class>table-compact</class>
+                <class>table-spacious</class>
+                <class>table-header-sticky</class>
+                <class>text-start</class>
+                <class>text-center</class>
+                <class>text-end</class>
+            </classes>
+        </component>
+        <component name="table_row">
+            <content>TABLE_ROW</content>
+            <classes>
+                <class>muted</class>
+                <class>highlighted</class>
+            </classes>
+        </component>
+        <component name="table_cell">
+            <content>TABLE_CELL</content>
+            <classes>
+                <class>nowrap</class>
+                <class>muted</class>
+                <class>highlighted</class>
+                <class>text-start</class>
+                <class>text-center</class>
+                <class>text-end</class>
+            </classes>
+        </component>
+        <component name="collapsible_section">
+            <content>COLLAPSIBLE_SECTION</content>
+            <attributes>
+                <attribute name="preview-height" default="150px" description="Height of content visible when section is collapsed (e.g., 150px, 30vh)"/>
+            </attributes>
+            <classes>
+                <class>surface</class>
+                <class>outlined</class>
+            </classes>
+        </component>
+        <component name="paragraph">
+            <content>PARAGRAPH</content>
+            <classes>
+                <class>size-large</class>
+                <class>size-small</class>
+                <class>muted</class>
+                <class>lead</class>
+                <class>text-start</class>
+                <class>text-center</class>
+                <class>text-end</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+                <class>two-columns</class>
+                <class>three-columns</class>
+                <class>mt-4</class>
+            </classes>
+        </component>
+        <component name="text">
+            <content>TEXT</content>
+            <classes>
+                <class>size-large</class>
+                <class>size-small</class>
+                <class>muted</class>
+                <class>lead</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+            </classes>
+        </component>
+        <component name="quote">
+            <content>QUOTE</content>
+            <attributes>
+                <attribute name="author" description="Optional author name displayed below the quote."/>
+            </attributes>
+            <classes>
+                <class>size-small</class>
+                <class>size-large</class>
+                <class>align-left</class>
+                <class>align-center</class>
+                <class>align-right</class>
+                <class>highlighted</class>
+                <class>muted</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+            </classes>
+        </component>
+        <component name="comment">
+            <content>COMMENT</content>
+            <classes>
+                <class>primary</class>
+                <class>success</class>
+                <class>warning</class>
+                <class>danger</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+            </classes>
+        </component>
+        <component name="code">
+            <content>CODE</content>
+            <attributes>
+                <attribute name="syntax" default="plain" description="Optional language hint used for code presentation.">
+                    <option value="plain"/>
+                    <option value="c"/>
+                    <option value="java"/>
+                    <option value="python"/>
+                    <option value="bash"/>
+                    <option value="sql"/>
+                    <option value="html"/>
+                    <option value="xml"/>
+                    <option value="yaml"/>
+                    <option value="markdown"/>
+                    <option value="css"/>
+                    <option value="javascript"/>
+                    <option value="makefile"/>
+                    <option value="rust"/>
+                    <option value="ruby"/>
+                    <option value="php"/>
+                    <option value="vb"/>
+                </attribute>
+                <attribute name="filename" description="Optional file name or title shown above the code block."/>
+            </attributes>
+            <classes>
+                <class>nowrap</class>
+                <class>outlined</class>
+            </classes>
+        </component>
+        <component name="list">
+            <content>LIST</content>
+            <attributes>
+                <attribute name="marker" description="Optional marker style preset for the list.">
+                    <option value="none"/>
+                    <option value="circle"/>
+                    <option value="square"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>variant-inline</class>
+                <class>compact</class>
+                <class>spacious</class>
+                <class>social-list</class>
+            </classes>
+        </component>
+        <component name="list_item">
+            <content>LIST_ITEM</content>
+            <classes>
+                <class>muted</class>
+                <class>highlighted</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+            </classes>
+        </component>
+        <component name="link">
+            <content>LINK</content>
+            <attributes>
+                <attribute name="target" default="_self" description="Optional anchor target attribute.">
+                    <option value="_self"/>
+                    <option value="_blank"/>
+                    <option value="_parent"/>
+                    <option value="_top"/>
+                </attribute>
+                <attribute name="rel" description="Optional rel attribute passed through to the rendered anchor."/>
+            </attributes>
+            <classes>
+                <class>btn</class>
+                <class>btn-primary</class>
+                <class>btn-secondary</class>
+                <class>btn-sm</class>
+                <class>btn-lg</class>
+                <class>text-primary</class>
+                <class>text-muted</class>
+                <class>text-white</class>
+                <class>text-success</class>
+                <class>text-warning</class>
+                <class>text-danger</class>
+            </classes>
+        </component>
+        <component name="anchor">
+            <content>ANCHOR</content>
+            <attributes>
+                <attribute name="target" default="_self" description="Optional anchor target attribute.">
+                    <option value="_self"/>
+                    <option value="_blank"/>
+                    <option value="_parent"/>
+                    <option value="_top"/>
+                </attribute>
+                <attribute name="rel" description="Optional rel attribute passed through to the rendered anchor."/>
+            </attributes>
+            <classes>
+                <class>variant-inline</class>
+                <class>variant-outlined</class>
+                <class>variant-rounded</class>
+            </classes>
+        </component>
+        <component name="image">
+            <content>IMAGE</content>
+            <attributes>
+                <attribute name="height" description="Optional explicit rendered height for the image element."/>
+                <attribute name="width" description="Optional explicit rendered width for the image element."/>
+                <attribute name="loading" description="Optional browser loading behavior for the image.">
+                    <option value="lazy"/>
+                    <option value="eager"/>
+                </attribute>
+                <attribute name="caption-position" description="Optional placement preset for the image caption.">
+                    <option value="above"/>
+                    <option value="below"/>
+                    <option value="overlay"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>width-full</class>
+                <class>width-semi-full</class>
+                <class>width-half</class>
+                <class>width-one-quarter</class>
+                <class>wrap-text</class>
+                <class>align-left</class>
+                <class>align-center</class>
+                <class>align-right</class>
+                <class>rounded</class>
+                <class>shadowed</class>
+                <class>framed</class>
+                <class>icon</class>
+            </classes>
+        </component>
+        <component name="video">
+            <content>VIDEO</content>
+            <attributes>
+                <attribute name="autoplay" default="0" description="Controls whether playback should start automatically.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="loop" default="0" description="Controls whether the video should restart automatically after finishing.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="controls" default="1" description="Controls whether the native video controls should be shown.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="mute" default="0" description="Controls whether playback should start muted.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="height" description="Optional explicit rendered height for the video element."/>
+                <attribute name="width" description="Optional explicit rendered width for the video element."/>
+                <attribute name="caption-position" description="Optional placement preset for the video caption.">
+                    <option value="above"/>
+                    <option value="overlay"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>width-full</class>
+                <class>width-semi-full</class>
+                <class>wrap-text</class>
+                <class>align-right</class>
+                <class>align-left</class>
+                <class>rounded</class>
+                <class>shadowed</class>
+                <class>framed</class>
+            </classes>
+        </component>
+        <component name="youtube_video">
+            <content>YOUTUBE_VIDEO</content>
+            <attributes>
+                <attribute name="autoplay" default="0" description="Controls whether playback should start automatically.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="loop" default="0" description="Controls whether the embedded video should repeat.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="controls" default="1" description="Controls whether the YouTube player controls should be shown.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="mute" default="0" description="Controls whether playback should start muted.">
+                    <option value="0"/>
+                    <option value="1"/>
+                </attribute>
+                <attribute name="language" description="Optional language or locale hint for the embedded player."/>
+                <attribute name="height" description="Optional explicit rendered height for the iframe."/>
+                <attribute name="width" description="Optional explicit rendered width for the iframe."/>
+                <attribute name="caption-position" description="Optional placement preset for the YouTube caption.">
+                    <option value="above"/>
+                    <option value="overlay"/>
+                </attribute>
+            </attributes>
+            <classes>
+                <class>width-full</class>
+                <class>width-semi-full</class>
+                <class>wrap-text</class>
+                <class>align-right</class>
+                <class>align-left</class>
+                <class>rounded</class>
+                <class>shadowed</class>
+                <class>framed</class>
+            </classes>
+        </component>
+        <component name="audio">
+            <content>AUDIO</content>
+            <classes>
+                <class>compact</class>
+                <class>surface</class>
+                <class>variant-rounded</class>
+            </classes>
+        </component>
+    </components>
+</theme>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+    <xs:element name="theme">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="styles" type="stylesType" minOccurs="0"/>
+                <xs:element name="components" type="componentsType"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:string" use="required"/>
+            <xs:attribute name="name" type="xs:string" use="required"/>
+            <xs:attribute name="description" type="xs:string" use="required"/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="componentsType">
+        <xs:sequence>
+            <xs:element name="component" type="componentType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="stylesType">
+        <xs:sequence>
+            <xs:element name="tokens" type="styleTokensType" minOccurs="0"/>
+            <xs:element name="sets" type="styleSetsType" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="styleTokensType">
+        <xs:sequence>
+            <xs:element name="token" type="styleTokenType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="styleTokenType">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+        <xs:attribute name="type" type="styleTokenTypeEnum" use="required"/>
+        <xs:attribute name="description" type="xs:string" use="optional"/>
+    </xs:complexType>
+
+    <xs:simpleType name="styleTokenTypeEnum">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="COLOR"/>
+            <xs:enumeration value="FONT_FAMILY"/>
+            <xs:enumeration value="MEASURE"/>
+            <xs:enumeration value="EXPRESSION"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="styleSetsType">
+        <xs:sequence>
+            <xs:element name="set" type="styleSetType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="styleSetType">
+        <xs:sequence>
+            <xs:element name="light" type="styleSetModeType"/>
+            <xs:element name="dark" type="styleSetModeType" minOccurs="0"/>
+        </xs:sequence>
+        <xs:attribute name="name" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="styleSetModeType">
+        <xs:sequence>
+            <xs:element name="token" type="styleSetTokenType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="styleSetTokenType">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+        <xs:attribute name="value" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="componentType">
+        <xs:sequence>
+            <xs:element name="content" type="xs:string" maxOccurs="unbounded"/>
+            <xs:element name="attributes" type="attributesType" minOccurs="0"/>
+            <xs:element name="classes" type="classesType" minOccurs="0"/>
+        </xs:sequence>
+        <xs:attribute name="name" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="attributesType">
+        <xs:sequence>
+            <xs:element name="attribute" type="attributeType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="attributeType">
+        <xs:sequence>
+            <xs:element name="option" type="optionType" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="name" type="xs:string" use="required"/>
+        <xs:attribute name="required" type="xs:boolean" use="optional"/>
+        <xs:attribute name="description" type="xs:string" use="optional"/>
+        <xs:attribute name="default" type="xs:string" use="optional"/>
+    </xs:complexType>
+
+    <xs:complexType name="optionType">
+        <xs:attribute name="value" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="classesType">
+        <xs:sequence>
+            <xs:element name="class" type="xs:string" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+</xs:schema>

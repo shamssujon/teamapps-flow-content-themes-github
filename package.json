@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  },
+  "scripts": {
+    "start": "java -jar teamapps-flow-ssg-1.0-SNAPSHOT-studio.jar --theme-dir themes --content-json themes/bgf/sample.content.json",
+    "watchCss": "npx @tailwindcss/cli -i ./themes/default/tailwind/tailwind.css -o ./themes/default/assets/css/style.css --watch",
+    "buildCss": "npx @tailwindcss/cli -i ./themes/default/tailwind/tailwind.css -o ./themes/default/assets/css/style.css",
+    "watchCss:bgf": "npx @tailwindcss/cli -i ./themes/bgf/tailwind/tailwind.css -o ./themes/bgf/assets/css/style.css --watch",
+    "buildCss:bgf": "npx @tailwindcss/cli -i ./themes/bgf/tailwind/tailwind.css -o ./themes/bgf/assets/css/style.css && node ./themes/bgf/tailwind/postprocess-css.js"
+  }
+}

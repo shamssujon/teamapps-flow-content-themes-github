@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<!--/*
+Component template purpose:
+- Provides the shared fragment library used to render individual content nodes and node lists.
+- Maps resolved component names to Thymeleaf fragments via the cmp_* naming convention.
+- Encapsulates component-level HTML structure while reusing shared helper utilities from the page render context.
+
+Available template variables and helpers:
+- tmplUtil: Component and style helper utilities.
+  Available helpers:
+  - pageStyleSet(): resolves the effective page style-set with default fallback
+  - styleSet(node): resolves the effective style-set for a content node
+  - styleTokens(node): exposes resolved light-mode style tokens for a node
+  - componentName(node): resolves the component name for a node
+  - componentTmplName(node): resolves the Thymeleaf fragment name for a node
+  - componentClasses(node): composes the rendered CSS classes for a node
+  - filterNodesByComponent(nodes, inclusive, componentNames...): includes (inclusive=true) or excludes (inclusive=false) nodes by their component name
+  - appendClasses(node, classNames...): appends CSS classes to a node and returns that updated node
+  - unsupportedComponent(node): builds the fallback text for unsupported nodes
+  - debug(obj): dumps debug information for a node or object
+- linkUtil: Link helper utilities.
+  Available helpers:
+  - href(linkNode): resolves the href for a LinkNode
+  - href(anchorNode): resolves the href for an AnchorNode
+  - elementId(node): builds the DOM id for a content node
+- assetsUtil: Asset URL helper utilities.
+  Available helpers:
+  - imageSrc(node): resolves the preview/media URL for an ImageNode
+  - videoSrc(node): resolves the preview/media URL for a VideoNode
+  - audioSrc(node): resolves the preview/media URL for an AudioNode
+  - assetSrc(collection, resourceId): resolves a generic asset URL from collection and resource id
+- cssAssets: Ordered list of theme stylesheet URLs, mainly relevant to page.html but still available in this context.
+- page: The current PageContent object, available when component fragments need page-level context.
+- nodes: Ordered root content nodes for the current page, primarily consumed by page.html.
+
+Fragment contracts:
+- render* fragments: helper fragments to support component rendering.
+- cmp_* fragments: each fragment accepts one node parameter and renders the corresponding component wrapper.
+*/-->
+<html lang="en" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeamApps Flow SSG - Components</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body class="page-root">
+
+<!--/*
+Renders an ordered list of ContentNode values by delegating to the matching cmp_* fragment.
+*/-->
+<th:block th:fragment="renderNodes(nodes)">
+    <th:block th:each="node : ${nodes}" th:with="nodeTemplate=${tmplUtil.componentTmplName(node)}"><th:block th:replace="~{components :: ${nodeTemplate}(${node})}"></th:block></th:block>
+</th:block>
+
+<!--/*
+Renders existing containers directly, injects containers around other nodes, and injects containers inside sections.
+*/-->
+<th:block th:fragment="renderContainerNodes(nodes, containerClass)">
+    <th:block th:each="node : ${nodes}" th:with="nodeTemplate=${tmplUtil.componentTmplName(node)}">
+        <th:block th:switch="${nodeTemplate}">
+            <th:block th:case="'cmp_section'">
+                <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderContainerNodes(${node.childNodes}, ${containerClass})})}"></th:block>
+            </th:block>
+            <th:block th:case="'cmp_container'">
+                <th:block th:replace="~{components :: cmp_container(${node})}"></th:block>
+            </th:block>
+            <th:block th:case="*">
+                <th:block th:replace="~{components :: renderContainer(null, ${containerClass}, ~{components :: ${nodeTemplate}(${node})})}"></th:block>
+            </th:block>
+        </th:block>
+    </th:block>
+</th:block>
+
+<!--/*
+Fallback renderer for unsupported or unresolved component variants.
+Available fields:
+- none
+*/-->
+<th:block th:fragment="cmp_unsupported(node)">
+    <div class="cmp cmp-unsupported" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${tmplUtil.unsupportedComponent(node)}">
+        Unsupported component: CUSTOM_COMPONENT
+        <pre th:text="${tmplUtil.debug(node)}">...</pre>
+    </div>
+</th:block>
+
+<!--/*
+Renders the page header and optionally injects one container around the composed header layout.
+Available fields:
+- node.childNodes: ordered header content nodes
+*/-->
+<th:block th:fragment="cmp_content_header(node)"
+          th:with="injectedContainersDisabled=${node.attributes['injected-containers-disabled'] == 'true'}">
+    <header class="cmp cmp-content_header" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}"
+            th:with="filteredNodes=${tmplUtil.filterNodesByComponent(node.childNodes, false, 'cmp_search_bar', 'cmp_menu', 'cmp_headline')}">
+        <th:block th:replace="${injectedContainersDisabled}
+                ? ~{components :: renderContentHeader(${node.childNodes})}
+                : ~{components :: renderContainer(null, ${node.attributes['injected-containers-class']}, ~{components :: renderContentHeader(${node.childNodes})})}"></th:block>
+        <th:block th:replace="${injectedContainersDisabled}
+                ? ~{components :: renderNodes(${filteredNodes})}
+                : ~{components :: renderContainerNodes(${filteredNodes}, ${node.attributes['injected-containers-class']})}"></th:block>
+    </header>
+</th:block>
+
+<!--/*
+Composes header child nodes into the header-specific layout passed to cmp_content_header.
+Headline components render as the brand, menus as navigation, search bars as actions,
+and all remaining components render after the primary header row.
+*/-->
+<th:block th:fragment="renderContentHeader(childNodes)">
+    <div class="header__inner">
+        <a class="header__brand" href="/" aria-label="Homepage">
+            <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_headline')})}"></th:block>
+            <!-- <span class="cmp cmp-text size-small">This page demonstrates all available theme components with neutral sample content.</span> -->
+        </a>
+        <nav class="header__nav">
+            <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_menu')})}"></th:block>
+        </nav>
+        <div class="header__actions">
+            <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_search_bar')})}"></th:block>
+            <button class="header__icon-button header__theme-toggle" type="button" aria-label="Switch to dark mode" data-theme-toggle>
+                <svg class="header__theme-icon header__theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2V4"></path>
+                    <path d="M12 20V22"></path>
+                    <path d="M4.93 4.93L6.34 6.34"></path>
+                    <path d="M17.66 17.66L19.07 19.07"></path>
+                    <path d="M2 12H4"></path>
+                    <path d="M20 12H22"></path>
+                    <path d="M4.93 19.07L6.34 17.66"></path>
+                    <path d="M17.66 6.34L19.07 4.93"></path>
+                </svg>
+                <svg class="header__theme-icon header__theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M20 15.5A8.5 8.5 0 1 1 8.5 4a7 7 0 0 0 11.5 11.5Z"></path>
+                </svg>
+            </button>
+            <button class="header__hamburger" type="button" aria-label="Open menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 12h18"></path>
+                    <path d="M3 6h18"></path>
+                    <path d="M3 18h18"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile menu offcanvas -->
+    <div class="offcanvas" id="offcanvasNav">
+        <div class="offcanvas__header">
+            <button class="offcanvas__close" type="button" aria-label="Close menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18"></path>
+                    <path d="M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        <div class="offcanvas__body">
+            <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_search_bar')})}"></th:block>
+            <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_menu')})}"></th:block>
+        </div>
+    </div>
+
+    <!-- Offcanvas backdrop -->
+    <div class="offcanvas__backdrop"></div>
+</th:block>
+
+<!--/*
+Renders a navigation menu wrapper.
+Available fields:
+- node.menuType: semantic menu variant
+- node.items: ordered menu_item children
+*/-->
+<th:block th:fragment="cmp_menu(node)">
+    <ul class="cmp cmp-menu" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-menu-type=${node.menuType}, aria-label=${node.attributes['aria-label']}">
+        <li th:replace="~{components :: renderNodes(${node.items})}"><a href="#">Sample menu item</a></li>
+    </ul>
+</th:block>
+
+<!--/*
+Renders one menu entry with optional nested sub-items.
+Available fields:
+- node.linkNode: primary link rendered for this menu entry
+- node.subItems: nested menu_item children
+- node.selected: selection state for styling
+*/-->
+<th:block th:fragment="cmp_menu_item(node)">
+    <li class="cmp cmp-menu_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:classappend="|${node.selected ? ' is-selected' : ''}${!#lists.isEmpty(node.subItems) ? ' has-submenu' : ''}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-selected=${node.selected}, aria-haspopup=${!#lists.isEmpty(node.subItems) ? 'true' : null}">
+        <a class="cmp cmp-link nav-link" th:id="${linkUtil.elementId(node.linkNode)}" th:class="|${tmplUtil.componentClasses(node.linkNode)} nav-link|" th:attr="data-style-set=${tmplUtil.styleSet(node.linkNode)}, data-link-type=${node.linkNode.anchorType}" th:href="${linkUtil.href(node.linkNode)}" th:target="${node.linkNode.attributes['target']}" href="#">
+            <span class="cmp-link__label" th:text="${node.linkNode.text}">Sample menu link</span>
+            <svg th:if="${!#lists.isEmpty(node.subItems)}" class="nav-link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </a>
+        <ul th:if="${!#lists.isEmpty(node.subItems)}" class="submenu">
+            <li th:replace="~{components :: renderNodes(${node.subItems})}"><a href="#">Sample sub menu item</a></li>
+        </ul>
+    </li>
+</th:block>
+
+<!--/*
+Renders a search area with optional helper content.
+Available fields:
+- node.childNodes: supporting content rendered next to the search input
+*/-->
+<th:block th:fragment="cmp_search_bar(node)">
+    <div class="cmp cmp-search_bar" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <label class="search" th:attr="aria-label=${node.attributes['aria-label']}">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20L16.65 16.65"></path>
+            </svg>
+            <input class="search-input" type="search" th:attr="placeholder=${node.attributes['placeholder']} ?: 'Search...'">
+        </label>
+        <th:block th:replace="~{components :: renderNodes(${node.childNodes})}"></th:block>
+    </div>
+</th:block>
+
+<!--/*
+Renders the page footer, injecting containers around non-container children by default.
+Available fields:
+- node.childNodes: ordered footer content nodes
+*/-->
+<th:block th:fragment="cmp_content_footer(node)"
+          th:with="injectedContainersDisabled=${node.attributes['injected-containers-disabled'] == 'true'}">
+    <footer class="cmp cmp-content_footer" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="${injectedContainersDisabled}
+                ? ~{components :: renderNodes(${node.childNodes})}
+                : ~{components :: renderContainerNodes(${node.childNodes}, ${node.attributes['injected-containers-class']})}"></th:block>
+        
+    </footer>
+</th:block>
+
+<!--/*
+Renders the main page body, injecting containers around non-container children by default.
+Available fields:
+- node.childNodes: ordered body content nodes
+*/-->
+<th:block th:fragment="cmp_content_body(node)"
+          th:with="injectedContainersDisabled=${node.attributes['injected-containers-disabled'] == 'true'}">
+    <main class="cmp cmp-content_body" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="${injectedContainersDisabled}
+                ? ~{components :: renderNodes(${node.childNodes})}
+                : ~{components :: renderContainerNodes(${node.childNodes}, ${node.attributes['injected-containers-class']})}"></th:block>
+    </main>
+</th:block>
+
+<!--/*
+Renders a spreadsheet-style sheet with a scrolling viewport.
+The inner viewport scrolls both axes when child TABLE content overflows.
+Available fields:
+- node.childNodes: ordered sheet content nodes (typically TABLE components)
+*/-->
+<th:block th:fragment="cmp_sheet(node)">
+    <section class="cmp cmp-sheet" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|"
+             th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-sheet__viewport">
+            <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample sheet table content.</th:block>
+        </div>
+    </section>
+</th:block>
+
+<!--/*
+Renders a PowerPoint-style slide with a fixed-aspect-ratio frame.
+Content renders at a reference size (960×ratio) and is dynamically
+scaled to fit the visible frame via JS. See scripts.js for the scaling engine.
+
+Align-x attribute is OPTIONAL — when unset, children keep their own alignment.
+Align-y attribute controls vertical flex alignment within the stage.
+
+Available fields:
+- node.childNodes: ordered slide content nodes
+*/-->
+<th:block th:fragment="cmp_slide(node)">
+    <section class="cmp cmp-slide" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|"
+             th:attr="data-style-set=${tmplUtil.styleSet(node)}"
+             th:style="${node.attributes['width'] != null} ? |max-width: ${node.attributes['width']}| : ''">
+        <div class="cmp-slide__frame" th:attr="data-aspect-ratio=${node.attributes['aspect-ratio'] != null ? node.attributes['aspect-ratio'] : '4:3'}"
+             th:style="${node.attributes['bg-image'] != null} ? |background-image: url(${node.attributes['bg-image']})| : ''">
+            <div class="cmp-slide__overlay" th:if="${node.attributes['overlay'] == 'true'}"></div>
+            <div class="cmp-slide__stage"
+                 th:attr="data-align-x=${node.attributes['content-align-x']},
+                          data-align-y=${node.attributes['content-align-y'] != null ? node.attributes['content-align-y'] : 'center'}">
+                <div class="cmp-slide__content">
+                    <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample slide content.</th:block>
+                </div>
+            </div>
+        </div>
+    </section>
+</th:block>
+
+<!--/*
+Renders a generic semantic section.
+Available fields:
+- node.childNodes: ordered section content nodes
+*/-->
+<th:block th:fragment="cmp_section(node)">
+    <th:block th:replace="~{components :: renderSection(${node}, ~{components :: renderNodes(${node.childNodes})})}"></th:block>
+</th:block>
+
+<!--/*
+Renders section markup around nestedComponents.
+Parameters:
+- node: section node providing id, classes, and style set
+- nestedComponents: fragment expression rendered inside the section
+*/-->
+<th:block th:fragment="renderSection(node, nestedComponents)">
+    <section class="cmp cmp-section" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="${nestedComponents}"></th:block>
+    </section>
+</th:block>
+
+<!--/*
+Renders an explicit container content node through the shared renderContainer fragment.
+Available fields:
+- node.childNodes: ordered container content nodes
+*/-->
+<th:block th:fragment="cmp_container(node)">
+    <th:block th:replace="~{components :: renderContainer(${node}, null, ~{components :: renderNodes(${node.childNodes})})}"></th:block>
+</th:block>
+
+<!--/*
+Renders shared container markup around nestedComponents.
+Parameters:
+- containerNode: explicit container node providing id, classes, and style set, or null for an injected container
+- containerClass: optional class appended to the rendered container
+- nestedComponents: fragment expression rendered inside the container
+*/-->
+<th:block th:fragment="renderContainer(containerNode, containerClass, nestedComponents)"
+          th:with="explicitContainer=${containerNode != null}">
+    <div th:id="${explicitContainer ? linkUtil.elementId(containerNode) : null}"
+         th:class="|${explicitContainer ? tmplUtil.componentClasses(containerNode) : 'cmp cmp-container'}|"
+         th:classappend="${containerClass}"
+         th:attr="data-style-set=${explicitContainer ? tmplUtil.styleSet(containerNode) : null}">
+        <th:block th:replace="${nestedComponents}"></th:block>
+    </div>
+</th:block>
+
+<!--/*
+Renders a two-column layout wrapper.
+Available fields:
+- node.firstColumn: left column node
+- node.secondColumn: right column node
+*/-->
+<th:block th:fragment="cmp_two_column_layout(node)">
+    <div class="cmp cmp-two_column_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp cmp-column_node" th:replace="~{components :: cmp_column_node(${node.firstColumn})}">
+            <span class="cmp cmp-text">Sample column 1</span>
+        </div>
+        <div class="cmp cmp-column_node" th:replace="~{components :: cmp_column_node(${node.secondColumn})}">
+            <span class="cmp cmp-text">Sample column 2</span>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders a three-column layout wrapper.
+Available fields:
+- node.firstColumn: first column node
+- node.secondColumn: second column node
+- node.thirdColumn: third column node
+*/-->
+<th:block th:fragment="cmp_three_column_layout(node)">
+    <div class="cmp cmp-three_column_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp cmp-column_node" th:replace="~{components :: cmp_column_node(${node.firstColumn})}">
+            <p class="cmp paragraph">Sample column 1</p>
+        </div>
+        <div class="cmp cmp-column_node" th:replace="~{components :: cmp_column_node(${node.secondColumn})}">
+            <span class="cmp cmp-text">Sample column 2</span>
+        </div>
+        <div class="cmp cmp-column_node" th:replace="~{components :: cmp_column_node(${node.thirdColumn})}">
+            <span class="cmp cmp-text">Sample column 3</span>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders one generic column container.
+Available fields:
+- node.childNodes: ordered column content nodes
+*/-->
+<th:block th:fragment="cmp_column_node(node)">
+    <div class="cmp cmp-column_node" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <span class="cmp cmp-text" th:replace="~{components :: renderNodes(${node.childNodes})}">Sample column content.</span>
+    </div>
+</th:block>
+
+<!--/*
+Renders a card collection.
+Available fields:
+- node.cards: ordered card children
+*/-->
+<th:block th:fragment="cmp_card_layout(node)">
+    <section class="cmp cmp-card_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="~{components :: renderNodes(${node.cards})}">
+            <article class="cmp cmp-card">
+                <span class="cmp cmp-text">Sample card A</span>
+            </article>
+        </th:block>
+    </section>
+</th:block>
+
+<!--/*
+Renders one card item.
+Available fields:
+- node.childNodes: ordered card content nodes
+*/-->
+<th:block th:fragment="cmp_card(node)">
+    <div class="cmp cmp-card" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-card__body">
+            <th:block th:replace="~{components :: renderNodes(${node.childNodes})}"></th:block>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders a tab collection with tab bar and panels.
+Available fields:
+- node.tabNodes: ordered tab children (each with tabTitle, childNodes, classes)
+Layout classes:
+- align-left / align-right: tab bar alignment
+- vertical: side-by-side layout (collapses to horizontal scroll on mobile)
+- boxed: tab buttons with panel-connected appearance
+Tab node classes:
+- active: open this tab by default
+- highlighted: visual emphasis on the tab button
+*/-->
+<th:block th:fragment="cmp_tab_layout(node)">
+    <div class="cmp cmp-tab_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-tab_nav" role="tablist" aria-label="Tab navigation">
+            <button th:each="tabNode : ${node.tabNodes}"
+                    type="button"
+                    class="cmp-tab_button"
+                    role="tab"
+                    th:classappend="(${#lists.contains(tabNode.classes, 'active')} ? ' active' : '') + (${#lists.contains(tabNode.classes, 'highlighted')} ? ' highlighted' : '')"
+                    th:attr="aria-selected=false,
+                             aria-controls=${linkUtil.elementId(tabNode)},
+                             id=|tab-${tabNode.contentNodeId}|"
+                    th:text="${tabNode.tabTitle}">
+                Tab Title
+            </button>
+        </div>
+        <div class="cmp-tab_panels">
+            <th:block th:each="tabNode, stat : ${node.tabNodes}">
+                <th:block th:replace="${stat.first} ? ~{components :: cmp_tab(${tmplUtil.appendClasses(tabNode, 'show')})} : ~{components :: cmp_tab(${tabNode})}"></th:block>
+            </th:block>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders one standalone tab panel (used independently of tab_layout).
+Available fields:
+- node.tabTitle: label shown for the tab
+- node.childNodes: ordered tab panel content
+*/-->
+<th:block th:fragment="cmp_tab(node)">
+    <div class="cmp cmp-tab" role="tabpanel" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|"
+         th:attr="data-style-set=${tmplUtil.styleSet(node)},
+                  aria-labelledby=|tab-${node.contentNodeId}|">
+        <p th:replace="~{components :: renderNodes(${node.childNodes})}">Sample tab content.</p>
+    </div>
+</th:block>
+
+<!--/*
+Renders a timeline collection.
+Available fields:
+- node.items: ordered timeline items
+*/-->
+<th:block th:fragment="cmp_time_line_layout(node)">
+    <div class="cmp cmp-time_line_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-time_line_layout-inner">
+            <div class="cmp cmp-time_line_item" th:replace="~{components :: renderNodes(${node.items})}"><h6>Sample timeline event</h6><p class="cmp cmp-paragraph">Sample timeline details.</p></div>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders one timeline entry.
+Available fields:
+- node.title: heading for the timeline entry
+- node.childNodes: ordered entry content
+*/-->
+<th:block th:fragment="cmp_time_line_item(node)">
+    <div class="cmp cmp-time_line_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-time_line_item__body">
+            <h6 class="cmp cmp-headline" th:if="${!#strings.isEmpty(node.title)}" th:text="${node.title}">Timeline title</h6>
+            <div class="cmp-time_line_item__content" th:replace="~{components :: renderNodes(${node.childNodes})}">
+                Sample timeline item content.
+            </div>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders an accordion collection.
+Available fields:
+- node.items: ordered accordion items
+*/-->
+<th:block th:fragment="cmp_accordion_layout(node)">
+    <div class="cmp cmp-accordion_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="~{components :: renderNodes(${node.items})}">
+            <div class="cmp cmp-accordion_item">
+                <h4>Sample accordion title</h4>
+                <p class="cmp cmp-paragraph">Sample accordion body.</p>
+            </div>
+        </th:block>
+    </div>
+</th:block>
+
+<!--/*
+Renders one accordion item.
+Available fields:
+- node.title: heading for the accordion item
+- node.childNodes: ordered accordion body content
+*/-->
+<th:block th:fragment="cmp_accordion_item(node)">
+    <div class="cmp cmp-accordion_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <button type="button" class="cmp-accordion_item__toggle" aria-expanded="false">
+            <span class="cmp-accordion_item__label" th:text="${node.title}">Accordion Title</span>
+            <svg class="cmp-accordion_item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"/>
+            </svg>
+        </button>
+        <div class="cmp-accordion_item__collapse">
+            <div class="cmp-accordion_item__body">
+                <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample accordion item content.</th:block>
+            </div>
+        </div>
+    </div>
+</th:block>
+
+<!--/*
+Renders a grid collection.
+Available fields:
+- node.items: ordered grid items
+*/-->
+<th:block th:fragment="cmp_grid_layout(node)">
+    <div class="cmp cmp-grid_layout" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp cmp-grid_item" th:replace="~{components :: renderNodes(${node.items})}"><p class="cmp cmp-paragraph">Sample grid item</p></div>
+    </div>
+</th:block>
+
+<!--/*
+Renders one grid item.
+Available fields:
+- node.childNodes: ordered grid item content
+*/-->
+<th:block th:fragment="cmp_grid_item(node)">
+    <div class="cmp cmp-grid_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <p class="cmp cmp-paragraph" th:replace="~{components :: renderNodes(${node.childNodes})}">Sample grid item content.</p>
+    </div>
+</th:block>
+
+<!--/*
+Renders a dropdown list wrapper.
+Available fields:
+- node.items: ordered dropdown items
+*/-->
+<th:block th:fragment="cmp_dropdown(node)">
+    <div class="cmp cmp-dropdown" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-placeholder=${node.attributes['placeholder']}">
+        <ul>
+            <li th:replace="~{components :: renderNodes(${node.items})}">Sample dropdown item</li>
+        </ul>
+    </div>
+</th:block>
+
+<!--/*
+Renders one dropdown item.
+Available fields:
+- node.linkNode: link rendered for this option
+- node.icon: optional icon label
+- node.selected: selection state for styling
+*/-->
+<th:block th:fragment="cmp_dropdown_item(node)">
+    <li class="cmp cmp-dropdown_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:classappend="${node.selected} ? ' is-selected' : ''" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-selected=${node.selected}">
+        <span th:if="${!#strings.isEmpty(node.icon)}" th:text="${node.icon}">icon</span>
+        <th:block th:if="${node.linkNode != null}">
+            <a href="#" th:replace="~{components :: cmp_link(${node.linkNode})}">Sample dropdown label</a>
+        </th:block>
+    </li>
+</th:block>
+
+<!--/*
+Renders a semantic heading using the node level.
+Available fields:
+- node.text: heading text
+- node.level: heading depth mapped to h1-h6
+*/-->
+<th:block th:fragment="cmp_headline(node)">
+    <th:block th:switch="${node.level}">
+        <h1 class="cmp cmp-headline" th:case="1" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 1</h1>
+        <h2 class="cmp cmp-headline" th:case="2" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 2</h2>
+        <h3 class="cmp cmp-headline" th:case="3" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 3</h3>
+        <h4 class="cmp cmp-headline" th:case="4" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 4</h4>
+        <h5 class="cmp cmp-headline" th:case="5" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 5</h5>
+        <h6 class="cmp cmp-headline" th:case="*" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">Headline 6</h6>
+    </th:block>
+</th:block>
+
+<!--/*
+Renders a table wrapper.
+Available fields:
+- node.rows: ordered table rows
+*/-->
+<th:block th:fragment="cmp_table(node)">
+    <div class="cmp cmp-table" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <table class="cmp-table_table">
+            <tbody>
+                <tr th:replace="~{components :: renderNodes(${node.rows})}"><td>Sample cell A</td><td>Sample cell B</td></tr>
+            </tbody>
+        </table>
+    </div>
+</th:block>
+
+<!--/*
+Renders one table row.
+Available fields:
+- node.cellNodes: ordered table cells
+*/-->
+<th:block th:fragment="cmp_table_row(node)">
+    <tr class="cmp cmp-table_row" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <td th:replace="~{components :: renderNodes(${node.cellNodes})}">Sample row cell 1</td>
+    </tr>
+</th:block>
+
+<!--/*
+Renders one table cell.
+Available fields:
+- node.childNodes: ordered cell content nodes
+*/-->
+<th:block th:fragment="cmp_table_cell(node)">
+    <td class="cmp cmp-table_cell" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample table cell content</th:block>
+    </td>
+</th:block>
+
+<!--/*
+Renders a collapsible content block which is hidden by default.
+Available fields:
+- node.openTitle: label shown for the open state
+- node.closeTitle: label shown for the close state
+- node.childNodes: ordered collapsible body content
+*/-->
+<th:block th:fragment="cmp_collapsible_section(node)">
+    <div class="cmp cmp-collapsible_section" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <div class="cmp-collapsible_section__preview" th:attr="data-preview-height=${node.attributes['preview-height']}">
+            <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample collapsible section content.</th:block>
+        </div>
+        <button type="button" class="cmp-collapsible_section__toggle" aria-expanded="false" th:attr="data-open-title=${node.openTitle}, data-close-title=${node.closeTitle}, data-preview-height=${node.attributes['preview-height']}">
+            <span class="cmp-collapsible_section__label" th:text="${node.openTitle}">Show Details</span>
+            <svg class="cmp-collapsible_section__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M19 9l-7 7-7-7"/>
+            </svg>
+        </button>
+    </div>
+</th:block>
+
+<!--/*
+Renders a paragraph container for inline child content.
+Available fields:
+- node.childNodes: ordered inline content nodes
+*/-->
+<th:block th:fragment="cmp_paragraph(node)">
+    <p class="cmp cmp-paragraph" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:replace="~{components :: renderNodes(${node.childNodes})}">Sample inline paragraph child.</th:block>
+    </p>
+</th:block>
+
+<!--/*
+Renders plain text snipped (could be even just a part of a sentence).
+Available fields:
+- node.text: rendered text value
+*/-->
+<th:block th:fragment="cmp_text(node)"><span
+        class="cmp cmp-text" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">
+    Example text node
+</span></th:block>
+
+<!--/*
+Renders a block quote.
+Available fields:
+- node.text: quoted text value
+*/-->
+<th:block th:fragment="cmp_quote(node)">
+    <figure class="cmp cmp-quote" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <svg class="cmp-quote__icon" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391C14.017 7.905 17.748 4.039 23 3l.995 2.151C21.563 6.068 20 8.789 20 11h4v10zM0 21v-7.391C0 7.905 3.748 4.039 9 3l.996 2.151C7.563 6.068 6 8.789 6 11h3.983v10z"/>
+        </svg>
+        <blockquote th:text="${node.text}">Example quote text</blockquote>
+        <figcaption th:if="${node.attributes['author']}" th:text="${node.attributes['author']}">Author Name</figcaption>
+    </figure>
+</th:block>
+
+<!--/*
+Renders a comment or side note.
+Available fields:
+- node.text: rendered note text
+*/-->
+<th:block th:fragment="cmp_comment(node)">
+    <div class="cmp cmp-comment" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}" th:text="${node.text}">
+        Example comment text
+    </div>
+</th:block>
+
+<!--/*
+Renders preformatted code or command text.
+Available fields:
+- node.text: rendered code content
+*/-->
+<th:block th:fragment="cmp_code(node)">
+    <figure class="cmp cmp-code" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-code-language=${!#strings.isEmpty(node.attributes['syntax']) and node.attributes['syntax'] != 'plain' ? node.attributes['syntax'] : 'auto'}">
+        <figcaption class="cmp-code__title" th:if="${!#strings.isEmpty(node.attributes['filename'])}" th:text="${node.attributes['filename']}">example.js</figcaption>
+        <div class="cmp-code__toolbar">
+            <button class="cmp-code__copy" type="button" aria-label="Copy code" data-code-copy>Copy</button>
+            <span class="cmp-code__language" th:text="${!#strings.isEmpty(node.attributes['syntax']) and node.attributes['syntax'] != 'plain' ? node.attributes['syntax'] : 'auto'}">auto</span>
+        </div>
+        <pre dir="ltr"><code th:class="${!#strings.isEmpty(node.attributes['syntax']) and node.attributes['syntax'] != 'plain'} ? |language-${node.attributes['syntax']}| : null" th:text="${node.text}">Example code block</code></pre>
+    </figure>
+</th:block>
+
+<!--/*
+Renders an ordered or unordered list.
+Available fields:
+- node.orderedList: selects ol vs ul rendering
+- node.items: ordered list_item children
+*/-->
+<th:block th:fragment="cmp_list(node)">
+    <ol class="cmp cmp-list" th:if="${node.orderedList}" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-marker=${node.attributes['marker']}">
+        <li th:replace="~{components :: renderNodes(${node.items})}">Sample list item</li>
+    </ol>
+    <ul class="cmp cmp-list" th:unless="${node.orderedList}" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-marker=${node.attributes['marker']}">
+        <li th:replace="~{components :: renderNodes(${node.items})}">Sample list item</li>
+    </ul>
+</th:block>
+
+<!--/*
+Renders one list item with inline content derived from the paragraph node and an optional nested list.
+Available fields:
+- node.paragraphNode: paragraph container whose child nodes are rendered inline for this list item
+- node.subList: optional nested list
+*/-->
+<th:block th:fragment="cmp_list_item(node)">
+    <li class="cmp cmp-list_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}">
+        <th:block th:if="${node.paragraphNode != null and node.paragraphNode.childNodes != null}">
+            <th:block th:replace="~{components :: renderNodes(${node.paragraphNode.childNodes})}">Sample list item text.</th:block>
+        </th:block>
+        <th:block th:if="${node.subList != null and !#lists.isEmpty(node.subList.items)}">
+            <th:block th:replace="~{components :: cmp_list(${node.subList})}">
+                <ul><li>Sample nested list item</li></ul>
+            </th:block>
+        </th:block>
+    </li>
+</th:block>
+
+<!--/*
+Renders a hyperlink.
+Available fields:
+- node.text: link label
+- node.anchorType: local, external, or internal link mode
+- node.url: absolute or relative target URL for external links
+- node.referencedObjectId: target page id for internal links
+- node.localNodeId: local in-page target component id
+*/-->
+<th:block th:fragment="cmp_link(node)">
+    <a class="cmp cmp-link" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-link-type=${node.anchorType}" th:href="${linkUtil.href(node)}" th:target="${node.attributes['target']}" th:rel="${node.attributes['rel']}" href="#">
+        <span class="cmp-link__label" th:text="${node.text}">Some link text</span>
+    </a>
+</th:block>
+
+<!--/*
+Renders an anchor (hyperlink) wrapper around child content.
+Available fields:
+- node.anchorType: local, external, or internal anchor mode
+- node.url: absolute or relative target URL for external anchors
+- node.referencedObjectId: target page id for internal anchors
+- node.localNodeId: local in-page target component id
+- node.childNodes: rendered anchor body content
+*/-->
+<th:block th:fragment="cmp_anchor(node)">
+    <a
+        class="cmp cmp-anchor" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-anchor-type=${node.anchorType}" th:href="${linkUtil.href(node)}" th:target="${node.attributes['target']}" th:rel="${node.attributes['rel']}">
+        <th:block th:replace="~{components :: renderNodes(${node.childNodes})}"> Sample anchor content </th:block>
+    </a>
+</th:block>
+
+<!--/*
+Renders an image with optional caption.
+Available fields:
+- node.collectionId: source collection identifier
+- node.resourceId: image resource id
+- node.altText: accessible image description
+- node.caption: optional visible caption
+- node.displayType: optional image presentation mode
+*/-->
+<th:block th:fragment="cmp_image(node)">
+    <figure class="cmp cmp-image" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-display-type=${node.displayType}, data-caption-position=${node.attributes['caption-position']}">
+        <img th:src="${assetsUtil.imageSrc(node)}" th:alt="${node.altText}" th:loading="${node.attributes['loading']}" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" src="../assets/images/placeholder.svg" alt="Placeholder preview image">
+        <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
+            Example caption describing the selected media asset.
+        </figcaption>
+    </figure>
+</th:block>
+
+<!--/*
+Renders a video resource with optional caption.
+Available fields:
+- node.collectionId: source collection identifier
+- node.resourceId: video resource id
+- node.caption: optional visible caption
+*/-->
+<th:block th:fragment="cmp_video(node)">
+    <figure class="cmp cmp-video" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-collection-id=${node.collectionId}, data-resource-id=${node.resourceId}, data-caption-position=${node.attributes['caption-position']}">
+        <video th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" th:attr="autoplay=${node.attributes['autoplay'] == '1'} ? 'autoplay' : null, loop=${node.attributes['loop'] == '1'} ? 'loop' : null, controls=${node.attributes['controls'] != '0'} ? 'controls' : null, muted=${node.attributes['mute'] == '1'} ? 'muted' : null" src="../assets/media/sample.mp4">
+            Your browser does not support the video element.
+        </video>
+        <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
+            Video caption
+        </figcaption>
+    </figure>
+</th:block>
+
+<!--/*
+Renders a YouTube embed with optional caption.
+Available fields:
+- node.collectionId: source collection identifier
+- node.resourceId: YouTube resource id
+- node.caption: optional visible caption
+*/-->
+<th:block th:fragment="cmp_youtube_video(node)">
+    <figure class="cmp cmp-youtube_video" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-collection-id=${node.collectionId}, data-resource-id=${node.resourceId}, data-caption-position=${node.attributes['caption-position']}" th:with="videoId=${node.resourceId}, autoplay=${node.attributes['autoplay'] == '1' ? 1 : 0}, loop=${node.attributes['loop'] == '1' ? 1 : 0}, controls=${node.attributes['controls'] != '0' ? 1 : 0}, mute=${node.attributes['mute'] == '1' ? 1 : 0}, language=${node.attributes['language']}, playlistQuery=${node.attributes['loop'] == '1' ? '&playlist=' + node.resourceId : ''}, languageQuery=${!#strings.isEmpty(node.attributes['language']) ? '&hl=' + node.attributes['language'] : ''}">
+        <!-- <iframe th:if="${videoId > 0}" th:src="|https://www.youtube.com/embed/${videoId}?autoplay=${autoplay}&loop=${loop}&controls=${controls}&mute=${mute}${playlistQuery}${languageQuery}|" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" title="YouTube video" allowfullscreen></iframe> -->
+        <iframe th:if="${videoId > 0}" src="https://www.youtube.com/embed/wDchsz8nmbo" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" title="YouTube video" allowfullscreen></iframe>
+        <div th:if="${videoId <= 0}">YouTube resource not available.</div>
+        <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
+            YouTube caption
+        </figcaption>
+    </figure>
+</th:block>
+
+<!--/*
+Renders an audio resource with optional caption.
+Available fields:
+- node.collectionId: source collection identifier
+- node.resourceId: audio resource id
+- node.caption: optional visible caption
+*/-->
+<th:block th:fragment="cmp_audio(node)">
+    <figure class="cmp cmp-audio" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-collection-id=${node.collectionId}, data-resource-id=${node.resourceId}">
+        <audio controls th:if="${assetsUtil.audioSrc(node) != null}" src="../assets/media/sample.mp3">
+            Your browser does not support the audio element.
+        </audio>
+        <div class="cmp-audio__fallback" th:if="${assetsUtil.audioSrc(node) == null}">Audio resource not available.</div>
+        <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
+            Audio caption
+        </figcaption>
+    </figure>
+</th:block>
+
+</body>
+</html>
