@@ -334,7 +334,7 @@
     }
 
     .nav-link {
-      @apply inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded px-2 py-2 text-center text-sm font-normal uppercase text-foreground no-underline transition-colors hover:text-primary xl:px-2 xl:text-base focus-visible:rounded-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+      @apply inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded px-2 py-2 text-center text-[14px] font-semibold uppercase text-foreground no-underline transition-colors hover:text-primary focus-visible:rounded-xs focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
     }
 
     .nav-link-arrow {
