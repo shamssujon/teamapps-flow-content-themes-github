@@ -2,3 +2,4 @@
 .DS_Store
 node_modules/
 teamapps-flow-ssg-1.0-SNAPSHOT-studio.jar
+dist/

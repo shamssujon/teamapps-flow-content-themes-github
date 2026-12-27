@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Gröning Freundeskreis</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="/assets/css/highlight.min.css"><link rel="stylesheet" href="/assets/css/style.css">
+    <style data-teamapps-style-sets="generated">[data-style-set="blue"]{
+	--color-background:#436b9c;
+	--color-background-strong:#2f4d73;
+	--color-black:#000000;
+	--color-border:#c0d2e5;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#c0d2e5;
+	--color-muted:#c0d2e5;
+	--color-page-bg:#eaf1f8;
+	--color-primary:#436b9c;
+	--color-secondary:#799abd;
+	--color-subtle:#eaf1f8;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="default"]{
+	--color-background:#ffffff;
+	--color-background-strong:#003150;
+	--color-black:#000000;
+	--color-border:#addbe4;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#003150;
+	--color-foreground-strong:#003150;
+	--color-header-bg:#ffffff;
+	--color-link:#00636e;
+	--color-link-hover:#003150;
+	--color-muted:#4a6a7d;
+	--color-page-bg:#ffffff;
+	--color-primary:#00a4b7;
+	--color-secondary:#63c3d1;
+	--color-subtle:#e5f3f6;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="green"]{
+	--color-background:#4c846c;
+	--color-background-strong:#38614f;
+	--color-black:#000000;
+	--color-border:#bbd8c6;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#bbd8c6;
+	--color-muted:#bbd8c6;
+	--color-page-bg:#ecf4ef;
+	--color-primary:#4c846c;
+	--color-secondary:#88b5a1;
+	--color-subtle:#ecf4ef;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="lime"]{
+	--color-background:#90ba1e;
+	--color-background-strong:#6f8f14;
+	--color-black:#000000;
+	--color-border:#e0e9b5;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#003150;
+	--color-foreground-strong:#003150;
+	--color-header-bg:#ffffff;
+	--color-link:#003150;
+	--color-link-hover:#6f8f14;
+	--color-muted:#3d5a00;
+	--color-page-bg:#f4f8e3;
+	--color-primary:#90ba1e;
+	--color-secondary:#b4cf59;
+	--color-subtle:#f4f8e3;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="orange"]{
+	--color-background:#d47000;
+	--color-background-strong:#a85a00;
+	--color-black:#000000;
+	--color-border:#f7ddc4;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#f7ddc4;
+	--color-muted:#f7ddc4;
+	--color-page-bg:#fdf3e7;
+	--color-primary:#d47000;
+	--color-secondary:#e49d57;
+	--color-subtle:#fdf3e7;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="purple"]{
+	--color-background:#564770;
+	--color-background-strong:#3e3352;
+	--color-black:#000000;
+	--color-border:#cdc3d0;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#cdc3d0;
+	--color-muted:#cdc3d0;
+	--color-page-bg:#f1eef4;
+	--color-primary:#564770;
+	--color-secondary:#8777a1;
+	--color-subtle:#f1eef4;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="teal"]{
+	--color-background:#00636e;
+	--color-background-strong:#00454d;
+	--color-black:#000000;
+	--color-border:#00a4b7;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#addbe4;
+	--color-muted:#addbe4;
+	--color-page-bg:#e5f3f6;
+	--color-primary:#00636e;
+	--color-secondary:#008b99;
+	--color-subtle:#e5f3f6;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="turquoise"]{
+	--color-background:#00a4b7;
+	--color-background-strong:#00636e;
+	--color-black:#000000;
+	--color-border:#addbe4;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#ffffff;
+	--color-foreground-strong:#ffffff;
+	--color-header-bg:#ffffff;
+	--color-link:#ffffff;
+	--color-link-hover:#addbe4;
+	--color-muted:#addbe4;
+	--color-page-bg:#e5f3f6;
+	--color-primary:#00a4b7;
+	--color-secondary:#63c3d1;
+	--color-subtle:#e5f3f6;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+[data-style-set="white"]{
+	--color-background:#ffffff;
+	--color-background-strong:#003150;
+	--color-black:#000000;
+	--color-border:#addbe4;
+	--color-danger:#c0392b;
+	--color-footer-bg:#003150;
+	--color-foreground:#003150;
+	--color-foreground-strong:#003150;
+	--color-header-bg:#ffffff;
+	--color-link:#00636e;
+	--color-link-hover:#003150;
+	--color-muted:#4a6a7d;
+	--color-page-bg:#ffffff;
+	--color-primary:#00a4b7;
+	--color-secondary:#63c3d1;
+	--color-subtle:#e5f3f6;
+	--color-success:#4c846c;
+	--color-warning:#d47000;
+	--color-white:#ffffff;
+	color-scheme:light;
+}
+</style>
+</head>
+<body class="page-root" data-style-set="default">
+    
+    
+    <header class="cmp cmp-content_header" id="node-1">
+        <!-- Explicit container component in the header wraps the composed header layout. -->
+        
+            
+    <div id="node-9001"
+         class="cmp cmp-container">
+        
+    <div class="header__inner">
+        <a class="header__brand" href="/" aria-label="Homepage">
+            <img class="header__logo" src="/assets/images/logo.svg" alt="">
+            <span class="header__brand-text">
+                
+    
+    
+        
+        
+        
+        
+        
+        <h6 class="cmp cmp-headline" id="node-2">Bruno Gröning Freundeskreis</h6>
+    
+
+
+            </span>
+            <!-- <span class="cmp cmp-text size-small">This page demonstrates all available theme components with neutral sample content.</span> -->
+        </a>
+        <nav class="header__nav">
+            
+    
+    <ul class="cmp cmp-menu" id="node-3" data-menu-type="MAIN_MENU">
+        
+    
+    <li class="cmp cmp-menu_item" id="node-4" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-5" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Bruno Gröning</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-6" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-7" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Freundeskreis</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-8" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-9" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Heilungen</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-10" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-11" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Erfahrungen</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-12" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-13" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Medien</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-14" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-15" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Aktuelles</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-16" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-17" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Kontakt &amp; Termine</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-18" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-19" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Fußzeile</span>
+            
+        </a>
+        
+    </li>
+
+
+    </ul>
+
+
+        </nav>
+        <div class="header__actions">
+            <button class="header__search-trigger" type="button" aria-label="Search" aria-haspopup="dialog">
+                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                    <path d="m229.66 218.34-50.07-50.06a88.11 88.11 0 1 0-11.31 11.31l50.06 50.07a8 8 0 0 0 11.32-11.32ZM40 112a72 72 0 1 1 72 72 72.08 72.08 0 0 1-72-72Z"></path>
+                </svg>
+            </button>
+            <span class="header__search-field">
+                
+    
+    <div class="cmp cmp-search_bar" id="node-20">
+        <label class="search">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M20 20L16.65 16.65"></path>
+            </svg>
+            <input class="search-input" type="search" placeholder="Search">
+        </label>
+        
+    
+
+    </div>
+
+
+            </span>
+            <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
+                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                <span>EN</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </button>
+            <button class="header__hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="offcanvasNav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 12h18"></path>
+                    <path d="M3 6h18"></path>
+                    <path d="M3 18h18"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile menu offcanvas -->
+    <div class="offcanvas" id="offcanvasNav">
+        <div class="offcanvas__header">
+            <button class="offcanvas__close" type="button" aria-label="Close menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18"></path>
+                    <path d="M6 6l12 12"></path>
+                </svg>
+            </button>
+        </div>
+        <div class="offcanvas__body">
+            <div class="offcanvas__search-slot"></div>
+            <div class="offcanvas__menu-slot"></div>
+            <button class="header__language header__language--mobile" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
+                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                <span>EN</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Offcanvas backdrop -->
+    <div class="offcanvas__backdrop"></div>
+
+    </div>
+
+        
+        
+        
+        
+    
+
+    </header>
+
+    <main class="cmp cmp-content_body" id="node-21">
+        
+    
+    <figure class="cmp cmp-image hero-image curved-mask curved-mask-right" id="node-22" data-display-type="DEFAULT">
+        <img src="/assets/images/hero-1.jpg?res=101" alt="Hero">
+        
+    </figure>
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-left bg-secondary" id="node-38" data-style-set="white">
+        
+    
+    
+    <div id="node-9002"
+         class="cmp cmp-container">
+        
+    
+    
+        <h1 class="cmp cmp-headline text-primary" id="node-23">Hilfe und Heilung auf geistigem Wege durch die Lehre Bruno Grönings</h1>
+        
+        
+        
+        
+        
+    
+
+    
+        
+        <h2 class="cmp cmp-headline text-primary" id="node-24">medizinisch nachweisbar</h2>
+        
+        
+        
+        
+    
+
+    
+    <ul class="cmp cmp-list size-large" id="node-25" data-marker="square">
+        
+    
+    <li class="cmp cmp-list_item" id="node-26">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-28">Was die alten Völker in allen Hochkulturen wussten</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-30">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-32">Was berühmte Ärzte der Neuzeit (Paracelsus, Hahnemann ...) nutzten</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-34">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-36">Was die Wissenschaft in einigen grundlegenden Entdeckungen bestätigen konnte</span>
+
+        
+        
+    </li>
+
+
+    </ul>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section" id="node-42" data-style-set="lime">
+        
+    
+    
+    <div id="node-9003"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        
+        <h3 class="cmp cmp-headline" id="node-39">Es gibt eine höhere Kraft, die die Grundlage alles Lebendigen ist und Heilung geben kann!</h3>
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-40">
+        
+    <span
+        class="cmp cmp-text" id="node-41">Bruno Gröning nannte sie Lebenskraft, Heilkraft, Heilstrom oder die göttliche Kraft. Er hatte davon ein sehr genaues intuitives Wissen, das er durch seine einfache Lehre für alle Menschen nutzbar gemacht hat. Der Bruno Gröning-Freundeskreis ist ein Zusammenschluss von Menschen, die Hilfe und Heilung durch die Aufnahme dieser heute weitgehend vergessenen natürlichen Heilkraft erlebt haben.</span>
+
+    </p>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-right bg-secondary" id="node-49" data-style-set="turquoise">
+        
+    
+    
+    <div id="node-9004"
+         class="cmp cmp-container">
+        
+    
+    <figure class="cmp cmp-image rounded" id="node-43" data-display-type="DEFAULT">
+        <img src="/assets/images/bruno-0.jpg?res=101" alt="Bruno Gröning">
+        
+    </figure>
+
+    
+        
+        <h2 class="cmp cmp-headline" id="node-44">Bruno Gröning</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-45">
+        
+    <span
+        class="cmp cmp-text" id="node-46">Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-47" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Mehr erfahren</span>
+    </a>
+
+    <figure class="cmp cmp-quote" id="node-48">
+        <svg class="cmp-quote__icon" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391C14.017 7.905 17.748 4.039 23 3l.995 2.151C21.563 6.068 20 8.789 20 11h4v10zM0 21v-7.391C0 7.905 3.748 4.039 9 3l.996 2.151C7.563 6.068 6 8.789 6 11h3.983v10z"/>
+        </svg>
+        <blockquote>Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.</blockquote>
+        <figcaption>Bruno Gröning</figcaption>
+    </figure>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-left bg-secondary" id="node-80" data-style-set="white">
+        
+    
+    
+    <div id="node-9005"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-50">Kurz und knapp</h2>
+        
+        
+        
+        
+    
+
+    
+    <ul class="cmp cmp-list" id="node-51">
+        
+    
+    <li class="cmp cmp-list_item" id="node-52">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-54">PHÄNOMENAL — Vom Danziger Arbeiter zum Weltereignis</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-56">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-58">WUNDERVOLL — Lahme gehen, Blinde sehen, Taube hören</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-60">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-62">UMSTRITTEN — Ein Phänomen in der gesellschaftlichen Kontroverse</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-64">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-66">HEILSAM — Sein Wort bannt die Krankheit</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-68">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-70">LEHRREICH — Seine Lehre führt den Menschen zu seinem Heil</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-72">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-74">KRAFTVOLL — Sender einer Heilwelle und Transformator von Lebensenergie</span>
+
+        
+        
+    </li>
+
+    <li class="cmp cmp-list_item" id="node-76">
+        
+            
+    <span
+        class="cmp cmp-text" id="node-78">GÖTTLICH — Wegweiser und Brückenbauer zum göttlichen Weg</span>
+
+        
+        
+    </li>
+
+
+    </ul>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-right bg-secondary" id="node-85" data-style-set="orange">
+        
+    
+    
+    <div id="node-9006"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-81">Der Freundeskreis</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-82">
+        
+    <span
+        class="cmp cmp-text" id="node-83">Gemeinschaften in vielen Ländern, Einführungsvorträge und die Möglichkeit, den Heilstrom selbst zu erleben.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-84" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Mehr erfahren</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-left bg-secondary" id="node-90" data-style-set="teal">
+        
+    
+    
+    <div id="node-9007"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-86">Die Heilungen</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-87">
+        
+    <span
+        class="cmp cmp-text" id="node-88">Medizinisch nachweisbare Heilungen — dokumentiert und von Ärzten geprüft.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-89" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Mehr erfahren</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-right bg-secondary" id="node-95" data-style-set="blue">
+        
+    
+    
+    <div id="node-9008"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-91">Erfahrungen</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-92">
+        
+    <span
+        class="cmp cmp-text" id="node-93">Berichte von Menschen, die Hilfe und Heilung erlebt haben.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-94" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Alle Erfahrungsberichte</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-left bg-secondary" id="node-100" data-style-set="green">
+        
+    
+    
+    <div id="node-9009"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-96">Bücher &amp; Medien</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-97">
+        
+    <span
+        class="cmp cmp-text" id="node-98">Bücher, Filme und Vorträge zur Lehre Bruno Grönings.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-99" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Mehr erfahren</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-right bg-secondary" id="node-105" data-style-set="purple">
+        
+    
+    
+    <div id="node-9010"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-101">Aktuelles</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-102">
+        
+    <span
+        class="cmp cmp-text" id="node-103">Neuigkeiten, Termine und Berichte aus dem Freundeskreis.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-104" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Alle Meldungen</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+    <!-- Sections get a container by default: an explicit container child is used as-is,
+         the full-width class opts out, otherwise children are wrapped in a container. -->
+    
+        
+    <section class="cmp cmp-section curved-mask curved-mask-left bg-secondary" id="node-110" data-style-set="white">
+        
+    
+    
+    <div id="node-9011"
+         class="cmp cmp-container">
+        
+    
+    
+        
+        <h2 class="cmp cmp-headline" id="node-106">Kontakt &amp; Termine</h2>
+        
+        
+        
+        
+    
+
+    <p class="cmp cmp-paragraph" id="node-107">
+        
+    <span
+        class="cmp cmp-text" id="node-108">Finden Sie eine Gemeinschaft in Ihrer Nähe oder besuchen Sie einen Einführungsvortrag.</span>
+
+    </p>
+
+    <a class="cmp cmp-link" id="node-109" href="#" data-link-type="EXTERNAL">
+        <span class="cmp-link__label">Kontakt aufnehmen</span>
+    </a>
+
+
+    </div>
+
+
+
+    </section>
+
+    
+    
+
+
+    </main>
+
+    <footer class="cmp cmp-content_footer" id="node-111">
+        
+    
+    
+    <div id="node-9012"
+         class="cmp cmp-container">
+        
+    
+    <ul class="cmp cmp-menu" id="node-112" data-menu-type="FOOTER_MENU">
+        
+    
+    <li class="cmp cmp-menu_item" id="node-113" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-114" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Impressum</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-115" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-116" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Haftungsausschluss</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-117" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-118" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Datenschutz</span>
+            
+        </a>
+        
+    </li>
+
+    <li class="cmp cmp-menu_item" id="node-119" data-selected="false">
+        <a class="cmp cmp-link nav-link" id="node-120" href="#" data-link-type="EXTERNAL">
+            <span class="cmp-link__label">Zurück zur Startseite</span>
+            
+        </a>
+        
+    </li>
+
+
+    </ul>
+
+
+    </div>
+
+
+
+        
+    </footer>
+
+
+
+    <!-- Scripts -->
+ <script src="assets/js/highlight.min.js"></script>
+ <script src="assets/js/scripts.js"></script>
+</body>
+</html>
+
