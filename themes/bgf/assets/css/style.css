@@ -761,7 +761,7 @@
     }
     &.search-open .header__search-field {
       position: absolute;
-      inset-inline-end: calc(var(--spacing) * 5);
+      inset-inline-end: calc(var(--spacing) * 0);
       top: 100%;
       z-index: 40;
       margin-top: calc(var(--spacing) * 2);
@@ -794,6 +794,7 @@
       gap: calc(var(--spacing) * 0);
     }
     .header__actions {
+      position: relative;
       display: flex;
       flex-shrink: 0;
       align-items: center;
