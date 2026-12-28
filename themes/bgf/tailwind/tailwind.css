@@ -96,7 +96,18 @@
     @apply relative z-30 bg-header-bg py-2 lg:py-4 xl:py-6;
 
     .header__inner {
-      @apply relative flex items-center justify-between gap-0 lg:flex-col lg:gap-5;
+      @apply flex flex-col lg:gap-5;
+    }
+
+    /* Top row: logo, plus the mobile menu icon (hidden on desktop). */
+    .header__top {
+      @apply flex items-center;
+    }
+
+    /* Bottom row: navigation and header actions in one centred flex line.
+       Hidden on mobile, where the menu and search live in the off-canvas. */
+    .header__bottom {
+      @apply hidden lg:flex lg:items-center lg:justify-center lg:gap-3 xl:gap-6;
     }
 
     .header__brand {
@@ -142,31 +153,20 @@
     }
 
     .header__nav {
-      @apply flex w-full items-center justify-between gap-4;
+      @apply flex items-center;
 
-      @media (min-width: 1024px) {
-        width: calc(100% - 9.5rem);
-        margin-inline-end: auto;
+      /* Tighter link padding at lg so nav + actions fit the container. */
+      .nav-link {
+        @apply lg:px-1.5 xl:px-2;
       }
     }
 
     .cmp-menu {
-      @apply flex-1 flex-row flex-nowrap items-center justify-center gap-0;
+      @apply flex-row flex-nowrap items-center justify-center gap-0;
     }
 
     .header__actions {
       @apply flex shrink-0 items-center gap-2 xl:gap-3;
-
-      @media (min-width: 1024px) {
-        @apply absolute end-0 bottom-0;
-      }
-
-      @media (max-width: 1023px) {
-        .header__search-trigger,
-        .header__language {
-          @apply hidden;
-        }
-      }
     }
 
     .cmp-search_bar {
@@ -315,13 +315,6 @@
         }
       }
 
-      .header__nav {
-        @apply hidden;
-      }
-
-      .header__actions .cmp-search_bar {
-        @apply hidden;
-      }
     }
   }
 

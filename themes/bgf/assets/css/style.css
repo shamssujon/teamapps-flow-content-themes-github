@@ -567,16 +567,32 @@
       padding-block: calc(var(--spacing) * 6);
     }
     .header__inner {
-      position: relative;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: calc(var(--spacing) * 0);
-      @media (width >= 64rem) {
-        flex-direction: column;
-      }
+      flex-direction: column;
       @media (width >= 64rem) {
         gap: calc(var(--spacing) * 5);
+      }
+    }
+    .header__top {
+      display: flex;
+      align-items: center;
+    }
+    .header__bottom {
+      display: none;
+      @media (width >= 64rem) {
+        display: flex;
+      }
+      @media (width >= 64rem) {
+        align-items: center;
+      }
+      @media (width >= 64rem) {
+        justify-content: center;
+      }
+      @media (width >= 64rem) {
+        gap: calc(var(--spacing) * 3);
+      }
+      @media (width >= 80rem) {
+        gap: calc(var(--spacing) * 6);
       }
     }
     .header__brand {
@@ -760,17 +776,17 @@
     }
     .header__nav {
       display: flex;
-      width: 100%;
       align-items: center;
-      justify-content: space-between;
-      gap: calc(var(--spacing) * 4);
-      @media (min-width: 1024px) {
-        width: calc(100% - 9.5rem);
-        margin-inline-end: auto;
+      .nav-link {
+        @media (width >= 64rem) {
+          padding-inline: calc(var(--spacing) * 1.5);
+        }
+        @media (width >= 80rem) {
+          padding-inline: calc(var(--spacing) * 2);
+        }
       }
     }
     .cmp-menu {
-      flex: 1;
       flex-direction: row;
       flex-wrap: nowrap;
       align-items: center;
@@ -784,16 +800,6 @@
       gap: calc(var(--spacing) * 2);
       @media (width >= 80rem) {
         gap: calc(var(--spacing) * 3);
-      }
-      @media (min-width: 1024px) {
-        position: absolute;
-        inset-inline-end: calc(var(--spacing) * 0);
-        bottom: calc(var(--spacing) * 0);
-      }
-      @media (max-width: 1023px) {
-        .header__search-trigger, .header__language {
-          display: none;
-        }
       }
     }
     .cmp-search_bar {
@@ -1059,12 +1065,6 @@
           width: calc(var(--spacing) * 9);
           flex-shrink: 0;
         }
-      }
-      .header__nav {
-        display: none;
-      }
-      .header__actions .cmp-search_bar {
-        display: none;
       }
     }
   }

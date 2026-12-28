@@ -219,10 +219,11 @@
     <div class="cmp cmp-container">
         
     <div class="header__inner">
-        <a class="header__brand" href="/" aria-label="Homepage">
-            <img class="header__logo" src="/assets/images/logo.svg" alt="">
-            <span class="header__brand-text">
-                
+        <div class="header__top">
+            <a class="header__brand" href="/" aria-label="Homepage">
+                <img class="header__logo" src="/assets/images/logo.svg" alt="">
+                <span class="header__brand-text">
+                    
     
     
         
@@ -234,11 +235,20 @@
     
 
 
-            </span>
-            <!-- <span class="cmp cmp-text size-small">This page demonstrates all available theme components with neutral sample content.</span> -->
-        </a>
-        <nav class="header__nav">
-            
+                </span>
+                <!-- <span class="cmp cmp-text size-small">This page demonstrates all available theme components with neutral sample content.</span> -->
+            </a>
+            <button class="header__hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="offcanvasNav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M3 12h18"></path>
+                    <path d="M3 6h18"></path>
+                    <path d="M3 18h18"></path>
+                </svg>
+            </button>
+        </div>
+        <div class="header__bottom">
+            <nav class="header__nav">
+                
     
     <ul class="cmp cmp-menu" id="node-3" data-menu-type="MAIN_MENU">
         
@@ -339,15 +349,15 @@
     </ul>
 
 
-        </nav>
-        <div class="header__actions">
-            <button class="header__search-trigger" type="button" aria-label="Search" aria-haspopup="dialog">
-                <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
-                    <path d="m229.66 218.34-50.07-50.06a88.11 88.11 0 1 0-11.31 11.31l50.06 50.07a8 8 0 0 0 11.32-11.32ZM40 112a72 72 0 1 1 72 72 72.08 72.08 0 0 1-72-72Z"></path>
-                </svg>
-            </button>
-            <span class="header__search-field">
-                
+            </nav>
+            <div class="header__actions">
+                <button class="header__search-trigger" type="button" aria-label="Search" aria-haspopup="dialog">
+                    <svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+                        <path d="m229.66 218.34-50.07-50.06a88.11 88.11 0 1 0-11.31 11.31l50.06 50.07a8 8 0 0 0 11.32-11.32ZM40 112a72 72 0 1 1 72 72 72.08 72.08 0 0 1-72-72Z"></path>
+                    </svg>
+                </button>
+                <span class="header__search-field">
+                    
     
     <div class="cmp cmp-search_bar" id="node-24">
         <label class="search">
@@ -363,21 +373,15 @@
     </div>
 
 
-            </span>
-            <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                <span>EN</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="m6 9 6 6 6-6"></path>
-                </svg>
-            </button>
-            <button class="header__hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="offcanvasNav">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M3 12h18"></path>
-                    <path d="M3 6h18"></path>
-                    <path d="M3 18h18"></path>
-                </svg>
-            </button>
+                </span>
+                <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
+                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                    <span>EN</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+            </div>
         </div>
     </div>
 
