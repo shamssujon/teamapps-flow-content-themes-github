@@ -3,7 +3,7 @@
        xsi:noNamespaceSchemaLocation="../../theme.xsd"
        id="bgf"
        name="BGF Theme"
-       description="BGF theme: colour style tokens only, colour-named style sets (default, white, turquoise, orange, teal, blue, green, purple, lime); a section background is its style set color-background with a visible color-foreground; curved-mask sections and images; Quattrocento Sans typography, no dark mode.">
+       description="BGF theme: colour style tokens plus a fixed named palette (bg-lime, text-orange-strong, ...; -light pale, base mid, -strong main colour), colour-named style sets (default, white, turquoise, orange, teal, blue, green, purple, lime); a section background is its style set color-background with a visible color-foreground; curved-mask sections and images; Quattrocento Sans typography, no dark mode.">
     <styles>
         <tokens>
             <token name="color-white" type="COLOR"/>
@@ -404,6 +404,29 @@
                 <class>bg-success</class>
                 <class>bg-warning</class>
                 <class>bg-danger</class>
+                <class>bg-turquoise-light</class>
+                <class>bg-turquoise</class>
+                <class>bg-turquoise-strong</class>
+                <class>bg-orange-light</class>
+                <class>bg-orange</class>
+                <class>bg-orange-strong</class>
+                <class>bg-teal-light</class>
+                <class>bg-teal</class>
+                <class>bg-teal-strong</class>
+                <class>bg-blue-light</class>
+                <class>bg-blue</class>
+                <class>bg-blue-strong</class>
+                <class>bg-green-light</class>
+                <class>bg-green</class>
+                <class>bg-green-strong</class>
+                <class>bg-purple-light</class>
+                <class>bg-purple</class>
+                <class>bg-purple-strong</class>
+                <class>bg-lime-light</class>
+                <class>bg-lime</class>
+                <class>bg-lime-strong</class>
+                <class>bg-navy</class>
+                <class>bg-yellow</class>
             </classes>
         </component>
         <component name="container">
@@ -429,6 +452,29 @@
                 <class>bg-success</class>
                 <class>bg-warning</class>
                 <class>bg-danger</class>
+                <class>bg-turquoise-light</class>
+                <class>bg-turquoise</class>
+                <class>bg-turquoise-strong</class>
+                <class>bg-orange-light</class>
+                <class>bg-orange</class>
+                <class>bg-orange-strong</class>
+                <class>bg-teal-light</class>
+                <class>bg-teal</class>
+                <class>bg-teal-strong</class>
+                <class>bg-blue-light</class>
+                <class>bg-blue</class>
+                <class>bg-blue-strong</class>
+                <class>bg-green-light</class>
+                <class>bg-green</class>
+                <class>bg-green-strong</class>
+                <class>bg-purple-light</class>
+                <class>bg-purple</class>
+                <class>bg-purple-strong</class>
+                <class>bg-lime-light</class>
+                <class>bg-lime</class>
+                <class>bg-lime-strong</class>
+                <class>bg-navy</class>
+                <class>bg-yellow</class>
             </classes>
         </component>
         <component name="two_column_layout">
@@ -582,6 +628,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="table">
@@ -654,6 +723,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="text">
@@ -677,6 +769,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="quote">
@@ -706,6 +821,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="comment">
@@ -722,6 +860,29 @@
                 <class>text-success</class>
                 <class>text-warning</class>
                 <class>text-danger</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="code">
@@ -775,6 +936,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
                 <class>size-large</class>
             </classes>
         </component>
@@ -798,6 +982,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="link">
@@ -831,6 +1038,29 @@
                 <class>text-foreground-strong</class>
                 <class>text-black</class>
                 <class>text-link</class>
+                <class>text-turquoise-light</class>
+                <class>text-turquoise</class>
+                <class>text-turquoise-strong</class>
+                <class>text-orange-light</class>
+                <class>text-orange</class>
+                <class>text-orange-strong</class>
+                <class>text-teal-light</class>
+                <class>text-teal</class>
+                <class>text-teal-strong</class>
+                <class>text-blue-light</class>
+                <class>text-blue</class>
+                <class>text-blue-strong</class>
+                <class>text-green-light</class>
+                <class>text-green</class>
+                <class>text-green-strong</class>
+                <class>text-purple-light</class>
+                <class>text-purple</class>
+                <class>text-purple-strong</class>
+                <class>text-lime-light</class>
+                <class>text-lime</class>
+                <class>text-lime-strong</class>
+                <class>text-navy</class>
+                <class>text-yellow</class>
             </classes>
         </component>
         <component name="anchor">

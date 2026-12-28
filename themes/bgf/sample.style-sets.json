@@ -40,7 +40,7 @@
                 {
                   "type": "TEXT",
                   "contentNodeId": 92,
-                  "text": "Step 1 preview: eight colour-named style sets, colour tokens only, Quattrocento Sans, no dark mode. Each band below selects its style set at node level."
+                  "text": "Step 1 preview: eight colour-named style sets, colour tokens plus named palette classes, Quattrocento Sans, no dark mode. Each band below selects its style set at node level."
                 }
               ]
             }
@@ -667,6 +667,267 @@
               "anchorType": "EXTERNAL",
               "url": "https://example.org/",
               "text": "Primäre Aktion"
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 204,
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 201,
+              "text": "Named colours",
+              "level": 1
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 202,
+              "classes": [
+                "lead"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 203,
+                  "text": "Fixed palette classes, independent of the style set: bg-<name>-light is the pale ramp step, bg-<name> the mid step, bg-<name>-strong the main colour. Same for text-<name>. Each band below uses bg-<name>-light with a text-<name>-strong headline."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 208,
+          "classes": [
+            "bg-turquoise-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 205,
+              "text": "Turquoise",
+              "level": 2,
+              "classes": [
+                "text-turquoise-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 206,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 207,
+                  "text": "bg-turquoise-light #addbe4 · bg-turquoise #63c3d1 · bg-turquoise-strong #00a4b7 · text-turquoise-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 212,
+          "classes": [
+            "bg-orange-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 209,
+              "text": "Orange",
+              "level": 2,
+              "classes": [
+                "text-orange-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 210,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 211,
+                  "text": "bg-orange-light #f7ddc4 · bg-orange #e49d57 · bg-orange-strong #d47000 · text-orange-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 216,
+          "classes": [
+            "bg-teal-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 213,
+              "text": "Teal",
+              "level": 2,
+              "classes": [
+                "text-teal-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 214,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 215,
+                  "text": "bg-teal-light #00a4b7 · bg-teal #008b99 · bg-teal-strong #00636e · text-teal-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 220,
+          "classes": [
+            "bg-blue-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 217,
+              "text": "Blue",
+              "level": 2,
+              "classes": [
+                "text-blue-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 218,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 219,
+                  "text": "bg-blue-light #c0d2e5 · bg-blue #799abd · bg-blue-strong #436b9c · text-blue-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 224,
+          "classes": [
+            "bg-green-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 221,
+              "text": "Green",
+              "level": 2,
+              "classes": [
+                "text-green-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 222,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 223,
+                  "text": "bg-green-light #bbd8c6 · bg-green #88b5a1 · bg-green-strong #4c846c · text-green-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 228,
+          "classes": [
+            "bg-purple-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 225,
+              "text": "Purple",
+              "level": 2,
+              "classes": [
+                "text-purple-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 226,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 227,
+                  "text": "bg-purple-light #cdc3d0 · bg-purple #8777a1 · bg-purple-strong #564770 · text-purple-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 232,
+          "classes": [
+            "bg-lime-light"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 229,
+              "text": "Lime",
+              "level": 2,
+              "classes": [
+                "text-lime-strong"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 230,
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 231,
+                  "text": "bg-lime-light #e0e9b5 · bg-lime #b4cf59 · bg-lime-strong #90ba1e · text-lime-strong"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 236,
+          "classes": [
+            "bg-navy"
+          ],
+          "childNodes": [
+            {
+              "type": "HEADLINE",
+              "contentNodeId": 233,
+              "text": "Navy & yellow",
+              "level": 2,
+              "classes": [
+                "text-yellow"
+              ]
+            },
+            {
+              "type": "PARAGRAPH",
+              "contentNodeId": 234,
+              "classes": [
+                "text-white"
+              ],
+              "childNodes": [
+                {
+                  "type": "TEXT",
+                  "contentNodeId": 235,
+                  "text": "bg-navy #003150 · text-yellow #fff265"
+                }
+              ]
             }
           ]
         }

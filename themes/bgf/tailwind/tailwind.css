@@ -77,6 +77,32 @@
   --color-page-bg: #ffffff;
   --color-header-bg: #ffffff;
   --color-footer-bg: #003150;
+
+  /* Named BGF palette: fixed colours, independent of the style set.
+     <name>-light = pale ramp step, <name> = mid step, <name>-strong = main colour. */
+  --color-turquoise-light: #addbe4;
+  --color-turquoise: #63c3d1;
+  --color-turquoise-strong: #00a4b7;
+  --color-orange-light: #f7ddc4;
+  --color-orange: #e49d57;
+  --color-orange-strong: #d47000;
+  --color-teal-light: #00a4b7;
+  --color-teal: #008b99;
+  --color-teal-strong: #00636e;
+  --color-blue-light: #c0d2e5;
+  --color-blue: #799abd;
+  --color-blue-strong: #436b9c;
+  --color-green-light: #bbd8c6;
+  --color-green: #88b5a1;
+  --color-green-strong: #4c846c;
+  --color-purple-light: #cdc3d0;
+  --color-purple: #8777a1;
+  --color-purple-strong: #564770;
+  --color-lime-light: #e0e9b5;
+  --color-lime: #b4cf59;
+  --color-lime-strong: #90ba1e;
+  --color-navy: #003150;
+  --color-yellow: #fff265;
 }
 
 @layer base {
@@ -2276,4 +2302,52 @@
   .text-page-bg { color: var(--color-page-bg); }
   .text-header-bg { color: var(--color-header-bg); }
   .text-footer-bg { color: var(--color-footer-bg); }
+
+  /* Named colour classes: fixed palette, do not follow the style set. */
+  .bg-turquoise-light { background-color: var(--color-turquoise-light); }
+  .bg-turquoise { background-color: var(--color-turquoise); }
+  .bg-turquoise-strong { background-color: var(--color-turquoise-strong); }
+  .bg-orange-light { background-color: var(--color-orange-light); }
+  .bg-orange { background-color: var(--color-orange); }
+  .bg-orange-strong { background-color: var(--color-orange-strong); }
+  .bg-teal-light { background-color: var(--color-teal-light); }
+  .bg-teal { background-color: var(--color-teal); }
+  .bg-teal-strong { background-color: var(--color-teal-strong); }
+  .bg-blue-light { background-color: var(--color-blue-light); }
+  .bg-blue { background-color: var(--color-blue); }
+  .bg-blue-strong { background-color: var(--color-blue-strong); }
+  .bg-green-light { background-color: var(--color-green-light); }
+  .bg-green { background-color: var(--color-green); }
+  .bg-green-strong { background-color: var(--color-green-strong); }
+  .bg-purple-light { background-color: var(--color-purple-light); }
+  .bg-purple { background-color: var(--color-purple); }
+  .bg-purple-strong { background-color: var(--color-purple-strong); }
+  .bg-lime-light { background-color: var(--color-lime-light); }
+  .bg-lime { background-color: var(--color-lime); }
+  .bg-lime-strong { background-color: var(--color-lime-strong); }
+  .bg-navy { background-color: var(--color-navy); }
+  .bg-yellow { background-color: var(--color-yellow); }
+  .text-turquoise-light { color: var(--color-turquoise-light); }
+  .text-turquoise { color: var(--color-turquoise); }
+  .text-turquoise-strong { color: var(--color-turquoise-strong); }
+  .text-orange-light { color: var(--color-orange-light); }
+  .text-orange { color: var(--color-orange); }
+  .text-orange-strong { color: var(--color-orange-strong); }
+  .text-teal-light { color: var(--color-teal-light); }
+  .text-teal { color: var(--color-teal); }
+  .text-teal-strong { color: var(--color-teal-strong); }
+  .text-blue-light { color: var(--color-blue-light); }
+  .text-blue { color: var(--color-blue); }
+  .text-blue-strong { color: var(--color-blue-strong); }
+  .text-green-light { color: var(--color-green-light); }
+  .text-green { color: var(--color-green); }
+  .text-green-strong { color: var(--color-green-strong); }
+  .text-purple-light { color: var(--color-purple-light); }
+  .text-purple { color: var(--color-purple); }
+  .text-purple-strong { color: var(--color-purple-strong); }
+  .text-lime-light { color: var(--color-lime-light); }
+  .text-lime { color: var(--color-lime); }
+  .text-lime-strong { color: var(--color-lime-strong); }
+  .text-navy { color: var(--color-navy); }
+  .text-yellow { color: var(--color-yellow); }
 }
