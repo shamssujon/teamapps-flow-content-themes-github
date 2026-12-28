@@ -1112,6 +1112,46 @@
                 <class>hero-image</class>
                 <class>framed</class>
                 <class>icon</class>
+                <class>bg-background</class>
+                <class>bg-background-strong</class>
+                <class>bg-subtle</class>
+                <class>bg-secondary</class>
+                <class>bg-border</class>
+                <class>bg-primary</class>
+                <class>bg-white</class>
+                <class>bg-black</class>
+                <class>bg-foreground</class>
+                <class>bg-foreground-strong</class>
+                <class>bg-muted</class>
+                <class>bg-page-bg</class>
+                <class>bg-header-bg</class>
+                <class>bg-footer-bg</class>
+                <class>bg-success</class>
+                <class>bg-warning</class>
+                <class>bg-danger</class>
+                <class>bg-turquoise-light</class>
+                <class>bg-turquoise</class>
+                <class>bg-turquoise-strong</class>
+                <class>bg-orange-light</class>
+                <class>bg-orange</class>
+                <class>bg-orange-strong</class>
+                <class>bg-teal-light</class>
+                <class>bg-teal</class>
+                <class>bg-teal-strong</class>
+                <class>bg-blue-light</class>
+                <class>bg-blue</class>
+                <class>bg-blue-strong</class>
+                <class>bg-green-light</class>
+                <class>bg-green</class>
+                <class>bg-green-strong</class>
+                <class>bg-purple-light</class>
+                <class>bg-purple</class>
+                <class>bg-purple-strong</class>
+                <class>bg-lime-light</class>
+                <class>bg-lime</class>
+                <class>bg-lime-strong</class>
+                <class>bg-navy</class>
+                <class>bg-yellow</class>
             </classes>
         </component>
         <component name="video">

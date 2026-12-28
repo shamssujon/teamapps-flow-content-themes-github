@@ -4145,15 +4145,18 @@
     &.curved-mask.curved-mask-left, &.curved-mask.curved-mask-right {
       position: relative;
       overflow: hidden;
-      --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
-      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      .cmp-image__inner {
+        overflow: hidden;
+        --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+        box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
       img {
         aspect-ratio: var(--aspect-6-4);
         width: 100%;
         object-fit: cover;
       }
     }
-    &.curved-mask.curved-mask-left {
+    &.curved-mask.curved-mask-left .cmp-image__inner {
       transform-origin: bottom right;
       transform: skewY(4deg);
       border-bottom-left-radius: 4rem;
@@ -4162,7 +4165,7 @@
         transform: skewY(-4deg) scale(1.08);
       }
     }
-    &.curved-mask.curved-mask-right {
+    &.curved-mask.curved-mask-right .cmp-image__inner {
       transform-origin: bottom left;
       transform: skewY(-4deg);
       border-bottom-right-radius: 4rem;
@@ -4171,15 +4174,31 @@
         transform: skewY(4deg) scale(1.08);
       }
     }
+    @media (min-width: 1024px) {
+      &.curved-mask.curved-mask-left .cmp-image__inner {
+        border-bottom-left-radius: 6rem;
+      }
+      &.curved-mask.curved-mask-right .cmp-image__inner {
+        border-bottom-right-radius: 6rem;
+      }
+    }
+    @media (min-width: 1280px) {
+      &.curved-mask.curved-mask-left .cmp-image__inner {
+        border-bottom-left-radius: 10rem;
+      }
+      &.curved-mask.curved-mask-right .cmp-image__inner {
+        border-bottom-right-radius: 10rem;
+      }
+    }
     @media (max-width: 767px) {
-      &.curved-mask.curved-mask-left {
+      &.curved-mask.curved-mask-left .cmp-image__inner {
         transform: skewY(1.5deg);
         border-bottom-left-radius: 4rem;
         img {
           transform: skewY(-1.5deg) scale(1.04);
         }
       }
-      &.curved-mask.curved-mask-right {
+      &.curved-mask.curved-mask-right .cmp-image__inner {
         transform: skewY(-1.5deg);
         border-bottom-right-radius: 4rem;
         img {

@@ -2187,18 +2187,26 @@
     @apply font-bold underline underline-offset-4;
   }
 
-  /* BGF curved-mask image crop (same classes as sections) */
+  /* BGF curved-mask image block (same classes as sections), layered as on
+     the old website: the figure is the outer block and carries the bg-*
+     seam colour showing in the diagonal cut-out (match it to what sits
+     below the image); .cmp-image__inner is the skewed, rounded layer that
+     clips the counter-skewed image. */
   .cmp-image {
     &.curved-mask.curved-mask-left,
     &.curved-mask.curved-mask-right {
-      @apply relative overflow-hidden shadow-md;
+      @apply relative overflow-hidden;
+
+      .cmp-image__inner {
+        @apply overflow-hidden shadow-md;
+      }
 
       img {
         @apply aspect-6-4 w-full object-cover;
       }
     }
 
-    &.curved-mask.curved-mask-left {
+    &.curved-mask.curved-mask-left .cmp-image__inner {
       transform-origin: bottom right;
       transform: skewY(4deg);
       border-bottom-left-radius: 4rem;
@@ -2209,7 +2217,7 @@
       }
     }
 
-    &.curved-mask.curved-mask-right {
+    &.curved-mask.curved-mask-right .cmp-image__inner {
       transform-origin: bottom left;
       transform: skewY(-4deg);
       border-bottom-right-radius: 4rem;
@@ -2220,8 +2228,18 @@
       }
     }
 
+    @media (min-width: 1024px) {
+      &.curved-mask.curved-mask-left .cmp-image__inner { border-bottom-left-radius: 6rem; }
+      &.curved-mask.curved-mask-right .cmp-image__inner { border-bottom-right-radius: 6rem; }
+    }
+
+    @media (min-width: 1280px) {
+      &.curved-mask.curved-mask-left .cmp-image__inner { border-bottom-left-radius: 10rem; }
+      &.curved-mask.curved-mask-right .cmp-image__inner { border-bottom-right-radius: 10rem; }
+    }
+
     @media (max-width: 767px) {
-      &.curved-mask.curved-mask-left {
+      &.curved-mask.curved-mask-left .cmp-image__inner {
         transform: skewY(1.5deg);
         border-bottom-left-radius: 4rem;
 
@@ -2230,7 +2248,7 @@
         }
       }
 
-      &.curved-mask.curved-mask-right {
+      &.curved-mask.curved-mask-right .cmp-image__inner {
         transform: skewY(-1.5deg);
         border-bottom-right-radius: 4rem;
 
