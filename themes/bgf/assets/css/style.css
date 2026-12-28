@@ -633,9 +633,12 @@
       position: relative;
       display: inline-flex;
     }
-    .header__language {
+    .header__language.dropdown__trigger {
       display: inline-flex;
+      width: auto;
+      min-width: calc(var(--spacing) * 0);
       align-items: center;
+      justify-content: flex-start;
       column-gap: calc(var(--spacing) * 1);
       border-radius: var(--radius-md);
       border-style: var(--tw-border-style);

@@ -127,8 +127,9 @@
       @apply relative inline-flex;
     }
 
-    .header__language {
-      @apply inline-flex items-center gap-x-1 rounded-md border border-foreground/50 bg-background px-2 py-2 text-sm text-foreground shadow-sm transition-colors hover:bg-foreground/5 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
+    /* Content width only: override the generic dropdown trigger's min-w-56. */
+    .header__language.dropdown__trigger {
+      @apply inline-flex w-auto min-w-0 items-center justify-start gap-x-1 rounded-md border border-foreground/50 bg-background px-2 py-2 text-sm text-foreground shadow-sm transition-colors hover:bg-foreground/5 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2;
 
       .header__flag {
         @apply size-3.5 shrink-0;
