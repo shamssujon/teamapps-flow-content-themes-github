@@ -806,6 +806,9 @@
     .cmp-search_bar {
       width: calc(var(--spacing) * 56);
     }
+    .header__search-field .cmp-search_bar {
+      width: 100%;
+    }
     .search {
       position: relative;
       display: flex;
