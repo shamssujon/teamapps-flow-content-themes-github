@@ -569,6 +569,32 @@ if (window.hljs) {
     relocate();
     mq.addEventListener?.("change", relocate);
 
+    // Language selection syncs desktop + mobile dropdowns (toggle behaviour
+    // comes from the generic dropdown module below).
+    const languageWraps = [...header.querySelectorAll(".header__language-wrap")];
+    languageWraps.forEach((wrap) => {
+      const button = wrap.querySelector(".header__language");
+      const menu = wrap.querySelector(".header__language-menu");
+      if (!button || !menu) return;
+      button.addEventListener("click", () => header.classList.remove("search-open"));
+      menu.addEventListener("click", (e) => {
+        const option = e.target.closest(".header__language-option");
+        if (!option) return;
+        const { languageCode, languageName, languageFlag } = option.dataset;
+        languageWraps.forEach((w) => {
+          const b = w.querySelector(".header__language");
+          b?.setAttribute("aria-label", `Language: ${languageName}`);
+          const flag = b?.querySelector(".header__flag");
+          if (flag) flag.src = languageFlag;
+          const code = b?.querySelector(".header__language-code");
+          if (code) code.textContent = languageCode;
+          w.querySelectorAll(".header__language-option").forEach((o) =>
+            o.setAttribute("aria-checked", String(o.dataset.languageCode === languageCode))
+          );
+        });
+      });
+    });
+
     const trigger = header.querySelector(".header__search-trigger");
     trigger?.addEventListener("click", () => {
       const open = header.classList.toggle("search-open");
@@ -587,5 +613,64 @@ if (window.hljs) {
     document.addEventListener("DOMContentLoaded", initHeader, { once: true });
   } else {
     initHeader();
+  }
+})();
+
+// Dropdown component: trigger toggles its menu, one open at a time,
+// closes on outside click, Escape or item selection.
+(() => {
+  const initDropdowns = () => {
+    const dropdowns = [...document.querySelectorAll(".cmp-dropdown")];
+    const closeAll = (except = null) => {
+      dropdowns.forEach((dropdown) => {
+        if (dropdown === except) return;
+        dropdown.querySelector(".dropdown__trigger")?.setAttribute("aria-expanded", "false");
+        const menu = dropdown.querySelector(".dropdown__menu");
+        if (menu) menu.hidden = true;
+      });
+    };
+    dropdowns.forEach((dropdown) => {
+      const trigger = dropdown.querySelector(".dropdown__trigger");
+      const menu = dropdown.querySelector(".dropdown__menu");
+      if (!trigger || !menu) return;
+      trigger.addEventListener("click", () => {
+        const open = menu.hidden;
+        closeAll(dropdown);
+        menu.hidden = !open;
+        trigger.setAttribute("aria-expanded", String(open));
+      });
+      menu.addEventListener("click", (e) => {
+        const item = e.target.closest(".cmp-dropdown_item, .dropdown__option");
+        if (!item) return;
+        // Reflect the choice on the trigger and selection state.
+        const label = item.querySelector(".cmp-link__label")?.textContent?.trim();
+        const triggerLabel =
+          trigger.querySelector(".dropdown__label--selected") ||
+          trigger.querySelector(".dropdown__label--placeholder");
+        if (label && triggerLabel) {
+          triggerLabel.textContent = label;
+          triggerLabel.classList.remove("dropdown__label--placeholder");
+          triggerLabel.classList.add("dropdown__label--selected");
+        }
+        dropdown.querySelectorAll(".cmp-dropdown_item").forEach((i) =>
+          i.classList.toggle("is-selected", i === item)
+        );
+        closeAll();
+      });
+      dropdown.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !menu.hidden) {
+          closeAll();
+          trigger.focus();
+        }
+      });
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".cmp-dropdown")) closeAll();
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initDropdowns, { once: true });
+  } else {
+    initDropdowns();
   }
 })();

@@ -155,13 +155,25 @@ and all remaining components render after the primary header row.
                 <span class="header__search-field">
                     <th:block th:replace="~{components :: renderNodes(${tmplUtil.filterNodesByComponent(childNodes, true, 'cmp_search_bar')})}"></th:block>
                 </span>
-                <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                    <span>EN</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="m6 9 6 6 6-6"></path>
-                    </svg>
-                </button>
+                <span class="header__language-wrap cmp-dropdown">
+                    <button class="header__language dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span class="header__language-code">EN</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"></path>
+                        </svg>
+                    </button>
+                    <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                            <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                            <span>Deutsch</span>
+                        </button>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                            <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                            <span>English</span>
+                        </button>
+                    </span>
+                </span>
             </div>
         </div>
     </div>
@@ -179,13 +191,25 @@ and all remaining components render after the primary header row.
         <div class="offcanvas__body">
             <div class="offcanvas__search-slot"></div>
             <div class="offcanvas__menu-slot"></div>
-            <button class="header__language header__language--mobile" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                <span>EN</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="m6 9 6 6 6-6"></path>
-                </svg>
-            </button>
+            <span class="header__language-wrap cmp-dropdown">
+                <button class="header__language header__language--mobile dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                    <span class="header__language-code">EN</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+                <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                        <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                        <span>Deutsch</span>
+                    </button>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span>English</span>
+                    </button>
+                </span>
+            </span>
         </div>
     </div>
 
@@ -590,13 +614,28 @@ Available fields:
 </th:block>
 
 <!--/*
-Renders a dropdown list wrapper.
+Renders a dropdown: trigger button showing the selected item (or the
+placeholder attribute), opening a menu of dropdown items.
 Available fields:
 - node.items: ordered dropdown items
+- placeholder attribute: trigger label when nothing is selected
 */-->
 <th:block th:fragment="cmp_dropdown(node)">
     <div class="cmp cmp-dropdown" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-placeholder=${node.attributes['placeholder']}">
-        <ul>
+        <button class="dropdown__trigger" type="button" aria-haspopup="menu" aria-expanded="false"
+                th:attr="aria-controls=${linkUtil.elementId(node)} + '-menu'">
+            <th:block th:each="item : ${node.items}">
+                <span class="dropdown__item-icon" th:if="${item.selected and !#strings.isEmpty(item.icon)}" th:text="${item.icon}">A</span>
+            </th:block>
+            <span class="dropdown__label dropdown__label--placeholder" th:text="${node.attributes['placeholder'] != null ? node.attributes['placeholder'] : 'Select'}">Choose an option</span>
+            <th:block th:each="item : ${node.items}">
+                <span class="dropdown__label dropdown__label--selected" th:if="${item.selected and item.linkNode != null}" th:text="${item.linkNode.text}">Selected item</span>
+            </th:block>
+            <svg class="dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </button>
+        <ul class="dropdown__menu" role="menu" hidden th:id="${linkUtil.elementId(node)} + '-menu'">
             <li th:replace="~{components :: renderNodes(${node.items})}">Sample dropdown item</li>
         </ul>
     </div>
@@ -610,8 +649,8 @@ Available fields:
 - node.selected: selection state for styling
 */-->
 <th:block th:fragment="cmp_dropdown_item(node)">
-    <li class="cmp cmp-dropdown_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:classappend="${node.selected} ? ' is-selected' : ''" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-selected=${node.selected}">
-        <span th:if="${!#strings.isEmpty(node.icon)}" th:text="${node.icon}">icon</span>
+    <li class="cmp cmp-dropdown_item" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:classappend="${node.selected} ? ' is-selected' : ''" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-selected=${node.selected}" role="none">
+        <span class="dropdown__item-icon" th:if="${!#strings.isEmpty(node.icon)}" th:text="${node.icon}">icon</span>
         <th:block th:if="${node.linkNode != null}">
             <a href="#" th:replace="~{components :: cmp_link(${node.linkNode})}">Sample dropdown label</a>
         </th:block>

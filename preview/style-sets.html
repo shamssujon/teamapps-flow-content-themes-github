@@ -263,13 +263,25 @@
     
 
                 </span>
-                <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                    <span>EN</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="m6 9 6 6 6-6"></path>
-                    </svg>
-                </button>
+                <span class="header__language-wrap cmp-dropdown">
+                    <button class="header__language dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span class="header__language-code">EN</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"></path>
+                        </svg>
+                    </button>
+                    <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                            <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                            <span>Deutsch</span>
+                        </button>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                            <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                            <span>English</span>
+                        </button>
+                    </span>
+                </span>
             </div>
         </div>
     </div>
@@ -287,13 +299,25 @@
         <div class="offcanvas__body">
             <div class="offcanvas__search-slot"></div>
             <div class="offcanvas__menu-slot"></div>
-            <button class="header__language header__language--mobile" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                <span>EN</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="m6 9 6 6 6-6"></path>
-                </svg>
-            </button>
+            <span class="header__language-wrap cmp-dropdown">
+                <button class="header__language header__language--mobile dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                    <span class="header__language-code">EN</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+                <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                        <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                        <span>Deutsch</span>
+                    </button>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span>English</span>
+                    </button>
+                </span>
+            </span>
         </div>
     </div>
 

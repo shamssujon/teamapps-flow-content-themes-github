@@ -374,13 +374,25 @@
 
 
                 </span>
-                <button class="header__language" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                    <span>EN</span>
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="m6 9 6 6 6-6"></path>
-                    </svg>
-                </button>
+                <span class="header__language-wrap cmp-dropdown">
+                    <button class="header__language dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span class="header__language-code">EN</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="m6 9 6 6 6-6"></path>
+                        </svg>
+                    </button>
+                    <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                            <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                            <span>Deutsch</span>
+                        </button>
+                        <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                            <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                            <span>English</span>
+                        </button>
+                    </span>
+                </span>
             </div>
         </div>
     </div>
@@ -398,13 +410,25 @@
         <div class="offcanvas__body">
             <div class="offcanvas__search-slot"></div>
             <div class="offcanvas__menu-slot"></div>
-            <button class="header__language header__language--mobile" type="button" aria-label="Language: English" aria-haspopup="true" aria-expanded="false">
-                <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
-                <span>EN</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="m6 9 6 6 6-6"></path>
-                </svg>
-            </button>
+            <span class="header__language-wrap cmp-dropdown">
+                <button class="header__language header__language--mobile dropdown__trigger" type="button" aria-label="Language: English" aria-haspopup="menu" aria-expanded="false">
+                    <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                    <span class="header__language-code">EN</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </button>
+                <span class="header__language-menu dropdown__menu" role="menu" hidden>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="false" data-language-code="DE" data-language-name="Deutsch" data-language-flag="/assets/images/flags/de.svg">
+                        <img class="header__flag" src="/assets/images/flags/de.svg" alt="">
+                        <span>Deutsch</span>
+                    </button>
+                    <button class="header__language-option dropdown__option" type="button" role="menuitemradio" aria-checked="true" data-language-code="EN" data-language-name="English" data-language-flag="/assets/images/flags/us.svg">
+                        <img class="header__flag" src="/assets/images/flags/us.svg" alt="">
+                        <span>English</span>
+                    </button>
+                </span>
+            </span>
         </div>
     </div>
 
@@ -9624,11 +9648,31 @@ button.addEventListener(&#39;click&#39;, async () =&gt; {
     </p>
 
     <div class="cmp cmp-dropdown outlined" id="node-3355" data-placeholder="Choose an option">
-        <ul>
+        <button class="dropdown__trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="node-3355-menu">
+            
+                <span class="dropdown__item-icon">A</span>
+            
+                
+            
+                
+            
+            <span class="dropdown__label dropdown__label--placeholder">Choose an option</span>
+            
+                <span class="dropdown__label dropdown__label--selected">Selected dropdown item</span>
+            
+                
+            
+                
+            
+            <svg class="dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </button>
+        <ul class="dropdown__menu" role="menu" hidden id="node-3355-menu">
             
     
-    <li class="cmp cmp-dropdown_item  is-selected" id="node-3356" data-selected="true">
-        <span>A</span>
+    <li class="cmp cmp-dropdown_item  is-selected" id="node-3356" role="none" data-selected="true">
+        <span class="dropdown__item-icon">A</span>
         
             
     <a class="cmp cmp-link" id="node-3357" href="#node-555" data-link-type="LOCAL">
@@ -9638,8 +9682,8 @@ button.addEventListener(&#39;click&#39;, async () =&gt; {
         
     </li>
 
-    <li class="cmp cmp-dropdown_item" id="node-3358" data-selected="false">
-        <span>B</span>
+    <li class="cmp cmp-dropdown_item" id="node-3358" role="none" data-selected="false">
+        <span class="dropdown__item-icon">B</span>
         
             
     <a class="cmp cmp-link" id="node-3359" href="#node-555" data-link-type="LOCAL">
@@ -9649,7 +9693,7 @@ button.addEventListener(&#39;click&#39;, async () =&gt; {
         
     </li>
 
-    <li class="cmp cmp-dropdown_item" id="node-3360" data-selected="false">
+    <li class="cmp cmp-dropdown_item" id="node-3360" role="none" data-selected="false">
         
         
             
@@ -9665,10 +9709,22 @@ button.addEventListener(&#39;click&#39;, async () =&gt; {
     </div>
 
     <div class="cmp cmp-dropdown compact" id="node-3365" data-placeholder="Compact dropdown">
-        <ul>
+        <button class="dropdown__trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="node-3365-menu">
+            
+                
+            
+            <span class="dropdown__label dropdown__label--placeholder">Compact dropdown</span>
+            
+                
+            
+            <svg class="dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"></path>
+            </svg>
+        </button>
+        <ul class="dropdown__menu" role="menu" hidden id="node-3365-menu">
             
     
-    <li class="cmp cmp-dropdown_item muted" id="node-3366" data-selected="false">
+    <li class="cmp cmp-dropdown_item muted" id="node-3366" role="none" data-selected="false">
         
         
             
