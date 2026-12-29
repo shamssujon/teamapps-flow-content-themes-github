@@ -1126,9 +1126,12 @@
       width: 300px;
       max-width: 85vw;
       transform: translateX(100%);
-      transition: transform 0.3s ease;
+      visibility: hidden;
+      transition: transform 0.3s ease, visibility 0s linear 0.3s;
       &.is-open {
         transform: translateX(0);
+        visibility: visible;
+        transition: transform 0.3s ease, visibility 0s;
       }
       &:where(:dir(rtl), [dir="rtl"], [dir="rtl"] *) {
         transform: translateX(-100%);

@@ -496,23 +496,41 @@ if (window.hljs) {
 
     if (!hamburger || !offcanvas) return;
 
+    // Closed panel is inert: not focusable, not clickable, and removed
+    // from the accessibility tree (CSS visibility handles the no-JS case).
+    offcanvas.inert = true;
+
     const open = () => {
       hamburger.setAttribute("aria-expanded", "true");
+      offcanvas.inert = false;
       offcanvas.classList.add(OPEN_CLASS);
       backdrop?.classList.add(OPEN_CLASS);
       document.body.style.overflow = "hidden";
+      closeBtn?.focus();
     };
 
     const close = () => {
+      const focusInside = offcanvas.contains(document.activeElement);
       hamburger.setAttribute("aria-expanded", "false");
       offcanvas.classList.remove(OPEN_CLASS);
       backdrop?.classList.remove(OPEN_CLASS);
       document.body.style.overflow = "";
+      // Return focus before inert, or it would be dropped to <body>.
+      if (focusInside) hamburger.focus();
+      offcanvas.inert = true;
     };
 
     hamburger.addEventListener("click", open);
     closeBtn?.addEventListener("click", close);
     backdrop?.addEventListener("click", close);
+
+    // Resizing to desktop while open: panel is display:none there, so
+    // close it rather than leaving body scroll locked.
+    window
+      .matchMedia("(min-width: 1024px)")
+      .addEventListener?.("change", (e) => {
+        if (e.matches && offcanvas.classList.contains(OPEN_CLASS)) close();
+      });
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && offcanvas.classList.contains(OPEN_CLASS)) {
