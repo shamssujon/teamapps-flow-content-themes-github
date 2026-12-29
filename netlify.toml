@@ -1,6 +1,0 @@
-# Netlify static preview of the BGF theme.
-# The pages in preview/ are rendered snapshots (see preview/README.md);
-# CSS is rebuilt and theme assets are copied fresh on every deploy.
-[build]
-  command = "npm run buildCssBgf && rm -rf dist && mkdir -p dist/assets && cp preview/index.html preview/components.html preview/style-sets.html dist/ && cp -r themes/bgf/assets/. dist/assets/ && cp -r themes/default/assets/media dist/assets/media"
-  publish = "dist"
