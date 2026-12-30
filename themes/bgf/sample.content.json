@@ -649,7 +649,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10041,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -679,6 +679,9 @@
                             "thumbnail": "images/thumbnail-1.jpg"
                           }
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -1014,7 +1017,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10094,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1044,6 +1047,9 @@
                             "thumbnail": "images/thumbnail-2.jpg"
                           }
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -1108,7 +1114,7 @@
             "curved-mask",
             "curved-mask-left",
             "bg-teal-strong",
-            "bg-teal"
+            "background-secondary"
           ],
           "childNodes": [
             {
@@ -1374,7 +1380,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10147,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1404,6 +1410,9 @@
                             "thumbnail": "images/thumbnail-3.jpg"
                           }
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -1557,7 +1566,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10175,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1629,6 +1638,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -1645,7 +1657,7 @@
             "curved-mask",
             "curved-mask-left",
             "bg-blue-strong",
-            "bg-blue"
+            "background-secondary"
           ],
           "childNodes": [
             {
@@ -1665,7 +1677,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10189,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1697,6 +1709,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     },
                     {
@@ -1767,7 +1782,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10203,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1839,6 +1854,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -1914,7 +1932,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10221,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -1987,6 +2005,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -2055,7 +2076,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10238,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -2120,6 +2141,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -2149,7 +2173,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10250,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -2214,6 +2238,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]
@@ -2243,7 +2270,7 @@
                   "type": "GRID_LAYOUT",
                   "contentNodeId": 10262,
                   "classes": [
-                    "cols-2",
+                    "cols-3",
                     "spacious"
                   ],
                   "items": [
@@ -2308,6 +2335,9 @@
                             }
                           ]
                         }
+                      ],
+                      "classes": [
+                        "span-2"
                       ]
                     }
                   ]

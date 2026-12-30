@@ -4628,6 +4628,9 @@
     color: var(--color-yellow);
   }
 }
+.cmp-section.background-secondary {
+  --color-background: var(--color-secondary);
+}
 @property --tw-rotate-x {
   syntax: "*";
   inherits: false;
