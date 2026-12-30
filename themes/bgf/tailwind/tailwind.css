@@ -895,6 +895,15 @@
   .cmp-grid_item {
     @apply transition-all duration-300;
 
+    /* Column span inside a grid_layout, from lg where cols-3 is 3 across */
+    &.span-2 {
+      @apply lg:col-span-2;
+    }
+
+    &.span-3 {
+      @apply lg:col-span-3;
+    }
+
     &.surface {
       @apply bg-background shadow-sm p-5 lg:p-8;
     }
@@ -2159,7 +2168,8 @@
       @apply relative z-20 font-bold;
     }
 
-    .cmp-image {
+    /* Stacked section image only; grid images align with their row */
+    > .cmp-container > .cmp-image {
       @apply mt-16 block;
     }
 

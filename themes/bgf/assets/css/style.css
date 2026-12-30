@@ -1996,6 +1996,16 @@
     transition-duration: var(--tw-duration, var(--default-transition-duration));
     --tw-duration: 300ms;
     transition-duration: 300ms;
+    &.span-2 {
+      @media (width >= 64rem) {
+        grid-column: span 2 / span 2;
+      }
+    }
+    &.span-3 {
+      @media (width >= 64rem) {
+        grid-column: span 3 / span 3;
+      }
+    }
     &.surface {
       background-color: var(--color-background);
       padding: calc(var(--spacing) * 5);
@@ -4098,7 +4108,7 @@
       --tw-font-weight: var(--font-weight-bold);
       font-weight: var(--font-weight-bold);
     }
-    .cmp-image {
+    > .cmp-container > .cmp-image {
       margin-top: calc(var(--spacing) * 16);
       display: block;
     }
