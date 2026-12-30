@@ -2111,7 +2111,7 @@
       width: calc(var(--spacing) * 11);
       border-radius: calc(infinity * 1px);
       background-color: var(--color-foreground);
-      padding: 0.65rem;
+      padding: 0.85rem;
       color: var(--color-background);
     }
     &.align-center .cmp-quote__icon, &.align-right .cmp-quote__icon {
@@ -2191,7 +2191,7 @@
       .cmp-quote__icon {
         height: calc(var(--spacing) * 9);
         width: calc(var(--spacing) * 9);
-        padding: calc(var(--spacing) * 2);
+        padding: 0.7rem;
       }
       figcaption {
         font-size: var(--text-sm);
@@ -2212,7 +2212,7 @@
       .cmp-quote__icon {
         height: calc(var(--spacing) * 14);
         width: calc(var(--spacing) * 14);
-        padding: calc(var(--spacing) * 3.5);
+        padding: 1.1rem;
       }
       figcaption {
         font-size: var(--text-lg);
