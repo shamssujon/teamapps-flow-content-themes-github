@@ -615,6 +615,13 @@
         <component name="headline">
             <content>HEADLINE</content>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>text-center</class>
                 <class>text-primary</class>
                 <class>text-muted</class>
@@ -702,6 +709,13 @@
         <component name="paragraph">
             <content>PARAGRAPH</content>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>size-large</class>
                 <class>size-small</class>
                 <class>muted</class>
@@ -754,6 +768,13 @@
         <component name="text">
             <content>TEXT</content>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>bold</class>
                 <class>size-large</class>
                 <class>size-small</class>
@@ -804,6 +825,13 @@
                 <attribute name="author" description="Optional author name displayed below the quote."/>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>size-small</class>
                 <class>size-large</class>
                 <class>align-left</class>
@@ -928,6 +956,13 @@
                 </attribute>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>variant-inline</class>
                 <class>compact</class>
                 <class>spacious</class>
@@ -1023,6 +1058,13 @@
                 <attribute name="rel" description="Optional rel attribute passed through to the rendered anchor."/>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>btn</class>
                 <class>btn-primary</class>
                 <class>btn-secondary</class>
@@ -1100,6 +1142,13 @@
                 </attribute>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>width-full</class>
                 <class>width-semi-full</class>
                 <class>width-half</class>
@@ -1185,6 +1234,13 @@
                 </attribute>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>width-full</class>
                 <class>width-semi-full</class>
                 <class>wrap-text</class>
@@ -1225,6 +1281,13 @@
                 </attribute>
             </attributes>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>width-full</class>
                 <class>width-semi-full</class>
                 <class>wrap-text</class>
@@ -1238,6 +1301,13 @@
         <component name="audio">
             <content>AUDIO</content>
             <classes>
+                <class>mb-0</class>
+                <class>mb-1</class>
+                <class>mb-2</class>
+                <class>mb-3</class>
+                <class>mb-4</class>
+                <class>mb-6</class>
+                <class>mb-8</class>
                 <class>compact</class>
                 <class>surface</class>
                 <class>variant-rounded</class>

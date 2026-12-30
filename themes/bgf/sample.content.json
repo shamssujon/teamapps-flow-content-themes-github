@@ -1581,14 +1581,18 @@
                           "resourceId": 101,
                           "altText": "Das Phänomen Bruno Gröning",
                           "classes": [
-                            "rounded"
+                            "rounded",
+                            "mb-3"
                           ]
                         },
                         {
                           "type": "HEADLINE",
                           "contentNodeId": 10165,
                           "text": "Das Phänomen Bruno Gröning",
-                          "level": 6
+                          "level": 6,
+                          "classes": [
+                            "mb-2"
+                          ]
                         },
                         {
                           "type": "PARAGRAPH",
@@ -1599,6 +1603,9 @@
                               "contentNodeId": 10166,
                               "text": "Dokumentarfilm, 3 Teile, 282 Minuten"
                             }
+                          ],
+                          "classes": [
+                            "mb-2"
                           ]
                         },
                         {
@@ -1628,7 +1635,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10171,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -1699,7 +1707,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10185,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -1725,14 +1734,18 @@
                           "resourceId": 101,
                           "altText": "An der Seite Bruno Grönings",
                           "classes": [
-                            "rounded"
+                            "rounded",
+                            "mb-3"
                           ]
                         },
                         {
                           "type": "HEADLINE",
                           "contentNodeId": 10179,
                           "text": "An der Seite Bruno Grönings",
-                          "level": 6
+                          "level": 6,
+                          "classes": [
+                            "mb-2"
+                          ]
                         },
                         {
                           "type": "PARAGRAPH",
@@ -1743,6 +1756,9 @@
                               "contentNodeId": 10180,
                               "text": "DokuDrama, 103 Minuten"
                             }
+                          ],
+                          "classes": [
+                            "mb-2"
                           ]
                         },
                         {
@@ -1797,14 +1813,18 @@
                           "resourceId": 101,
                           "altText": "Das Phänomen der Heilung",
                           "classes": [
-                            "rounded"
+                            "rounded",
+                            "mb-3"
                           ]
                         },
                         {
                           "type": "HEADLINE",
                           "contentNodeId": 10193,
                           "text": "Das Phänomen der Heilung",
-                          "level": 6
+                          "level": 6,
+                          "classes": [
+                            "mb-2"
+                          ]
                         },
                         {
                           "type": "PARAGRAPH",
@@ -1815,6 +1835,9 @@
                               "contentNodeId": 10194,
                               "text": "Dokumentarfilm, 3 Teile, ca. 292 Minuten"
                             }
+                          ],
+                          "classes": [
+                            "mb-2"
                           ]
                         },
                         {
@@ -1844,7 +1867,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10199,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -1995,7 +2019,8 @@
                           "contentNodeId": 10218,
                           "classes": [
                             "size-large",
-                            "text-white"
+                            "text-white",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -2131,7 +2156,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10235,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -2228,7 +2254,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10247,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
@@ -2325,7 +2352,8 @@
                           "type": "PARAGRAPH",
                           "contentNodeId": 10259,
                           "classes": [
-                            "size-large"
+                            "size-large",
+                            "mb-0"
                           ],
                           "childNodes": [
                             {
