@@ -929,6 +929,22 @@
     &.zoom {
       @apply cursor-pointer hover:scale-105 hover:shadow-lg;
     }
+
+    /* Tighter element spacing inside a grid item, so cover, title
+       and meta read as one item instead of separate blocks */
+    .cmp-image,
+    .cmp-video {
+      @apply mb-3;
+    }
+
+    .cmp-headline,
+    .cmp-paragraph {
+      @apply mb-2;
+    }
+
+    > :last-child {
+      @apply mb-0;
+    }
   }
 
   /* Paragraph component */
