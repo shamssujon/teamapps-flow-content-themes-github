@@ -2101,21 +2101,16 @@
     position: relative;
     margin-bottom: calc(var(--spacing) * 6);
     padding-block: calc(var(--spacing) * 4);
-    padding-inline-start: calc(var(--spacing) * 16);
+    padding-inline-start: calc(var(--spacing) * 20);
     .cmp-quote__icon {
       position: absolute;
       inset-inline-start: calc(var(--spacing) * 0);
       top: calc(var(--spacing) * 2);
-      box-sizing: border-box;
-      height: calc(var(--spacing) * 11);
-      width: calc(var(--spacing) * 11);
-      border-radius: calc(infinity * 1px);
-      background-color: var(--color-foreground);
-      padding: 0.55rem;
-      color: var(--color-background);
-    }
-    &.align-center .cmp-quote__icon, &.align-right .cmp-quote__icon {
-      rotate: 180deg;
+      height: calc(var(--spacing) * 16);
+      width: calc(var(--spacing) * 16);
+      transform: rotate(180deg);
+      color: var(--color-foreground);
+      opacity: 35%;
     }
     blockquote {
       font-size: var(--text-2xl);
@@ -2161,7 +2156,7 @@
       @supports (color: color-mix(in lab, red, red)) {
         background-color: color-mix(in oklab, var(--color-foreground) 10%, transparent);
       }
-      padding-inline-start: calc(var(--spacing) * 24);
+      padding-inline-start: calc(var(--spacing) * 28);
       --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
       box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
       .cmp-quote__icon {
@@ -2170,8 +2165,8 @@
     }
     &.muted {
       .cmp-quote__icon {
-        background-color: var(--color-muted);
-        color: var(--color-background);
+        color: var(--color-muted);
+        opacity: 100%;
       }
       blockquote {
         color: var(--color-muted);
@@ -2179,7 +2174,7 @@
     }
     &.size-small {
       padding-block: calc(var(--spacing) * 3);
-      padding-inline-start: calc(var(--spacing) * 12);
+      padding-inline-start: calc(var(--spacing) * 16);
       blockquote {
         font-size: var(--text-lg);
         line-height: var(--tw-leading, var(--text-lg--line-height));
@@ -2189,9 +2184,8 @@
         }
       }
       .cmp-quote__icon {
-        height: calc(var(--spacing) * 9);
-        width: calc(var(--spacing) * 9);
-        padding: 0.45rem;
+        height: calc(var(--spacing) * 11);
+        width: calc(var(--spacing) * 11);
       }
       figcaption {
         font-size: var(--text-sm);
@@ -2200,7 +2194,7 @@
     }
     &.size-large {
       padding-block: calc(var(--spacing) * 4);
-      padding-inline-start: calc(var(--spacing) * 20);
+      padding-inline-start: calc(var(--spacing) * 24);
       blockquote {
         font-size: var(--text-3xl);
         line-height: var(--tw-leading, var(--text-3xl--line-height));
@@ -2210,9 +2204,8 @@
         }
       }
       .cmp-quote__icon {
-        height: calc(var(--spacing) * 14);
-        width: calc(var(--spacing) * 14);
-        padding: 0.75rem;
+        height: calc(var(--spacing) * 20);
+        width: calc(var(--spacing) * 20);
       }
       figcaption {
         font-size: var(--text-lg);
@@ -2220,7 +2213,7 @@
       }
     }
     &.align-left {
-      padding-inline-start: calc(var(--spacing) * 16);
+      padding-inline-start: calc(var(--spacing) * 20);
       .cmp-quote__icon {
         inset-inline-start: calc(var(--spacing) * 0);
       }
@@ -2233,7 +2226,7 @@
     }
     &.align-center {
       padding-inline-start: calc(var(--spacing) * 0);
-      padding-top: calc(var(--spacing) * 16);
+      padding-top: calc(var(--spacing) * 20);
       .cmp-quote__icon {
         left: calc(1 / 2 * 100%);
         --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
@@ -2248,7 +2241,7 @@
     }
     &.align-right {
       padding-inline-start: calc(var(--spacing) * 0);
-      padding-inline-end: calc(var(--spacing) * 16);
+      padding-inline-end: calc(var(--spacing) * 20);
       .cmp-quote__icon {
         inset-inline-start: auto;
         inset-inline-end: calc(var(--spacing) * 0);

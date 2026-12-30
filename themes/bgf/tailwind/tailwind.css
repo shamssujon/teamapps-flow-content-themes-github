@@ -970,19 +970,14 @@
 
   /* Quote component */
   .cmp-quote {
-    @apply relative mb-6 py-4 ps-16;
+    @apply relative mb-6 py-4 ps-20;
 
-    /* Inverted badge: foreground circle, background icon. The
-       foreground/background pair contrasts in every style set, so the
-       icon can never clash with the section colour (primary equals
-       background in the colour sets). */
+    /* Icon in foreground at 35%: foreground contrasts with background
+       in every style set, so the icon can never clash with the section
+       colour (primary equals background in the colour sets).
+       rotate(180deg) turns the glyph into a lower quote mark. */
     .cmp-quote__icon {
-      @apply absolute inset-s-0 top-2 box-border w-11 h-11 rounded-full bg-foreground p-[0.55rem] text-background;
-    }
-
-    &.align-center .cmp-quote__icon,
-    &.align-right .cmp-quote__icon {
-      @apply rotate-180;
+      @apply absolute inset-s-0 top-2 w-16 h-16 [transform:rotate(180deg)] text-foreground opacity-35;
     }
 
     blockquote {
@@ -999,7 +994,7 @@
     }
 
     &.highlighted {
-      @apply bg-foreground/10 border border-foreground/20 shadow-md rounded-xl ps-24;
+      @apply bg-foreground/10 border border-foreground/20 shadow-md rounded-xl ps-28;
 
       .cmp-quote__icon {
         @apply inset-s-6;
@@ -1008,7 +1003,7 @@
 
     &.muted {
       .cmp-quote__icon {
-        @apply bg-muted text-background;
+        @apply text-muted opacity-100;
       }
 
       blockquote {
@@ -1017,14 +1012,14 @@
     }
 
     &.size-small {
-      @apply py-3 ps-12;
+      @apply py-3 ps-16;
 
       blockquote {
         @apply text-lg lg:text-xl;
       }
 
       .cmp-quote__icon {
-        @apply w-9 h-9 p-[0.45rem];
+        @apply w-11 h-11;
       }
 
       figcaption {
@@ -1033,14 +1028,14 @@
     }
 
     &.size-large {
-      @apply py-4 ps-20;
+      @apply py-4 ps-24;
 
       blockquote {
         @apply text-3xl lg:text-4xl;
       }
 
       .cmp-quote__icon {
-        @apply w-14 h-14 p-[0.75rem];
+        @apply w-20 h-20;
       }
 
       figcaption {
@@ -1049,7 +1044,7 @@
     }
 
     &.align-left {
-      @apply ps-16;
+      @apply ps-20;
 
       .cmp-quote__icon {
         @apply inset-s-0;
@@ -1065,7 +1060,7 @@
     }
 
     &.align-center {
-      @apply pt-16 ps-0;
+      @apply pt-20 ps-0;
 
       .cmp-quote__icon {
         @apply left-1/2 -translate-x-1/2;
@@ -1081,7 +1076,7 @@
     }
 
     &.align-right {
-      @apply pe-16 ps-0;
+      @apply pe-20 ps-0;
 
       .cmp-quote__icon {
         @apply inset-s-auto inset-e-0;
