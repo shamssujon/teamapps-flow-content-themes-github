@@ -283,6 +283,9 @@
                 {
                   "type": "PARAGRAPH",
                   "contentNodeId": 40,
+                  "classes": [
+                    "two-columns"
+                  ],
                   "childNodes": [
                     {
                       "type": "TEXT",
