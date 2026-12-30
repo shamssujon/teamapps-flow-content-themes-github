@@ -970,10 +970,14 @@
 
   /* Quote component */
   .cmp-quote {
-    @apply relative mb-6 py-4 ps-12;
+    @apply relative mb-6 py-4 ps-16;
 
+    /* Inverted badge: foreground circle, background icon. The
+       foreground/background pair contrasts in every style set, so the
+       icon can never clash with the section colour (primary equals
+       background in the colour sets). */
     .cmp-quote__icon {
-      @apply absolute inset-s-0 top-2 w-8 h-8 text-primary;
+      @apply absolute inset-s-0 top-2 box-border w-11 h-11 rounded-full bg-foreground p-[0.65rem] text-background;
     }
 
     &.align-center .cmp-quote__icon,
@@ -995,7 +999,7 @@
     }
 
     &.highlighted {
-      @apply bg-primary/20 border border-primary/30 shadow-md shadow-primary/10 rounded-xl ps-20;
+      @apply bg-foreground/10 border border-foreground/20 shadow-md rounded-xl ps-24;
 
       .cmp-quote__icon {
         @apply inset-s-6;
@@ -1004,7 +1008,7 @@
 
     &.muted {
       .cmp-quote__icon {
-        @apply text-muted;
+        @apply bg-muted text-background;
       }
 
       blockquote {
@@ -1013,14 +1017,14 @@
     }
 
     &.size-small {
-      @apply py-3 ps-10;
+      @apply py-3 ps-12;
 
       blockquote {
         @apply text-lg lg:text-xl;
       }
 
       .cmp-quote__icon {
-        @apply w-6 h-6;
+        @apply w-9 h-9 p-2;
       }
 
       figcaption {
@@ -1029,14 +1033,14 @@
     }
 
     &.size-large {
-      @apply py-4 ps-16;
+      @apply py-4 ps-20;
 
       blockquote {
         @apply text-3xl lg:text-4xl;
       }
 
       .cmp-quote__icon {
-        @apply w-10 h-10;
+        @apply w-14 h-14 p-3.5;
       }
 
       figcaption {
@@ -1045,7 +1049,7 @@
     }
 
     &.align-left {
-      @apply ps-12;
+      @apply ps-16;
 
       .cmp-quote__icon {
         @apply inset-s-0;
@@ -1061,7 +1065,7 @@
     }
 
     &.align-center {
-      @apply pt-12 ps-0;
+      @apply pt-16 ps-0;
 
       .cmp-quote__icon {
         @apply left-1/2 -translate-x-1/2;
@@ -1077,7 +1081,7 @@
     }
 
     &.align-right {
-      @apply pe-12 ps-0;
+      @apply pe-16 ps-0;
 
       .cmp-quote__icon {
         @apply inset-s-auto inset-e-0;
