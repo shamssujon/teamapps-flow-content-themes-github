@@ -579,6 +579,8 @@
         <component name="grid_item">
             <content>GRID_ITEM</content>
             <classes>
+                <class>span-2</class>
+                <class>span-3</class>
                 <class>surface</class>
                 <class>rounded</class>
                 <class>centered</class>

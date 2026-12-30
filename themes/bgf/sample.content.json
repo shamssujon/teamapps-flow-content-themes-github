@@ -316,46 +316,71 @@
               },
               "childNodes": [
                 {
-                  "type": "IMAGE",
-                  "contentNodeId": 43,
-                  "collectionId": "images/bruno-0.jpg",
-                  "resourceId": 101,
-                  "altText": "Bruno Gröning",
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 9013,
                   "classes": [
-                    "rounded"
-                  ]
-                },
-                {
-                  "type": "HEADLINE",
-                  "contentNodeId": 44,
-                  "text": "Bruno Gröning",
-                  "level": 2
-                },
-                {
-                  "type": "PARAGRAPH",
-                  "contentNodeId": 45,
-                  "childNodes": [
+                    "cols-3",
+                    "spacious"
+                  ],
+                  "items": [
                     {
-                      "type": "TEXT",
-                      "contentNodeId": 46,
-                      "text": "Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“"
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 9014,
+                      "childNodes": [
+                        {
+                          "type": "IMAGE",
+                          "contentNodeId": 43,
+                          "collectionId": "images/bruno-0.jpg",
+                          "resourceId": 101,
+                          "altText": "Bruno Gröning",
+                          "classes": [
+                            "rounded"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 9015,
+                      "classes": [
+                        "span-2"
+                      ],
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 44,
+                          "text": "Bruno Gröning",
+                          "level": 2
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 45,
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 46,
+                              "text": "Der Bayerische Rundfunk nannte ihn den „berühmtesten Wunderheiler, den Deutschland je hatte“, der Verleger Helmut Kindler hielt ihn für eine „Einmalerscheinung“ und der Historiker und Grenzwissenschaftler Josef Hohmann war sich sicher: „Kommende Generationen werden sich mit ihm und seinem Werk beschäftigen.“"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 47,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        },
+                        {
+                          "type": "QUOTE",
+                          "contentNodeId": 48,
+                          "text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.",
+                          "attributes": {
+                            "author": "Bruno Gröning"
+                          }
+                        }
+                      ]
                     }
                   ]
-                },
-                {
-                  "type": "LINK",
-                  "contentNodeId": 47,
-                  "anchorType": "EXTERNAL",
-                  "url": "#",
-                  "text": "Mehr erfahren"
-                },
-                {
-                  "type": "QUOTE",
-                  "contentNodeId": 48,
-                  "text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft.",
-                  "attributes": {
-                    "author": "Bruno Gröning"
-                  }
                 }
               ]
             }
