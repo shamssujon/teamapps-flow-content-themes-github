@@ -734,3 +734,33 @@ if (window.hljs) {
     initFacades();
   }
 })();
+
+// Masonry Grid Layout
+(() => {
+  const GRID_SELECTOR = ".cmp-grid_layout.masonry";
+
+  const initMasonry = () => {
+    if (typeof Masonry === "undefined") return;
+
+    document.querySelectorAll(GRID_SELECTOR).forEach((grid) => {
+      if (grid.__masonryInitialized) return;
+      grid.__masonryInitialized = true;
+
+      const gutter = parseInt(getComputedStyle(grid).getPropertyValue('--gutter')) || 16;
+
+      new Masonry(grid, {
+        itemSelector: ".cmp-grid_item",
+        columnWidth: ".cmp-grid_item",
+        percentPosition: true,
+        gutter,
+        isOriginLeft: document.dir !== "rtl",
+      });
+    });
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMasonry, { once: true });
+  } else {
+    initMasonry();
+  }
+})();
