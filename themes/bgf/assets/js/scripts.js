@@ -710,3 +710,27 @@ if (window.hljs) {
     initDropdowns();
   }
 })();
+
+// YouTube facade: click swaps the thumbnail for the autoplaying embed.
+(() => {
+  const initFacades = () => {
+    document.querySelectorAll(".youtube-facade").forEach((facade) => {
+      facade.addEventListener("click", () => {
+        const id = facade.dataset.youtubeId;
+        if (!id) return;
+        const iframe = document.createElement("iframe");
+        iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0`;
+        iframe.title = "YouTube video";
+        iframe.allow =
+          "accelerometer; autoplay; encrypted-media; picture-in-picture";
+        iframe.allowFullscreen = true;
+        facade.replaceWith(iframe);
+      });
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initFacades, { once: true });
+  } else {
+    initFacades();
+  }
+})();

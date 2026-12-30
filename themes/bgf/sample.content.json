@@ -393,7 +393,7 @@
           "classes": [
             "curved-mask",
             "curved-mask-left",
-            "bg-orange-strong"
+            "bg-turquoise-strong"
           ],
           "childNodes": [
             {
@@ -411,156 +411,222 @@
                 },
                 {
                   "type": "LIST",
-                  "contentNodeId": 51,
+                  "contentNodeId": 10036,
                   "orderedList": false,
                   "items": [
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 52,
+                      "contentNodeId": 10005,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 53,
+                        "contentNodeId": 10003,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 54,
-                            "text": "PHÄNOMENAL — Vom Danziger Arbeiter zum Weltereignis"
+                            "contentNodeId": 10001,
+                            "text": "PHÄNOMENAL",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10002,
+                            "text": " — Vom Danziger Arbeiter zum Weltereignis"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 55,
+                        "contentNodeId": 10004,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 56,
+                      "contentNodeId": 10010,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 57,
+                        "contentNodeId": 10008,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 58,
-                            "text": "WUNDERVOLL — Lahme gehen, Blinde sehen, Taube hören"
+                            "contentNodeId": 10006,
+                            "text": "WUNDERVOLL",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10007,
+                            "text": " — Lahme gehen, Blinde sehen, Taube hören"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 59,
+                        "contentNodeId": 10009,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 60,
+                      "contentNodeId": 10015,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 61,
+                        "contentNodeId": 10013,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 62,
-                            "text": "UMSTRITTEN — Ein Phänomen in der gesellschaftlichen Kontroverse"
+                            "contentNodeId": 10011,
+                            "text": "UMSTRITTEN",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10012,
+                            "text": " — Ein Phänomen in der gesellschaftlichen Kontroverse"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 63,
+                        "contentNodeId": 10014,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 64,
+                      "contentNodeId": 10020,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 65,
+                        "contentNodeId": 10018,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 66,
-                            "text": "HEILSAM — Sein Wort bannt die Krankheit"
+                            "contentNodeId": 10016,
+                            "text": "HEILSAM",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10017,
+                            "text": " — Sein Wort bannt die Krankheit"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 67,
+                        "contentNodeId": 10019,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 68,
+                      "contentNodeId": 10025,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 69,
+                        "contentNodeId": 10023,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 70,
-                            "text": "LEHRREICH — Seine Lehre führt den Menschen zu seinem Heil"
+                            "contentNodeId": 10021,
+                            "text": "LEHRREICH",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10022,
+                            "text": " — Seine Lehre führt den Menschen zu seinem Heil"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 71,
+                        "contentNodeId": 10024,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 72,
+                      "contentNodeId": 10030,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 73,
+                        "contentNodeId": 10028,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 74,
-                            "text": "KRAFTVOLL — Sender einer Heilwelle und Transformator von Lebensenergie"
+                            "contentNodeId": 10026,
+                            "text": "KRAFTVOLL",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10027,
+                            "text": " — Sender einer Heilwelle und Transformator von Lebensenergie"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 75,
+                        "contentNodeId": 10029,
                         "orderedList": false,
                         "items": []
                       }
                     },
                     {
                       "type": "LIST_ITEM",
-                      "contentNodeId": 76,
+                      "contentNodeId": 10035,
                       "paragraphNode": {
                         "type": "PARAGRAPH",
-                        "contentNodeId": 77,
+                        "contentNodeId": 10033,
                         "childNodes": [
                           {
                             "type": "TEXT",
-                            "contentNodeId": 78,
-                            "text": "GÖTTLICH — Wegweiser und Brückenbauer zum göttlichen Weg"
+                            "contentNodeId": 10031,
+                            "text": "GÖTTLICH",
+                            "classes": [
+                              "bold",
+                              "text-turquoise-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10032,
+                            "text": " — Wegweiser und Brückenbauer zum göttlichen Weg"
                           }
                         ]
                       },
                       "subList": {
                         "type": "LIST",
-                        "contentNodeId": 79,
+                        "contentNodeId": 10034,
                         "orderedList": false,
                         "items": []
                       }
                     }
+                  ],
+                  "classes": [
+                    "size-large"
                   ]
                 }
               ]
@@ -569,44 +635,418 @@
         },
         {
           "type": "SECTION",
+          "contentNodeId": 10043,
+          "style": "turquoise",
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10042,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10041,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10039,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10037,
+                          "text": "Wer war Bruno Gröning?",
+                          "level": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10040,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10038,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "dbK-KE0zJE4",
+                            "thumbnail": "images/thumbnail-1.jpg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "IMAGE",
+          "contentNodeId": 10044,
+          "collectionId": "images/hero-2.jpg",
+          "resourceId": 101,
+          "altText": "Hero",
+          "classes": [
+            "hero-image",
+            "curved-mask",
+            "curved-mask-right",
+            "bg-orange-strong"
+          ]
+        },
+        {
+          "type": "SECTION",
           "contentNodeId": 85,
           "style": "orange",
           "classes": [
             "curved-mask",
-            "curved-mask-right",
-            "bg-teal-strong"
+            "curved-mask-left",
+            "bg-white"
           ],
           "childNodes": [
             {
               "type": "SECTION",
-              "contentNodeId": 9006,
+              "contentNodeId": 10049,
               "attributes": {
                 "component": "container"
               },
               "childNodes": [
                 {
                   "type": "HEADLINE",
-                  "contentNodeId": 81,
+                  "contentNodeId": 10045,
                   "text": "Der Freundeskreis",
                   "level": 2
                 },
                 {
                   "type": "PARAGRAPH",
-                  "contentNodeId": 82,
+                  "contentNodeId": 10047,
+                  "classes": [
+                    "size-large"
+                  ],
                   "childNodes": [
                     {
                       "type": "TEXT",
-                      "contentNodeId": 83,
-                      "text": "Gemeinschaften in vielen Ländern, Einführungsvorträge und die Möglichkeit, den Heilstrom selbst zu erleben."
+                      "contentNodeId": 10046,
+                      "text": "Der Bruno Gröning-Freundeskreis ist ein internationaler Zusammenschluss von Menschen, die die Lehre Bruno Grönings für sich als hilfreich und wertvoll erkannt haben und in ihrem Leben anwenden."
                     }
                   ]
                 },
                 {
                   "type": "LINK",
-                  "contentNodeId": 84,
+                  "contentNodeId": 10048,
                   "anchorType": "EXTERNAL",
                   "url": "#",
                   "text": "Mehr erfahren"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10089,
+          "style": "white",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-orange-strong"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10088,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10051,
+                  "text": "In Stichworten",
+                  "level": 2,
+                  "classes": [
+                    "text-orange-strong"
+                  ]
+                },
+                {
+                  "type": "LIST",
+                  "contentNodeId": 10087,
+                  "orderedList": false,
+                  "items": [
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10056,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10054,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10052,
+                            "text": "INTERNATIONAL",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10053,
+                            "text": " — Auf allen Kontinenten, 130 Länder, multi-kulturell"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10055,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10061,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10059,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10057,
+                            "text": "ÜBERKONFESSIONELL",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10058,
+                            "text": " — An keine Religion, Weltanschauung oder Konfession gebunden"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10060,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10066,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10064,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10062,
+                            "text": "EHRENAMTLICH",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10063,
+                            "text": " — Alle Helferinnen und Helfer unterstützen ehrenamtlich"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10065,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10071,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10069,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10067,
+                            "text": "KOSTENLOS",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10068,
+                            "text": " — Spendenfinanziert, alle Angebote sind kostenlos"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10070,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10076,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10074,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10072,
+                            "text": "FREI",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10073,
+                            "text": " — Keine Mitgliedschaft, keine sonstigen Verpflichtungen"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10075,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10081,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10079,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10077,
+                            "text": "REGIONAL",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10078,
+                            "text": " — Regionale Treffen, über 3000 örtliche Gemeinschaften"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10080,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10086,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10084,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10082,
+                            "text": "ERFOLGREICH",
+                            "classes": [
+                              "bold",
+                              "text-orange-strong"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10083,
+                            "text": " — Über 18.000 dokumentierte Erfolgsberichte"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10085,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "size-large"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10096,
+          "style": "orange",
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10095,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10094,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10092,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10090,
+                          "text": "Der Bruno Gröning-Freundeskreis — Was ist das?",
+                          "level": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10093,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10091,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "7r678RhTxDU",
+                            "thumbnail": "images/thumbnail-2.jpg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -618,40 +1058,790 @@
           "style": "teal",
           "classes": [
             "curved-mask",
-            "curved-mask-left",
-            "bg-blue-strong"
+            "curved-mask-right",
+            "bg-teal"
           ],
           "childNodes": [
             {
               "type": "SECTION",
-              "contentNodeId": 9007,
+              "contentNodeId": 10101,
               "attributes": {
                 "component": "container"
               },
               "childNodes": [
                 {
                   "type": "HEADLINE",
-                  "contentNodeId": 86,
+                  "contentNodeId": 10097,
                   "text": "Die Heilungen",
                   "level": 2
                 },
                 {
                   "type": "PARAGRAPH",
-                  "contentNodeId": 87,
+                  "contentNodeId": 10099,
+                  "classes": [
+                    "size-large"
+                  ],
                   "childNodes": [
                     {
                       "type": "TEXT",
-                      "contentNodeId": 88,
-                      "text": "Medizinisch nachweisbare Heilungen — dokumentiert und von Ärzten geprüft."
+                      "contentNodeId": 10098,
+                      "text": "Zum Bruno Gröning-Freundeskreis gehört seit 1992 eine Medizinisch-Wissenschaftliche Fachgruppe (MWF). Seitdem werden die schriftlich erfassten Hilfen und Heilungen durch Ärzte der MWF geprüft, bewertet und wenn möglich anhand von medizinischen Befunden unabhängiger Ärzte dokumentiert. Inzwischen gibt es über 18.000 solcher Erfolgsberichte."
                     }
                   ]
                 },
                 {
                   "type": "LINK",
-                  "contentNodeId": 89,
+                  "contentNodeId": 10100,
                   "anchorType": "EXTERNAL",
                   "url": "#",
                   "text": "Mehr erfahren"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10142,
+          "style": "teal",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-teal-strong",
+            "bg-teal"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10141,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10115,
+                  "text": "Wissenschaftlich und überzeugend",
+                  "level": 2
+                },
+                {
+                  "type": "LIST",
+                  "contentNodeId": 10136,
+                  "orderedList": false,
+                  "items": [
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10120,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10118,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10116,
+                            "text": "WISSENSCHAFTLICH",
+                            "classes": [
+                              "bold",
+                              "text-yellow"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10117,
+                            "text": " — Von Medizinern überprüft und kommentiert"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10119,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10125,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10123,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10121,
+                            "text": "ÜBERZEUGEND",
+                            "classes": [
+                              "bold",
+                              "text-yellow"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10122,
+                            "text": " — Erkenntnisse und Erfahrungen von Ärzten und Therapeuten"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10124,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10130,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10128,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10126,
+                            "text": "KÖRPERLICH",
+                            "classes": [
+                              "bold",
+                              "text-yellow"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10127,
+                            "text": " — Heilungen von körperlichen Krankheiten"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10129,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    },
+                    {
+                      "type": "LIST_ITEM",
+                      "contentNodeId": 10135,
+                      "paragraphNode": {
+                        "type": "PARAGRAPH",
+                        "contentNodeId": 10133,
+                        "childNodes": [
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10131,
+                            "text": "UNABHÄNGIG",
+                            "classes": [
+                              "bold",
+                              "text-yellow"
+                            ]
+                          },
+                          {
+                            "type": "TEXT",
+                            "contentNodeId": 10132,
+                            "text": " — Heilungen von Abhängigkeiten und Süchten"
+                          }
+                        ]
+                      },
+                      "subList": {
+                        "type": "LIST",
+                        "contentNodeId": 10134,
+                        "orderedList": false,
+                        "items": []
+                      }
+                    }
+                  ],
+                  "classes": [
+                    "size-large"
+                  ]
+                },
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10140,
+                  "classes": [
+                    "cols-3",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10137,
+                      "childNodes": [
+                        {
+                          "type": "CARD",
+                          "contentNodeId": 10106,
+                          "style": "white",
+                          "childNodes": [
+                            {
+                              "type": "PARAGRAPH",
+                              "contentNodeId": 10104,
+                              "childNodes": [
+                                {
+                                  "type": "TEXT",
+                                  "contentNodeId": 10103,
+                                  "text": "In den letzten zwölf Jahren traten immer häufiger Asthmaanfälle auf. Beim Liegen hatte ich das Gefühl zu ersticken. Im März 2006 sah ich mir den Dokumentarfilm über Bruno Gröning an. Während der Vorstellung verspürte ich eine Enge in der Brust. Gleichzeitig beobachtete ich ein Kribbeln und eine Wärme im Körper. Zwei Wochen nach dem Kinobesuch wurde mir bewusst: Ich hatte kein Asthmaspray mehr benutzt - seither bin ich frei von Atemnot."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "HEADLINE",
+                              "contentNodeId": 10105,
+                              "text": "C. R. (41), Deutschland",
+                              "level": 6
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10138,
+                      "childNodes": [
+                        {
+                          "type": "CARD",
+                          "contentNodeId": 10110,
+                          "style": "white",
+                          "childNodes": [
+                            {
+                              "type": "PARAGRAPH",
+                              "contentNodeId": 10108,
+                              "childNodes": [
+                                {
+                                  "type": "TEXT",
+                                  "contentNodeId": 10107,
+                                  "text": "Die Depressionen, Ängste und Panikattacken wurden derart schlimm, dass ich nicht mehr damit fertig wurde. So begann ich meinen Selbstmord für den 1. Juli 2007 vorzubereiten. Einen Tag davor erzählte mir eine Freundin von einem Dokumentarfilm über Bruno Gröning, der am 1. Juli gezeigt wurde. Während des Films musste ich ständig weinen. Seitdem ist die ganze Qual der Vergangenheit verschwunden. Ich bin zutiefst dankbar, dass ich mein Leben zurückerhalten habe."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "HEADLINE",
+                              "contentNodeId": 10109,
+                              "text": "R. Z. (52), Australien",
+                              "level": 6
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10139,
+                      "childNodes": [
+                        {
+                          "type": "CARD",
+                          "contentNodeId": 10114,
+                          "style": "white",
+                          "childNodes": [
+                            {
+                              "type": "PARAGRAPH",
+                              "contentNodeId": 10112,
+                              "childNodes": [
+                                {
+                                  "type": "TEXT",
+                                  "contentNodeId": 10111,
+                                  "text": "Meine Haltung war ganz krumm. Vier Jahre lang musste ich ein Stützkorsett tragen. Im August 2005, als die Schmerzen unerträglich waren, besuchte ich einen Informationsvortrag. Auf einer Tagung des Freundeskreises im April 2006 hatte ich ein unbeschreibliches Gefühl. Das Stützkorsett konnte ich unmittelbar danach ablegen, und das gute Gefühl gab mir die Kraft zu glauben. Seit Juni 2006 bin ich frei von der 19-jährigen Pein. Ich bin wie neugeboren!"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "HEADLINE",
+                              "contentNodeId": 10113,
+                              "text": "J. C. (54), Peru",
+                              "level": 6
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10149,
+          "style": "teal",
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10148,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10147,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10145,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10143,
+                          "text": "Heilung von Post-Covid-Syndrom",
+                          "level": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10146,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10144,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "fXgn4QqbXO8",
+                            "thumbnail": "images/thumbnail-3.jpg"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10152,
+          "style": "white",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-yellow"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10151,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "QUOTE",
+                  "contentNodeId": 10150,
+                  "text": "Gehen Sie vom Leidensweg auf den göttlichen Weg! Auf diesem gibt es kein Unglück, keine Schmerzen, kein Unheilbar; da ist alles gut. Dieser Weg führt zu Gott zurück!",
+                  "attributes": {
+                    "author": "Bruno Gröning"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10157,
+          "style": "white",
+          "classes": [
+            "bg-yellow"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10156,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10153,
+                  "text": "Wie kommt eine Heilung zustande?",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 10155,
+                  "classes": [
+                    "size-large",
+                    "two-columns"
+                  ],
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 10154,
+                      "text": "Die Lehre Bruno Grönings geht vom Einfluss geistiger Kräfte auf den Menschen aus. Der Einfluss dieser Kräfte ist größer, als von den meisten Menschen angenommen. Bruno Gröning vergleicht den Menschen mit einer Batterie. Im täglichen Leben gibt jeder Kraft ab. Jedoch wird die benötigte neue Lebensenergie oft nicht mehr ausreichend aufgenommen. Ebenso wie eine leere Batterie nicht funktionstüchtig ist, kann ein kraftloser Körper seine Aufgaben nicht erfüllen. Abgespanntheit, Nervosität, Lebensängste und letztlich Krankheit sind die Folgen. Bruno Gröning erläuterte nun, wie der Einzelne wieder zu neuen Energien kommen kann. Der Glaube an das Gute ist hierfür ebenso Voraussetzung wie der Wille zur Gesundheit."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10160,
+          "style": "white",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-blue-strong"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10159,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "QUOTE",
+                  "contentNodeId": 10158,
+                  "text": "Es gibt vieles, das nicht erklärt werden, aber nichts, das nicht geschehen kann.",
+                  "attributes": {
+                    "author": "Bruno Gröning"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10177,
+          "style": "blue",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-blue"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10176,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10161,
+                  "text": "Dokumentarfilme",
+                  "level": 2
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 10163,
+                  "classes": [
+                    "size-large"
+                  ],
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 10162,
+                      "text": "Seit Anfang der 90er Jahre wurden im Bruno Gröning-Freundeskreis diverse kürzere und längere Filme über das Geschehen zu Lebzeiten Bruno Grönings und im heutigen Freundeskreis erstellt. Darunter auch drei aufwändige Kino-Dokumentarfilme:"
+                    }
+                  ]
+                },
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10172,
+                  "text": "Das Phänomen Bruno Gröning",
+                  "level": 3
+                },
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10175,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10173,
+                      "childNodes": [
+                        {
+                          "type": "IMAGE",
+                          "contentNodeId": 10164,
+                          "collectionId": "images/cover-phaenomen-bruno-groening.jpg",
+                          "resourceId": 101,
+                          "altText": "Das Phänomen Bruno Gröning",
+                          "classes": [
+                            "rounded"
+                          ]
+                        },
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10165,
+                          "text": "Das Phänomen Bruno Gröning",
+                          "level": 6
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10167,
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10166,
+                              "text": "Dokumentarfilm, 3 Teile, 282 Minuten"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10168,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10174,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10169,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "f3tE9TvZcfc",
+                            "thumbnail": "images/thumbnail-4.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10171,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10170,
+                              "text": "Kinotrailer"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10191,
+          "style": "blue",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-blue-strong",
+            "bg-blue"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10190,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10186,
+                  "text": "An der Seite Bruno Grönings",
+                  "level": 3
+                },
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10189,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10187,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10183,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "arvVBUErCd8",
+                            "thumbnail": "images/thumbnail-5.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10185,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10184,
+                              "text": "Filmausschnitt"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10188,
+                      "childNodes": [
+                        {
+                          "type": "IMAGE",
+                          "contentNodeId": 10178,
+                          "collectionId": "images/cover-an-der-seite.jpg",
+                          "resourceId": 101,
+                          "altText": "An der Seite Bruno Grönings",
+                          "classes": [
+                            "rounded"
+                          ]
+                        },
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10179,
+                          "text": "An der Seite Bruno Grönings",
+                          "level": 6
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10181,
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10180,
+                              "text": "DokuDrama, 103 Minuten"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10182,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10205,
+          "style": "blue",
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10204,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10200,
+                  "text": "Das Phänomen der Heilung",
+                  "level": 3
+                },
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10203,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10201,
+                      "childNodes": [
+                        {
+                          "type": "IMAGE",
+                          "contentNodeId": 10192,
+                          "collectionId": "images/cover-phaenomen-der-heilung.jpg",
+                          "resourceId": 101,
+                          "altText": "Das Phänomen der Heilung",
+                          "classes": [
+                            "rounded"
+                          ]
+                        },
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10193,
+                          "text": "Das Phänomen der Heilung",
+                          "level": 6
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10195,
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10194,
+                              "text": "Dokumentarfilm, 3 Teile, ca. 292 Minuten"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10196,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10202,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10197,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "pRKRTep7TcM",
+                            "thumbnail": "images/thumbnail-6.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10199,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10198,
+                              "text": "Trailer zum Film"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }
@@ -660,141 +1850,6 @@
         {
           "type": "SECTION",
           "contentNodeId": 95,
-          "style": "blue",
-          "classes": [
-            "curved-mask",
-            "curved-mask-right",
-            "bg-green-strong"
-          ],
-          "childNodes": [
-            {
-              "type": "SECTION",
-              "contentNodeId": 9008,
-              "attributes": {
-                "component": "container"
-              },
-              "childNodes": [
-                {
-                  "type": "HEADLINE",
-                  "contentNodeId": 91,
-                  "text": "Erfahrungen",
-                  "level": 2
-                },
-                {
-                  "type": "PARAGRAPH",
-                  "contentNodeId": 92,
-                  "childNodes": [
-                    {
-                      "type": "TEXT",
-                      "contentNodeId": 93,
-                      "text": "Berichte von Menschen, die Hilfe und Heilung erlebt haben."
-                    }
-                  ]
-                },
-                {
-                  "type": "LINK",
-                  "contentNodeId": 94,
-                  "anchorType": "EXTERNAL",
-                  "url": "#",
-                  "text": "Alle Erfahrungsberichte"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 100,
-          "style": "green",
-          "classes": [
-            "curved-mask",
-            "curved-mask-left",
-            "bg-purple-strong"
-          ],
-          "childNodes": [
-            {
-              "type": "SECTION",
-              "contentNodeId": 9009,
-              "attributes": {
-                "component": "container"
-              },
-              "childNodes": [
-                {
-                  "type": "HEADLINE",
-                  "contentNodeId": 96,
-                  "text": "Bücher & Medien",
-                  "level": 2
-                },
-                {
-                  "type": "PARAGRAPH",
-                  "contentNodeId": 97,
-                  "childNodes": [
-                    {
-                      "type": "TEXT",
-                      "contentNodeId": 98,
-                      "text": "Bücher, Filme und Vorträge zur Lehre Bruno Grönings."
-                    }
-                  ]
-                },
-                {
-                  "type": "LINK",
-                  "contentNodeId": 99,
-                  "anchorType": "EXTERNAL",
-                  "url": "#",
-                  "text": "Mehr erfahren"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 105,
-          "style": "purple",
-          "classes": [
-            "curved-mask",
-            "curved-mask-right",
-            "bg-white"
-          ],
-          "childNodes": [
-            {
-              "type": "SECTION",
-              "contentNodeId": 9010,
-              "attributes": {
-                "component": "container"
-              },
-              "childNodes": [
-                {
-                  "type": "HEADLINE",
-                  "contentNodeId": 101,
-                  "text": "Aktuelles",
-                  "level": 2
-                },
-                {
-                  "type": "PARAGRAPH",
-                  "contentNodeId": 102,
-                  "childNodes": [
-                    {
-                      "type": "TEXT",
-                      "contentNodeId": 103,
-                      "text": "Neuigkeiten, Termine und Berichte aus dem Freundeskreis."
-                    }
-                  ]
-                },
-                {
-                  "type": "LINK",
-                  "contentNodeId": 104,
-                  "anchorType": "EXTERNAL",
-                  "url": "#",
-                  "text": "Alle Meldungen"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "SECTION",
-          "contentNodeId": 110,
           "style": "white",
           "classes": [
             "curved-mask",
@@ -804,34 +1859,458 @@
           "childNodes": [
             {
               "type": "SECTION",
-              "contentNodeId": 9011,
+              "contentNodeId": 10210,
               "attributes": {
                 "component": "container"
               },
               "childNodes": [
                 {
                   "type": "HEADLINE",
-                  "contentNodeId": 106,
-                  "text": "Kontakt & Termine",
+                  "contentNodeId": 10206,
+                  "text": "Erfahrungen",
                   "level": 2
                 },
                 {
                   "type": "PARAGRAPH",
-                  "contentNodeId": 107,
+                  "contentNodeId": 10208,
+                  "classes": [
+                    "size-large"
+                  ],
                   "childNodes": [
                     {
                       "type": "TEXT",
-                      "contentNodeId": 108,
-                      "text": "Finden Sie eine Gemeinschaft in Ihrer Nähe oder besuchen Sie einen Einführungsvortrag."
+                      "contentNodeId": 10207,
+                      "text": "Das Motto des Bruno Gröning-Freundeskreises lautet „Hilfe und Heilung auf geistigem Weg durch die Lehre Bruno Grönings“. Es geht also nicht nur um Heilung, sondern auch um Hilfe jeglicher Art - im alltäglichen Leben genauso wie in Krisen, Notlagen oder Gefahrensituationen. Viele Freunde des Freundeskreises nutzen die Lehre Bruno Grönings auch für ihre persönliche spirituelle oder religiöse Weiterentwicklung."
                     }
                   ]
                 },
                 {
                   "type": "LINK",
-                  "contentNodeId": 109,
+                  "contentNodeId": 10209,
                   "anchorType": "EXTERNAL",
                   "url": "#",
-                  "text": "Kontakt aufnehmen"
+                  "text": "Mehr erfahren"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10223,
+          "style": "white",
+          "classes": [
+            "bg-navy"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10222,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10221,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10219,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10212,
+                          "text": "Wissenschaftler",
+                          "level": 2,
+                          "classes": [
+                            "text-white"
+                          ]
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10214,
+                          "classes": [
+                            "size-large",
+                            "text-white"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10213,
+                              "text": "Interessant ist, dass auch akademisch gebildete und intellektuell arbeitende Menschen zum Freundeskreis gehören und sich auch Wissenschaftler mit der Lehre Bruno Grönings befassen. Manche sammeln dabei hochinteressante Erfahrungen, andere regt es an, sich wissenschaftlich mit dem Phänomen auseinanderzusetzen."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10215,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren",
+                          "classes": [
+                            "text-white"
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10220,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10216,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "fRcdzT9TgSM",
+                            "thumbnail": "images/thumbnail-7.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10218,
+                          "classes": [
+                            "size-large",
+                            "text-white"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10217,
+                              "text": "Bruno Gröning, Gott und Wissenschaft"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 100,
+          "style": "white",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-green-strong"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10227,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "HEADLINE",
+                  "contentNodeId": 10224,
+                  "text": "Bücher & Medien",
+                  "level": 2,
+                  "classes": [
+                    "text-green-strong"
+                  ]
+                },
+                {
+                  "type": "PARAGRAPH",
+                  "contentNodeId": 10226,
+                  "classes": [
+                    "size-large"
+                  ],
+                  "childNodes": [
+                    {
+                      "type": "TEXT",
+                      "contentNodeId": 10225,
+                      "text": "Seit 1984 publiziert der Bruno Gröning-Freundeskreis Bücher über Bruno Gröning und das Geschehen im Freundeskreis, auch veröffentlicht er Filme, Musik-CDs, Hörbücher, Kalender und eine Informationszeitschrift, die viermal im Jahr erscheint und über aktuelle Neuigkeiten aus dem Freundeskreis berichtet."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10240,
+          "style": "green",
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10239,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10238,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10236,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10229,
+                          "text": "Medienecho",
+                          "level": 2
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10231,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10230,
+                              "text": "Natürlich haben sich auch die Medien immer schon sehr für Bruno Gröning interessiert. Seine persönliche Presseausschnittssammlung mit Tausenden von Zeitungsartikel füllt heute noch viele Aktenordner."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10232,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10237,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10233,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "539Cmpzkfvs",
+                            "thumbnail": "images/thumbnail-8.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10235,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10234,
+                              "text": "Presseartikel 1957"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10252,
+          "style": "purple",
+          "classes": [
+            "curved-mask",
+            "curved-mask-right",
+            "bg-lime-strong"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10251,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10250,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10248,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10241,
+                          "text": "Aktuelles",
+                          "level": 2
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10243,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10242,
+                              "text": "Bleiben Sie immer auf aktuellem Stand. Hier finden Sie immer aktuelle Informationen rund um Bruno Gröning, den Freundeskreis und diese Homepage"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10244,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10249,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10245,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "BehZJLR61PQ",
+                            "thumbnail": "images/thumbnail-9.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10247,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10246,
+                              "text": "Erfahrungen einer Krankenschwester"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECTION",
+          "contentNodeId": 10264,
+          "style": "lime",
+          "classes": [
+            "curved-mask",
+            "curved-mask-left",
+            "bg-navy"
+          ],
+          "childNodes": [
+            {
+              "type": "SECTION",
+              "contentNodeId": 10263,
+              "attributes": {
+                "component": "container"
+              },
+              "childNodes": [
+                {
+                  "type": "GRID_LAYOUT",
+                  "contentNodeId": 10262,
+                  "classes": [
+                    "cols-2",
+                    "spacious"
+                  ],
+                  "items": [
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10260,
+                      "childNodes": [
+                        {
+                          "type": "HEADLINE",
+                          "contentNodeId": 10253,
+                          "text": "Kontakt & Termine",
+                          "level": 2
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10255,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10254,
+                              "text": "Wenn Sie die Lehre Bruno Grönings kennenlernen oder eine Gemeinschaft des Bruno Gröning-Freundeskreises besuchen wollen, finden Sie hier die entsprechenden Kontaktmöglichkeiten sowie Daten zu Informationsvorträgen und Dokumentarfilm-Vorführungen. Auch für Journalist, Blogger, Podcaster, YouTuber etc. haben wir passende Informationen und Ansprechpartner."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "LINK",
+                          "contentNodeId": 10256,
+                          "anchorType": "EXTERNAL",
+                          "url": "#",
+                          "text": "Mehr erfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "GRID_ITEM",
+                      "contentNodeId": 10261,
+                      "childNodes": [
+                        {
+                          "type": "YOUTUBE_VIDEO",
+                          "contentNodeId": 10257,
+                          "collectionId": "youtube",
+                          "resourceId": 0,
+                          "attributes": {
+                            "youtube-id": "BuR_ZLzcdbE",
+                            "thumbnail": "images/thumbnail-10.jpg"
+                          }
+                        },
+                        {
+                          "type": "PARAGRAPH",
+                          "contentNodeId": 10259,
+                          "classes": [
+                            "size-large"
+                          ],
+                          "childNodes": [
+                            {
+                              "type": "TEXT",
+                              "contentNodeId": 10258,
+                              "text": "Bruno Gröning hilft uns"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             }

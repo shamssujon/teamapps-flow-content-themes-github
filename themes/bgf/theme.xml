@@ -753,6 +753,7 @@
         <component name="text">
             <content>TEXT</content>
             <classes>
+                <class>bold</class>
                 <class>size-large</class>
                 <class>size-small</class>
                 <class>muted</class>
@@ -1196,6 +1197,8 @@
         <component name="youtube_video">
             <content>YOUTUBE_VIDEO</content>
             <attributes>
+                <attribute name="youtube-id" description="YouTube video id (the part after youtu.be/). Renders a click-to-play thumbnail facade."/>
+                <attribute name="thumbnail" description="Optional local thumbnail image path for the facade, relative to theme assets."/>
                 <attribute name="autoplay" default="0" description="Controls whether playback should start automatically.">
                     <option value="0"/>
                     <option value="1"/>

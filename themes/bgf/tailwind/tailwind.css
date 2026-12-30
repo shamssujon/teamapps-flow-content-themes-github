@@ -1100,6 +1100,10 @@
   .cmp-text {
     @apply mb-4;
 
+    &.bold {
+      @apply font-bold;
+    }
+
     &.size-large {
       @apply text-lg;
     }
@@ -1601,6 +1605,37 @@
   /* YouTube video component */
   .cmp-youtube_video {
     @apply relative grid gap-3 mb-6;
+
+    /* Click-to-play thumbnail facade (youtube-id attribute) */
+    .youtube-facade {
+      @apply relative block aspect-video w-full cursor-pointer overflow-hidden rounded-lg p-0;
+
+      img {
+        @apply block h-full w-full object-cover;
+      }
+
+      &::after {
+        content: "";
+        @apply absolute inset-0 bg-black/0 transition;
+      }
+
+      &:hover::after,
+      &:focus-visible::after {
+        @apply bg-black/20;
+      }
+
+      .youtube-facade__play {
+        @apply absolute inset-0 z-10 grid place-content-center;
+
+        svg {
+          @apply size-20 rounded-full bg-white/80 p-5 text-navy shadow-md transition lg:size-24;
+        }
+      }
+
+      &:hover .youtube-facade__play svg {
+        @apply scale-105 bg-white;
+      }
+    }
 
     iframe {
       @apply block aspect-video h-auto w-full max-w-full border-0;

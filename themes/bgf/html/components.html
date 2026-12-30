@@ -911,9 +911,14 @@ Available fields:
 */-->
 <th:block th:fragment="cmp_youtube_video(node)">
     <figure class="cmp cmp-youtube_video" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-collection-id=${node.collectionId}, data-resource-id=${node.resourceId}, data-caption-position=${node.attributes['caption-position']}" th:with="videoId=${node.resourceId}, autoplay=${node.attributes['autoplay'] == '1' ? 1 : 0}, loop=${node.attributes['loop'] == '1' ? 1 : 0}, controls=${node.attributes['controls'] != '0' ? 1 : 0}, mute=${node.attributes['mute'] == '1' ? 1 : 0}, language=${node.attributes['language']}, playlistQuery=${node.attributes['loop'] == '1' ? '&playlist=' + node.resourceId : ''}, languageQuery=${!#strings.isEmpty(node.attributes['language']) ? '&hl=' + node.attributes['language'] : ''}">
-        <!-- <iframe th:if="${videoId > 0}" th:src="|https://www.youtube.com/embed/${videoId}?autoplay=${autoplay}&loop=${loop}&controls=${controls}&mute=${mute}${playlistQuery}${languageQuery}|" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" title="YouTube video" allowfullscreen></iframe> -->
-        <iframe th:if="${videoId > 0}" src="https://www.youtube.com/embed/wDchsz8nmbo" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" title="YouTube video" allowfullscreen></iframe>
-        <div th:if="${videoId <= 0}">YouTube resource not available.</div>
+        <button th:if="${!#strings.isEmpty(node.attributes['youtube-id'])}" type="button" class="youtube-facade" th:attr="data-youtube-id=${node.attributes['youtube-id']}" aria-label="Play video">
+            <img th:src="${!#strings.isEmpty(node.attributes['thumbnail']) ? '../assets/' + node.attributes['thumbnail'] : 'https://i.ytimg.com/vi/' + node.attributes['youtube-id'] + '/hqdefault.jpg'}" alt="">
+            <span class="youtube-facade__play" aria-hidden="true">
+                <svg viewBox="0 0 256 256" fill="currentColor"><path d="M240 128a15.74 15.74 0 0 1-7.6 13.51L88.32 229.65a16 16 0 0 1-16.2.3A15.86 15.86 0 0 1 64 216.13V39.87a15.86 15.86 0 0 1 8.12-13.82 16 16 0 0 1 16.2.3l144.08 88.14A15.74 15.74 0 0 1 240 128Z"/></svg>
+            </span>
+        </button>
+        <iframe th:if="${#strings.isEmpty(node.attributes['youtube-id']) and videoId > 0}" th:src="|https://www.youtube.com/embed/${videoId}?autoplay=${autoplay}&loop=${loop}&controls=${controls}&mute=${mute}${playlistQuery}${languageQuery}|" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" title="YouTube video" allowfullscreen></iframe>
+        <div th:if="${#strings.isEmpty(node.attributes['youtube-id']) and videoId <= 0}">YouTube resource not available.</div>
         <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
             YouTube caption
         </figcaption>
