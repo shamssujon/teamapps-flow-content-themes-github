@@ -587,6 +587,17 @@ if (window.hljs) {
     relocate();
     mq.addEventListener?.("change", relocate);
 
+    // Search panel open/close in one place, so the class and the
+    // trigger's aria-expanded can never drift apart.
+    const trigger = header.querySelector(".header__search-trigger");
+    const actions = header.querySelector(".header__actions");
+    const setSearchOpen = (open) => {
+      header.classList.toggle("search-open", open);
+      trigger?.setAttribute("aria-expanded", String(open));
+      if (open) searchField?.querySelector("input")?.focus();
+    };
+    const closeSearch = () => setSearchOpen(false);
+
     // Language selection syncs desktop + mobile dropdowns (toggle behaviour
     // comes from the generic dropdown module below).
     const languageWraps = [...header.querySelectorAll(".header__language-wrap")];
@@ -594,7 +605,7 @@ if (window.hljs) {
       const button = wrap.querySelector(".header__language");
       const menu = wrap.querySelector(".header__language-menu");
       if (!button || !menu) return;
-      button.addEventListener("click", () => header.classList.remove("search-open"));
+      button.addEventListener("click", closeSearch);
       menu.addEventListener("click", (e) => {
         const option = e.target.closest(".header__language-option");
         if (!option) return;
@@ -613,16 +624,23 @@ if (window.hljs) {
       });
     });
 
-    const trigger = header.querySelector(".header__search-trigger");
-    trigger?.addEventListener("click", () => {
-      const open = header.classList.toggle("search-open");
-      trigger.setAttribute("aria-expanded", String(open));
-      if (open) searchField?.querySelector("input")?.focus();
+    trigger?.addEventListener("click", () =>
+      setSearchOpen(!header.classList.contains("search-open"))
+    );
+    // Outside click closes, like the dropdown module. Clicks inside the
+    // actions row (trigger, field, language) are handled by their own
+    // handlers.
+    document.addEventListener("click", (e) => {
+      if (
+        header.classList.contains("search-open") &&
+        !actions?.contains(e.target)
+      ) {
+        closeSearch();
+      }
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && header.classList.contains("search-open")) {
-        header.classList.remove("search-open");
-        trigger?.setAttribute("aria-expanded", "false");
+        closeSearch();
         trigger?.focus();
       }
     });
