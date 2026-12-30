@@ -549,6 +549,15 @@
       @apply text-xs font-semibold uppercase tracking-widest mb-5 text-white/70;
     }
 
+    /* Footer menu in one line, as on the old website */
+    .cmp-menu {
+      @apply flex-row flex-wrap items-center gap-4;
+
+      .nav-link {
+        @apply block px-3 py-2 text-lg font-normal normal-case text-white no-underline transition hover:text-secondary md:text-2xl md:leading-normal;
+      }
+    }
+
   }
 
   /* Content Body component */
