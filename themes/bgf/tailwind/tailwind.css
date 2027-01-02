@@ -991,6 +991,12 @@
       @apply lg:col-span-3;
     }
 
+    /* Desktop-first ordering, as the old website's lg:order-first:
+       DOM order (image first) on mobile, this item first from lg. */
+    &.lg-order-first {
+      @apply lg:order-first;
+    }
+
     &.surface {
       @apply bg-background shadow-sm p-5 lg:p-8;
     }
@@ -1190,6 +1196,10 @@
 
     &.bold {
       @apply font-bold;
+    }
+
+    &.italic {
+      @apply italic;
     }
 
     &.size-large {
@@ -2537,6 +2547,7 @@
   --color-background: var(--color-border);
   --color-foreground: #003150;
   --color-foreground-strong: #003150;
+  --color-muted: #003150;
   --color-link: #00636e;
   --color-link-hover: #003150;
 }
@@ -2544,6 +2555,18 @@
   --color-background: var(--color-secondary);
   --color-foreground: #003150;
   --color-foreground-strong: #003150;
+  --color-muted: #003150;
   --color-link: #00636e;
   --color-link-hover: #003150;
+}
+
+/* Navy section (old bg-dark bands), white text; pair with a bg-* seam
+   class on curved sections, as with the pale/mid shades. */
+.cmp-section.background-navy {
+  --color-background: #003150;
+  --color-foreground: #ffffff;
+  --color-foreground-strong: #ffffff;
+  --color-muted: #c0d2e5;
+  --color-link: #ffffff;
+  --color-link-hover: #addbe4;
 }

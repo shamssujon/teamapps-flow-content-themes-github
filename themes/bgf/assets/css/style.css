@@ -689,6 +689,9 @@
   .lowercase {
     text-transform: lowercase;
   }
+  .italic {
+    font-style: italic;
+  }
   .outline {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
@@ -2167,6 +2170,11 @@
         grid-column: span 3 / span 3;
       }
     }
+    &.lg-order-first {
+      @media (width >= 64rem) {
+        order: -9999;
+      }
+    }
     &.surface {
       background-color: var(--color-background);
       padding: calc(var(--spacing) * 5);
@@ -2423,6 +2431,9 @@
     &.bold {
       --tw-font-weight: var(--font-weight-bold);
       font-weight: var(--font-weight-bold);
+    }
+    &.italic {
+      font-style: italic;
     }
     &.size-large {
       font-size: var(--text-lg);
@@ -4781,6 +4792,7 @@
   --color-background: var(--color-border);
   --color-foreground: #003150;
   --color-foreground-strong: #003150;
+  --color-muted: #003150;
   --color-link: #00636e;
   --color-link-hover: #003150;
 }
@@ -4788,8 +4800,17 @@
   --color-background: var(--color-secondary);
   --color-foreground: #003150;
   --color-foreground-strong: #003150;
+  --color-muted: #003150;
   --color-link: #00636e;
   --color-link-hover: #003150;
+}
+.cmp-section.background-navy {
+  --color-background: #003150;
+  --color-foreground: #ffffff;
+  --color-foreground-strong: #ffffff;
+  --color-muted: #c0d2e5;
+  --color-link: #ffffff;
+  --color-link-hover: #addbe4;
 }
 @property --tw-rotate-x {
   syntax: "*";

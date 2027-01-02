@@ -43,18 +43,19 @@ Available template variables:
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title th:text="${page.title}">TeamApps generated static Website</title>
-    <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" th:href="@{assets/images/favicon.svg}">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
     <link rel="stylesheet" th:each="cssAsset : ${cssAssets}" th:href="${cssAsset}">
     <style data-teamapps-style-sets="generated" th:if="${styleSetCss != null and !styleSetCss.isEmpty()}" th:utext="${styleSetCss}"></style>
 </head>
 <body class="page-root" th:attr="data-style-set=${tmplUtil.pageStyleSet()}">
     <th:block th:replace="~{components :: renderNodes(${nodes})}"></th:block>
 
-    <!-- Scripts -->
- <script src="../assets/js/highlight.min.js" th:src="@{assets/js/highlight.min.js}"></script>
- <script src="../assets/js/venobox.min.js" th:src="@{assets/js/venobox.min.js}"></script>
- <script src="../assets/js/masonry.pkgd.min.js" th:src="@{assets/js/masonry.pkgd.min.js}"></script>
- <script src="../assets/js/scripts.js" th:src="@{assets/js/scripts.js}"></script>
+    <!-- Scripts: absolute asset URLs, relative ones 404 on nested page
+         routes such as /bruno-groening/biografie. -->
+ <script src="/assets/js/highlight.min.js"></script>
+ <script src="/assets/js/venobox.min.js"></script>
+ <script src="/assets/js/masonry.pkgd.min.js"></script>
+ <script src="/assets/js/scripts.js"></script>
 </body>
 </html>
 

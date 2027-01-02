@@ -391,6 +391,7 @@
                 <class>background-secondary</class>
                 <class>background-pale</class>
                 <class>background-mid</class>
+                <class>background-navy</class>
                 <class>bg-background</class>
                 <class>bg-background-strong</class>
                 <class>bg-subtle</class>
@@ -585,6 +586,7 @@
             <classes>
                 <class>span-2</class>
                 <class>span-3</class>
+                <class>lg-order-first</class>
                 <class>surface</class>
                 <class>rounded</class>
                 <class>centered</class>
@@ -779,6 +781,7 @@
                 <class>mb-6</class>
                 <class>mb-8</class>
                 <class>bold</class>
+                <class>italic</class>
                 <class>size-large</class>
                 <class>size-small</class>
                 <class>muted</class>
