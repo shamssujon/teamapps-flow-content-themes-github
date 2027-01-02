@@ -1,0 +1,2048 @@
+{
+	"pageId": "bgf-bruno-groening-preview",
+	"path": "/bruno-groening",
+	"title": "Bruno Gröning – Bruno Gröning Freundeskreis",
+	"style": "default",
+	"rootNodes": [
+		{
+			"type": "CONTENT_HEADER",
+			"contentNodeId": 1,
+			"childNodes": [
+				{
+					"type": "SECTION",
+					"contentNodeId": 9001,
+					"attributes": {
+						"component": "container"
+					},
+					"childNodes": [
+						{
+							"type": "HEADLINE",
+							"contentNodeId": 2,
+							"text": "Bruno Gröning Freundeskreis",
+							"level": 6
+						},
+						{
+							"type": "MENU",
+							"contentNodeId": 3,
+							"menuType": "MAIN_MENU",
+							"items": [
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 4,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 5,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Bruno Gröning"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 6,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 7,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Freundeskreis"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 8,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 9,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Heilungen"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 10,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 11,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Erfahrungen"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 12,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 13,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Medien"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 14,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 15,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Aktuelles"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 16,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 17,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Kontakt & Termine"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 18,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 19,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Fußzeile"
+									}
+								}
+							]
+						},
+						{
+							"type": "SEARCH_BAR",
+							"contentNodeId": 20,
+							"attributes": {
+								"placeholder": "Search"
+							}
+						}
+					]
+				}
+			],
+			"attributes": {
+				"injected-containers-disabled": "true"
+			}
+		},
+		{
+			"type": "CONTENT_BODY",
+			"contentNodeId": 20275,
+			"attributes": {
+				"injected-containers-disabled": "true"
+			},
+			"childNodes": [
+				{
+					"type": "SECTION",
+					"contentNodeId": 20192,
+					"childNodes": [
+						{
+							"type": "GRID_LAYOUT",
+							"contentNodeId": 20191,
+							"items": [
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 20189,
+									"childNodes": [
+										{
+											"type": "IMAGE",
+											"contentNodeId": 20188,
+											"collectionId": "images/hero-2.jpg",
+											"resourceId": 101,
+											"altText": "Bruno Gröning",
+											"classes": [
+												"hero-image",
+												"curved-mask",
+												"curved-mask-right",
+												"bg-white"
+											]
+										}
+									],
+									"classes": [
+										"span-2"
+									]
+								},
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 20190,
+									"childNodes": [
+										{
+											"type": "MENU",
+											"contentNodeId": 20187,
+											"menuType": "MAIN_MENU",
+											"classes": [
+												"sidebar"
+											],
+											"attributes": {
+												"aria-label": "Bruno Gröning"
+											},
+											"items": [
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20001,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20002,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/biografie",
+														"text": "Biografie"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20003,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20004,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/kindheit-und-jugend",
+																"text": "Kindheit und Jugend"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20005,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20006,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/jahre-der-vorbereitung",
+																"text": "Jahre der Vorbereitung"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20007,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20008,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/jahre-der-vorbereitung/die-jungen-jahre",
+																		"text": "Die jungen Jahre"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20009,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20010,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford",
+																"text": "Der \"Wunderdoktor von Herford\""
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20011,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20012,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/aufsehenerregende-heilungen",
+																		"text": "Aufsehenerregende Heilungen"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20013,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20014,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/reaktionen-auf-die-heilungen",
+																		"text": "Reaktionen auf die Heilungen"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20015,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20016,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/wie-aerzte-reagieren",
+																		"text": "Wie Ärzte reagieren"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20017,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20018,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/ein-rechtswidriges-verbot",
+																		"text": "Ein rechtswidriges Verbot"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20019,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20020,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/aus-den-worten-wurden-taten",
+																		"text": "Aus den Worten wurden Taten"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20021,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20022,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/das-phaenomen-groening-und-die-wissenschaft",
+																"text": "Das \"Phänomen Gröning\" und die Wissenschaft"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20023,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20024,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/das-phaenomen-groening-und-die-wissenschaft/wissenschaftlicher-nachweis-in-heidelberg",
+																		"text": "Wissenschaftlicher Nachweis in Heidelberg"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20025,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20026,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-traberhof",
+																"text": "Der Traberhof"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20027,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20028,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-traberhof/heilungen-in-rosenheim",
+																		"text": "Heilungen in Rosenheim"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20029,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20030,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-traberhof/massenweise-heilungen-in-rosenheim",
+																		"text": "Massenweise Heilungen in Rosenheim"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20031,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20032,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/geschaeftemacher-um-groening",
+																"text": "Geschäftemacher um Gröning"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20033,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20034,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/betrueger-geduldet",
+																"text": "Betrüger geduldet"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20035,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20036,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-erste-groessere-prozess",
+																"text": "Der erste größere Prozess"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20037,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20038,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/die-groening-pillen",
+																"text": "Die Gröning-Pillen"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20039,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20040,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-groening-bund",
+																"text": "Der Gröning-Bund"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20041,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20042,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-groening-bund/seine-mission",
+																		"text": "Seine Mission"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20043,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20044,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-groening-bund/heilungsberichte-aus-den-50er-jahren-mit-kommentaren-eines-arztes",
+																		"text": "Heilungsberichte aus den 50er-Jahren - mit Kommentaren eines Arztes"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20045,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20046,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-grosse-prozess",
+																"text": "Der große Prozess"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20047,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20048,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-grosse-prozess/widerstaende-und-prozesse",
+																		"text": "Widerstände und Prozesse"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20049,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20050,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-grosse-prozess/gutachten-ueber-bruno-groening-von-dr.-med.-josef-gemassmer",
+																		"text": "Gutachten über Bruno Gröning - von Dr. med. Josef Gemassmer"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20051,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20052,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-grosse-prozess/sachverstaendigengutachten-von-dr.-med.-wilhelm-beyer",
+																		"text": "Sachverständigengutachten - von Dr. med. Wilhelm Beyer"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20053,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20054,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/trennung-vom-groening-bund",
+																"text": "Trennung vom Gröning-Bund"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20055,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20056,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/sein-wort-bannt-die-krankheit",
+																"text": "Sein Wort bannt die Krankheit"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20057,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20058,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/fortgang-des-prozesses",
+																"text": "Fortgang des Prozesses"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20059,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20060,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/sein-weg-endet-in-paris",
+																"text": "Sein Weg endet in Paris"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20061,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20062,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/sein-weg-endet-in-paris/vermaechtnis",
+																		"text": "Vermächtnis"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20063,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20064,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/sein-weg-endet-in-paris/bruno-groenings-sterben-in-paris-ausfuehrlicher-bericht",
+																		"text": "Bruno Grönings Sterben in Paris - ausführlicher Bericht"
+																	}
+																}
+															]
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20065,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20066,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/lehre",
+														"text": "Lehre"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20067,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20068,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/es-gibt-kein-unheilbar-moeglichkeiten-und-grenzen",
+																"text": "\"Es gibt kein Unheilbar\" - Möglichkeiten und Grenzen"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20069,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20070,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/es-gibt-kein-unheilbar-moeglichkeiten-und-grenzen/wer-wird-geheilt-und-wer-nicht",
+																		"text": "Wer wird geheilt und wer nicht?"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20071,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20072,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/es-gibt-kein-unheilbar-moeglichkeiten-und-grenzen/bruno-groenings-lehre-ein-weg-zu-gott",
+																		"text": "Bruno Grönings Lehre - ein Weg zu Gott?"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20073,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20074,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/die-ursache-von-krankheiten",
+																"text": "Die Ursache von Krankheiten"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20075,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20076,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/die-grosse-umkehr",
+																"text": "Die große Umkehr"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20077,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20078,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/die-grosse-umkehr/vertraue-und-glaube.-es-hilft-es-heilt-die-goettliche-kraft",
+																		"text": "Vertraue und glaube. Es hilft, es heilt die göttliche Kraft"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20079,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20080,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/der-heilstrom",
+																"text": "Der Heilstrom"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20081,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20082,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/der-heilstrom/die-aufnahme-der-schoepferkraft",
+																		"text": "Die Aufnahme der Schöpferkraft"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20083,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20084,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/der-heilstrom/der-heilstrom-suggestion-oder-heilkraft",
+																		"text": "Der Heilstrom: Suggestion oder Heilkraft?"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20085,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20086,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/einstellen",
+																"text": "Einstellen"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20087,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20088,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/einstellen/die-zeit",
+																		"text": "Die Zeit"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20089,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20090,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/regelungen",
+																"text": "Regelungen"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20091,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20092,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/regelungen/die-regelungen-eine-reinigung-des-koerpers",
+																		"text": "Die \"Regelungen\" - eine Reinigung des Körpers?"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20093,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20094,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/regelungen/die-bedeutung-der-gedanken-beim-regelungsprozess",
+																		"text": "Die Bedeutung der Gedanken beim \"Regelungsprozess\""
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20095,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20096,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/der-freie-wille",
+																"text": "Der freie Wille"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20097,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20098,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/gut-und-boese",
+																"text": "Gut und Böse"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20099,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20100,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gut-und-boese/das-gute-und-das-boese-der-heilige-kampf-in-der-menschlichen-seele",
+																		"text": "Das Gute und das Böse - der heilige Kampf in der menschlichen Seele"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20101,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20102,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/gedanken-sind-kraefte",
+																"text": "Gedanken sind Kräfte"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20103,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20104,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/die-macht-der-gedanken",
+																		"text": "Die Macht der Gedanken"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20105,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20106,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/das-reden-ueber-krankheiten-eine-grosse-gefahr-fuer-die-heilung",
+																		"text": "Das Reden über Krankheiten - eine große Gefahr für die Heilung"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20107,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20108,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/mitgefuehl-statt-mitleid",
+																		"text": "Mitgefühl statt Mitleid"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20109,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20110,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/weg-mit-dem-ratsch-weg-mit-dem-tratsch",
+																		"text": "\"Weg mit dem Ratsch, weg mit dem Tratsch!\""
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20111,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20112,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/gedankendisziplin-als-tor-fuer-das-licht-gottes",
+																		"text": "Gedankendisziplin als Tor für das Licht Gottes"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 20113,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 20114,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/lehre/gedanken-sind-kraefte/gotthoerig-statt-menschenhoerig-der-weg-zurueck-zum-gefuehl",
+																		"text": "Gotthörig statt menschenhörig - der Weg zurück zum Gefühl"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20115,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20116,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/der-mensch-ist-geist",
+																"text": "Der Mensch ist Geist"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20117,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20118,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/gott-ist-der-groesste-arzt",
+																"text": "Gott ist der größte Arzt"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20119,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20120,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/die-liebe-das-grundgesetz-des-lebens",
+																"text": "Die Liebe, das Grundgesetz des Lebens"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20121,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20122,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/vom-nutzen-der-lehre-heute",
+																"text": "Vom Nutzen der Lehre heute"
+															}
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20123,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20124,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/stimmen-zu-bruno-groening",
+														"text": "Stimmen zu Bruno Gröning"
+													}
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20125,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20126,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/zeitzeugen",
+														"text": "Zeitzeugen"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20127,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20128,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/faehigkeiten-bruno-groenings",
+																"text": "Zeitzeugen zu bestimmten Themen"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20129,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20130,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/faehigkeiten-bruno-groenings",
+																"text": "Fähigkeiten Bruno Grönings"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20131,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20132,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/was-waren-bruno-groenings-wahre-ziele",
+																"text": "Was waren Bruno Grönings wahre Ziele?"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20133,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20134,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/wie-war-bruno-groenings-auftreten",
+																"text": "Wie war Bruno Grönings Auftreten?"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20135,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20136,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/was-wusste-und-konnte-bruno-groening",
+																"text": "Was wusste und konnte Bruno Gröning?"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20137,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20138,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/wie-war-bruno-groening-als-mensch",
+																"text": "Wie war Bruno Gröning als Mensch?"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20139,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20140,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/bruno-groenings-einstellung-zum-geld",
+																"text": "Bruno Grönings Einstellung zum Geld"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20141,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20142,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/bruno-groenings-gottesbild",
+																"text": "Bruno Grönings Gottesbild"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20143,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20144,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen/spielregeln-des-lebens",
+																"text": "Spielregeln des Lebens"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20145,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20146,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/berichte-aus-der-familie",
+																"text": "Zeitzeugenberichte und - interviews"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20147,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20148,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/berichte-aus-der-familie",
+																"text": "Berichte aus der Familie"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20149,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20150,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/max-bruhn-ein-nachbar-aus-danzig",
+																"text": "Max Bruhn - ein Nachbar aus Danzig"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20151,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20152,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/lotte-schlueter-dann-sind-sie-aufgestanden",
+																"text": "Lotte Schlüter - \"Dann sind sie aufgestanden\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20153,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20154,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/ernst-klaes-er-laesst-sich-bewegen-er-laesst-sich-bewegen",
+																"text": "Ernst Kläs - \"Er lässt sich bewegen, er lässt sich bewegen!\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20155,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20156,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/manfred-grafahrend-und-meine-mutter-hat-noch-20-jahre-gesund-gelebt",
+																"text": "Manfred Grafahrend - \"Und meine Mutter hat noch 20 Jahre gesund gelebt\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20157,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20158,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/gottfried-kalz-und-siehe-da-sie-ist-gelaufen",
+																"text": "Gottfried Kalz - \"Und siehe da, sie ist gelaufen\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20159,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20160,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/christa-hinz-mir-fehlten-die-worte",
+																"text": "Christa Hinz - \"Mir fehlten die Worte\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20161,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20162,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/walter-christian-kollerer-beeindruckt-hat-mich-das-erst-nachher",
+																"text": "Walter Christian Kollerer - \"Beeindruckt hat mich das erst nachher\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20163,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20164,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/katharina-goor-wir-haben-beide-geweint",
+																"text": "Katharina Goor - \"Wir haben beide geweint\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20165,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20166,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/maria-dietrich-ich-habe-keine-schmerzen-mehr",
+																"text": "Maria Dietrich - \"Ich habe keine Schmerzen mehr!\""
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20167,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20168,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/grete-haeusler-heilung-in-muenchen-1950",
+																"text": "Grete Häusler - Heilung in München 1950"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20169,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20170,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/anny-freiin-ebner-von-eschenbach-miterlebtes-in-graefelfing-1950-1951",
+																"text": "Anny Freiin Ebner von Eschenbach - Miterlebtes in Gräfelfing 1950/1951"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20171,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20172,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/g.-clausen-befreiung-von-jahrelangen-beinschmerzen",
+																"text": "G. Clausen - Befreiung von jahrelangen Beinschmerzen"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20173,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20174,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/h.-steurer-schmerzen-verschwinden",
+																"text": "H. Steurer - Schmerzen verschwinden"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20175,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20176,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/e.-sueffert-heilung-von-asthma",
+																"text": "E. Süffert - Heilung von Asthma"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20177,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20178,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/anny-freiin-ebner-von-eschenbach-leumundszeugnis-ueber-bruno-groening",
+																"text": "Anny Freiin Ebner von Eschenbach - Leumundszeugnis über Bruno Gröning"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20179,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20180,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews/erich-pelz-ein-leumundszeugnis-ueber-bruno-groening",
+																"text": "Erich Pelz - Ein Leumundszeugnis über Bruno Gröning"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 20181,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 20182,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugeninterviews-im-film",
+																"text": "Zeitzeugeninterviews im Film"
+															}
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20183,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20184,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/bruno-groening-in-bildern",
+														"text": "Bruno Gröning in Bildern"
+													}
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 20185,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 20186,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/lebensweisheiten",
+														"text": "Lebensweisheiten"
+													}
+												}
+											]
+										}
+									]
+								}
+							],
+							"classes": [
+								"cols-3"
+							]
+						}
+					],
+					"style": "white",
+					"classes": [
+						"full-width"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20202,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20201,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20193,
+									"text": "Bruno Gröning",
+									"level": 1,
+									"classes": [
+										"text-turquoise-strong",
+										"mb-2"
+									]
+								},
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20194,
+									"text": "Ein Phänomen, dem nachzugehen sich lohnt",
+									"level": 2,
+									"classes": [
+										"text-turquoise-strong"
+									]
+								},
+								{
+									"type": "GRID_LAYOUT",
+									"contentNodeId": 20200,
+									"items": [
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20197,
+											"childNodes": [
+												{
+													"type": "PARAGRAPH",
+													"contentNodeId": 20195,
+													"childNodes": [
+														{
+															"type": "TEXT",
+															"contentNodeId": 20196,
+															"text": "Kaum ein Name erregte in den fünfziger Jahren so die Gemüter wie der Bruno Grönings. Presse, Funk und Wochenschau berichteten. Monatelang hielt das Geschehen um den vermeintlichen „Wunderdoktor“ die junge Republik in Atem. Ein Kinofilm wurde gedreht, wissenschaftliche Untersuchungskommissionen einberufen, und die Behörden befassten sich bis hinauf in die höchsten Gremien mit dem Fall. Der nordrheinwestfälische Sozialminister ließ Gröning aufgrund des Heilpraktikergesetzes verbieten, während der bayerische Ministerpräsident erklärte, man dürfe eine solch „exzeptionelle Erscheinung“ wie Gröning nicht an Paragraphen scheitern lassen."
+														}
+													],
+													"classes": [
+														"size-large"
+													]
+												}
+											],
+											"classes": [
+												"span-2"
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20199,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20198,
+													"collectionId": "images/bruno-22.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"rounded"
+													]
+												}
+											]
+										}
+									],
+									"classes": [
+										"cols-3"
+									]
+								}
+							]
+						}
+					],
+					"style": "white"
+				},
+				{
+					"type": "IMAGE",
+					"contentNodeId": 20203,
+					"collectionId": "images/bruno-groening-1.jpg",
+					"resourceId": 101,
+					"altText": "Bruno Gröning",
+					"classes": [
+						"hero-image",
+						"curved-mask",
+						"curved-mask-left",
+						"bg-turquoise-strong"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20209,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20208,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20204,
+									"text": "Biografie",
+									"level": 2
+								},
+								{
+									"type": "PARAGRAPH",
+									"contentNodeId": 20205,
+									"childNodes": [
+										{
+											"type": "TEXT",
+											"contentNodeId": 20206,
+											"text": "Bruno Gröning wurde am 30. Mai 1906 in Danzig geboren. Während seiner Kindheit machte er die Feststellung von sonderbaren Fähigkeiten, die dazu angetan waren, beruhigenden oder heilenden Einfluss auf Menschen und Tiere auszuüben. Nach Besuch der Volksschule absolvierte er zwei Ausbildungen, eine kaufmännische und eine Zimmermannslehre. Beide musste er kurz vor Abschluss abbrechen, die erste auf Verlangen seines Vaters, die zweite, weil sein Lehrbetrieb wegen Mangel an Aufträgen schließen musste. In den Folgejahren arbeitete er in verschiedenen Berufen. Nach Krieg und Kriegsgefangenschaft emigrierte er Ende 1945 nach Westdeutschland. Im Frühjahr 1949 wurde Gröning in der Öffentlichkeit bekannt, als von aufsehenerregenden Heilungen berichtet wurde. Die Presse bezeichnete ihn als „Wunderdoktor“ und zehntausende Heilungssuchende drängten zu seinen Wirkungsstätten. Die Nachricht verbreitete sich in aller Welt. Aus vielen Ländern kamen Kranke, Bittbriefe und Angebote. Zahllose Heilungen geschahen. Von einer „Revolution in der Medizin“ war die Rede. In allen Bevölkerungsschichten wurde heftig und kontrovers über den „Fall Gröning“ diskutiert. Die emotionalen Wellen brandeten hoch. Geistliche, Ärzte, Journalisten, Juristen, Politiker und Psychologen: Alle sprachen über Gröning. Die einen dafür, die anderen dagegen. Für die einen war er die letzte Hoffnung nach einem erfolglosen Weg durch die verschiedenen Instanzen medizinischer Wissenschaft, für die anderen war er ein Scharlatan, der ihr sorgsam errichtetes Weltbild bedrohte. Bei kaum einem anderen Menschen seiner Zeit lagen Zustimmung und Ablehnung so dicht beieinander. Was war dieser Bruno Gröning für ein Mensch, dass sich an ihm in solch starkem Maße die Emotionen entzündeten?"
+										}
+									],
+									"classes": [
+										"size-large",
+										"two-columns"
+									]
+								},
+								{
+									"type": "LINK",
+									"contentNodeId": 20207,
+									"anchorType": "EXTERNAL",
+									"url": "/bruno-groening/biografie",
+									"text": "mehr zum Leben Bruno Grönings"
+								}
+							]
+						}
+					],
+					"style": "turquoise",
+					"classes": [
+						"curved-mask",
+						"curved-mask-right",
+						"bg-white"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20221,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20220,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20210,
+									"text": "Die Lehre Bruno Grönings",
+									"level": 2,
+									"classes": [
+										"text-turquoise-strong"
+									]
+								},
+								{
+									"type": "GRID_LAYOUT",
+									"contentNodeId": 20219,
+									"items": [
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20212,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20211,
+													"collectionId": "images/bruno-groening-2.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"rounded"
+													]
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20218,
+											"childNodes": [
+												{
+													"type": "PARAGRAPH",
+													"contentNodeId": 20213,
+													"childNodes": [
+														{
+															"type": "TEXT",
+															"contentNodeId": 20214,
+															"text": "Bruno Gröning vermittelte in unzähligen Vorträgen eine Glaubenslehre, durch die viele Menschen das Heil erfahren und Hilfe und Heilung erlebt haben. Ein Kernpunkt dieser Lehre ist das sogenannte „Einstellen“. Indem der Mensch sich auf den Empfang einer von Gröning als „göttlich“ bezeichneten Kraft einstellt, kann er diese Energie in sich aufnehmen und seinen Körper wie eine Batterie immer wieder neu aufladen, sodass er stets über genügend Lebensenergie verfügt. Gröning nannte diese Energie auch „Heilstrom“."
+														}
+													],
+													"classes": [
+														"size-large"
+													]
+												},
+												{
+													"type": "PARAGRAPH",
+													"contentNodeId": 20215,
+													"childNodes": [
+														{
+															"type": "TEXT",
+															"contentNodeId": 20216,
+															"text": "Viele Menschen spüren den Heilstrom als ein Kribbeln oder Strömen im Körper. Viele berichten von einem völlig neuen Lebensgefühl: Schmerzen, Sorgen und Nöte verschwinden, Gesundheit, Harmonie und Freude ziehen ein. Manchmal, wenn Hilfesuchende sich auf den Heilstrom einstellen, treten Schmerzen auf. Diese Schmerzen nannte Bruno Gröning Regelungsschmerzen. Sie stellen einen Reinigungsprozess im Körper dar. Ein weiterer wichtiger Aspekt in der Lehre Grönings war sein immer wiederkehrender Aufruf zur Selbstbesinnung. Jeder Mensch solle sich zuallererst auf sich selbst besinnen und zur Selbsterkenntnis kommen, zur Erkenntnis, wer er ist, was er ist und wozu er hier auf dieser Erde lebt. Jeder Mensch habe die Pflicht, sich von allem selbst zu überzeugen."
+														}
+													],
+													"classes": [
+														"size-large"
+													]
+												},
+												{
+													"type": "LINK",
+													"contentNodeId": 20217,
+													"anchorType": "EXTERNAL",
+													"url": "/bruno-groening/lehre",
+													"text": "Die Lehre Bruno Grönings im Detail"
+												}
+											],
+											"classes": [
+												"span-2"
+											]
+										}
+									],
+									"classes": [
+										"cols-3"
+									]
+								}
+							]
+						}
+					],
+					"style": "white"
+				},
+				{
+					"type": "IMAGE",
+					"contentNodeId": 20222,
+					"collectionId": "images/bruno-groening-3.jpg",
+					"resourceId": 101,
+					"altText": "Bruno Gröning",
+					"classes": [
+						"hero-image",
+						"curved-mask",
+						"curved-mask-left",
+						"bg-turquoise-light"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20228,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20227,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20223,
+									"text": "Stimmen zu Bruno Gröning",
+									"level": 2,
+									"classes": [
+										"text-turquoise-strong"
+									]
+								},
+								{
+									"type": "PARAGRAPH",
+									"contentNodeId": 20224,
+									"childNodes": [
+										{
+											"type": "TEXT",
+											"contentNodeId": 20225,
+											"text": "Manch einem Kritiker wäre es am liebsten gewesen, wenn Grönings „Anhängerschaft“ nur aus den hysterischen Opfern einer Massenpsychose, aus psychisch labilen Spinnern oder leicht beeinflussbaren Neurotikern bestanden hätte. Über die hätte sich insbesondere eine zynisch-gewissenlose Journaille so leutselig lustig machen und sich so herrlich erhaben fühlen können. Doch im Gegensatz dazu äußerten sich auch akademisch gebildete und gesellschaftlich hochstehende Persönlichkeiten positiv und anerkennend über Gröning. Das passte nicht ins Bild. So musste schon der Bürgermeister von Herford - mitverantwortlich für das erste Heilverbot gegen Gröning - angesichts der unfassbaren Heilungen, die sich vor seinen Augen abspielten, konsterniert gestehen: „Mir bleibt der Verstand stehen.“ Die wissenschaftlichen Untersuchungen Grönings in Heidelberg führten die Mediziner zu dem Ergebnis: „Bruno Gröning ist kein Scharlatan, kein Hypnotiseur, kein Wunderdoktor, sondern ein begabter, nichtärztlicher Psychotherapeut (Seelenarzt). Er bemüht sich, aus kindlich-naturhaftem und auch religiös begründetem Mitgefühl heraus, den Menschen [...] zu helfen.“ Der Bayerische Ministerpräsident Dr. Hans Ehard erklärte: „Ich bin der Meinung, man sollte Bruno Gröning keine Schwierigkeiten machen. Man soll ihn ruhig heilen lassen“. Das waren nicht die einzigen positiven Stimmen höhergestellter Persönlichkeiten über Gröning. So gehörten beispielsweise dem Vorstand des 1953 gegründeten „Gröning-Bundes“ unter anderem zwei Grafen, eine Baronin, ein Direktor und ein Oberbaurat an. Darüber hinaus äußerten sich auch Verleger, Journalisten, Hochschullehrer, Kirchenvertreter, Ärzte und Autoren positiv über Gröning."
+										}
+									],
+									"classes": [
+										"size-large",
+										"two-columns"
+									]
+								},
+								{
+									"type": "LINK",
+									"contentNodeId": 20226,
+									"anchorType": "EXTERNAL",
+									"url": "/bruno-groening/stimmen-zu-bruno-groening",
+									"text": "weitere Stimmen zu Bruno Gröning"
+								}
+							]
+						}
+					],
+					"style": "turquoise",
+					"classes": [
+						"curved-mask",
+						"curved-mask-right",
+						"background-pale",
+						"bg-turquoise"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20240,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20239,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20229,
+									"text": "Zeitzeugen",
+									"level": 2,
+									"classes": [
+										"text-turquoise-strong"
+									]
+								},
+								{
+									"type": "GRID_LAYOUT",
+									"contentNodeId": 20238,
+									"items": [
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20231,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20230,
+													"collectionId": "images/bruno-groening-4.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"rounded"
+													]
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20237,
+											"childNodes": [
+												{
+													"type": "PARAGRAPH",
+													"contentNodeId": 20232,
+													"childNodes": [
+														{
+															"type": "TEXT",
+															"contentNodeId": 20233,
+															"text": "Aber nicht nur gesellschaftlich hochstehende Persönlichkeiten sprachen anerkennend über Bruno Gröning. Viele Geheilte oder Zeugen seines Wirkens berichteten noch Jahrzehnte später in Zeitzeugeninterviews von ihren Erlebnissen - manche ruhig und sachlich, manche immer noch sehr emotional und ergriffen."
+														}
+													],
+													"classes": [
+														"size-large"
+													]
+												},
+												{
+													"type": "PARAGRAPH",
+													"contentNodeId": 20234,
+													"childNodes": [
+														{
+															"type": "TEXT",
+															"contentNodeId": 20235,
+															"text": "Seit Anfang der 90er Jahre wurden im Bruno Gröning-Freundeskreis über 200 Zeitzeugen interviewt. Menschen, die Bruno Gröning persönlich begegnet waren, ihn gekannt hatten, selber Heilung durch ihn erfahren hatten oder Zeugen seines Wirkens geworden waren. Allein für den Dokumentarfilm DAS PHÄNOMEN BRUNO GRÖNING wurden Filminterviews mit über 80 Zeitzeugen geführt."
+														}
+													],
+													"classes": [
+														"size-large"
+													]
+												},
+												{
+													"type": "LINK",
+													"contentNodeId": 20236,
+													"anchorType": "EXTERNAL",
+													"url": "/bruno-groening/zeitzeugen",
+													"text": "Zeitzeugen ausführlich"
+												}
+											],
+											"classes": [
+												"span-2"
+											]
+										}
+									],
+									"classes": [
+										"cols-3"
+									]
+								}
+							]
+						}
+					],
+					"style": "turquoise",
+					"classes": [
+						"curved-mask",
+						"curved-mask-left",
+						"background-mid",
+						"bg-white"
+					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20259,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20258,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20241,
+									"text": "Bruno Gröning in Bildern",
+									"level": 2,
+									"classes": [
+										"text-turquoise-strong"
+									]
+								},
+								{
+									"type": "PARAGRAPH",
+									"contentNodeId": 20242,
+									"childNodes": [
+										{
+											"type": "TEXT",
+											"contentNodeId": 20243,
+											"text": "Hier können Sie dem Menschen Bruno Gröning nahe kommen. Neben vielen Portraits finden Sie auch eine Reihe Fotos von den unterschiedlichen Stationen seines Wirkens. Sie sehen ihn mit Hilfesuchenden, mit Geheilten, aber auch in der Natur oder mit Freunden."
+										}
+									],
+									"classes": [
+										"size-large"
+									]
+								},
+								{
+									"type": "GRID_LAYOUT",
+									"contentNodeId": 20256,
+									"items": [
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20245,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20244,
+													"collectionId": "images/gallery-1.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20247,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20246,
+													"collectionId": "images/gallery-2.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20249,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20248,
+													"collectionId": "images/gallery-3.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20251,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20250,
+													"collectionId": "images/gallery-4.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20253,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20252,
+													"collectionId": "images/gallery-5.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20255,
+											"childNodes": [
+												{
+													"type": "IMAGE",
+													"contentNodeId": 20254,
+													"collectionId": "images/gallery-6.jpg",
+													"resourceId": 101,
+													"altText": "Bruno Gröning",
+													"classes": [
+														"lightbox",
+														"rounded",
+														"mb-0"
+													],
+													"attributes": {
+														"lightbox-group": "brunoGallery"
+													}
+												}
+											]
+										}
+									],
+									"classes": [
+										"cols-3"
+									]
+								},
+								{
+									"type": "LINK",
+									"contentNodeId": 20257,
+									"anchorType": "EXTERNAL",
+									"url": "/bruno-groening/bruno-groening-in-bildern",
+									"text": "mehr Fotos"
+								}
+							]
+						}
+					],
+					"style": "white"
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 20274,
+					"childNodes": [
+						{
+							"type": "SECTION",
+							"contentNodeId": 20273,
+							"attributes": {
+								"component": "container"
+							},
+							"childNodes": [
+								{
+									"type": "HEADLINE",
+									"contentNodeId": 20260,
+									"text": "Lebensweisheiten",
+									"level": 2
+								},
+								{
+									"type": "PARAGRAPH",
+									"contentNodeId": 20261,
+									"childNodes": [
+										{
+											"type": "TEXT",
+											"contentNodeId": 20262,
+											"text": "Bruno Gröning hat seine Lehre in erster Linie mündlich im Rahmen seiner Glaubensvorträge vermittelt. Hier finden Sie prägnante Zitate aus diesen Vorträgen, die einzelne Aspekte seiner Lehre auf den Punkt bringen und zum Nach-und Umdenken anregen. Zum Beispiel:"
+										}
+									],
+									"classes": [
+										"size-large"
+									]
+								},
+								{
+									"type": "GRID_LAYOUT",
+									"contentNodeId": 20271,
+									"items": [
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20264,
+											"childNodes": [
+												{
+													"type": "QUOTE",
+													"contentNodeId": 20263,
+													"text": "„Vertraue und glaube, es hilft, es heilt die göttliche Kraft!“",
+													"attributes": {
+														"author": "Bruno Gröning"
+													}
+												}
+											],
+											"classes": [
+												"surface",
+												"rounded"
+											],
+											"style": "white"
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20266,
+											"childNodes": [
+												{
+													"type": "QUOTE",
+													"contentNodeId": 20265,
+													"text": "„Gott hat den Menschen schön, gut und gesund geschaffen. So will Er ihn auch haben.“",
+													"attributes": {
+														"author": "Bruno Gröning"
+													}
+												}
+											],
+											"classes": [
+												"surface",
+												"rounded"
+											],
+											"style": "white"
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20268,
+											"childNodes": [
+												{
+													"type": "QUOTE",
+													"contentNodeId": 20267,
+													"text": "„Die Krankheit gehört nicht zum Menschen.“",
+													"attributes": {
+														"author": "Bruno Gröning"
+													}
+												}
+											],
+											"classes": [
+												"surface",
+												"rounded"
+											],
+											"style": "white"
+										},
+										{
+											"type": "GRID_ITEM",
+											"contentNodeId": 20270,
+											"childNodes": [
+												{
+													"type": "QUOTE",
+													"contentNodeId": 20269,
+													"text": "„Der Mensch handelt nach seinem Willen. Wie der Wille, so der Gedanke. Der Gedanke bewegt den Menschen zur Tat.“",
+													"attributes": {
+														"author": "Bruno Gröning"
+													}
+												}
+											],
+											"classes": [
+												"surface",
+												"rounded"
+											],
+											"style": "white"
+										}
+									],
+									"classes": [
+										"cols-2"
+									]
+								},
+								{
+									"type": "LINK",
+									"contentNodeId": 20272,
+									"anchorType": "EXTERNAL",
+									"url": "/bruno-groening/lebensweisheiten",
+									"text": "weitere Lebensweisheiten"
+								}
+							]
+						}
+					],
+					"style": "teal",
+					"classes": [
+						"curved-mask",
+						"curved-mask-right",
+						"bg-navy"
+					]
+				}
+			]
+		},
+		{
+			"type": "CONTENT_FOOTER",
+			"contentNodeId": 111,
+			"childNodes": [
+				{
+					"type": "SECTION",
+					"contentNodeId": 9012,
+					"attributes": {
+						"component": "container"
+					},
+					"childNodes": [
+						{
+							"type": "MENU",
+							"contentNodeId": 112,
+							"menuType": "FOOTER_MENU",
+							"items": [
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 113,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 114,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Impressum"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 115,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 116,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Haftungsausschluss"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 117,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 118,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Datenschutz"
+									}
+								},
+								{
+									"type": "MENU_ITEM",
+									"contentNodeId": 119,
+									"linkNode": {
+										"type": "LINK",
+										"contentNodeId": 120,
+										"anchorType": "EXTERNAL",
+										"url": "#",
+										"text": "Zurück zur Startseite"
+									}
+								}
+							]
+						}
+					]
+				}
+			],
+			"attributes": {
+				"injected-containers-disabled": "true"
+			}
+		}
+	]
+}
