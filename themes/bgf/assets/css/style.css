@@ -1456,9 +1456,11 @@
     .nav-link-arrow {
       margin-inline-start: calc(var(--spacing) * 2);
       flex-shrink: 0;
+      rotate: 0deg;
+      transition: rotate 0.2s ease;
     }
     .has-submenu:hover .nav-link-arrow {
-      transform: none;
+      rotate: 0deg;
     }
     .has-submenu.is-open > .nav-link .nav-link-arrow {
       rotate: 180deg;

@@ -468,10 +468,14 @@
 
     .nav-link-arrow {
       @apply ms-2 shrink-0;
+      rotate: 0deg;
+      transition: rotate 0.2s ease;
     }
 
+    /* No hover rotation in the sidebar: the arrow turns only when open.
+       Tailwind rotate utilities use the rotate property, not transform. */
     .has-submenu:hover .nav-link-arrow {
-      transform: none;
+      rotate: 0deg;
     }
 
     .has-submenu.is-open > .nav-link .nav-link-arrow {
