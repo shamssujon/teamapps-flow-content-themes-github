@@ -765,8 +765,8 @@ if (window.hljs) {
   }
 })();
 
-// Sidebar menu: vertical accordion. The arrow toggles a submenu, the label
-// navigates. Ancestors of the selected item start open.
+// Sidebar menu: vertical accordion. First click on a parent expands it,
+// clicking again while open navigates. Selected ancestors start open.
 (() => {
   const initSidebarMenus = () => {
     document.querySelectorAll(".cmp-menu.sidebar").forEach((menu) => {
@@ -780,13 +780,13 @@ if (window.hljs) {
       menu.querySelectorAll(".has-submenu > .nav-link").forEach((link) => {
         const item = link.parentElement;
         link.setAttribute("aria-expanded", item.classList.contains("is-open") ? "true" : "false");
-        const arrow = link.querySelector(".nav-link-arrow");
-        if (!arrow) return;
-        arrow.addEventListener("click", (event) => {
+        // First click on a parent expands it; clicking again while open
+        // follows the link to the parent page.
+        link.addEventListener("click", (event) => {
+          if (item.classList.contains("is-open")) return;
           event.preventDefault();
-          event.stopPropagation();
-          const open = item.classList.toggle("is-open");
-          link.setAttribute("aria-expanded", open ? "true" : "false");
+          item.classList.add("is-open");
+          link.setAttribute("aria-expanded", "true");
         });
       });
     });

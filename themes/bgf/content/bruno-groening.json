@@ -33,9 +33,10 @@
 										"type": "LINK",
 										"contentNodeId": 5,
 										"anchorType": "EXTERNAL",
-										"url": "#",
+										"url": "/bruno-groening",
 										"text": "Bruno Gröning"
-									}
+									},
+									"selected": true
 								},
 								{
 									"type": "MENU_ITEM",
