@@ -6,6 +6,7 @@ to Cloudflare Pages at https://bgf-2026.pages.dev/ on every push to `main`.
 - `index.html` — homepage (`themes/bgf/sample.content.json`)
 - `components.html` — component overview (`themes/bgf/sample.components.json`)
 - `style-sets.html` — style sets (`themes/bgf/sample.style-sets.json`)
+- `bruno-groening.html` — Bruno Gröning page (`themes/bgf/sample.bruno-groening.json`); add it to the Cloudflare build command copy list to publish
 
 Cloudflare Pages build settings (dashboard, project `bgf-2026`):
 

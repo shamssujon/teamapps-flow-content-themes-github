@@ -389,6 +389,8 @@
                 <class>curved-mask-right</class>
                 <class>full-width</class>
                 <class>background-secondary</class>
+                <class>background-pale</class>
+                <class>background-mid</class>
                 <class>bg-background</class>
                 <class>bg-background-strong</class>
                 <class>bg-subtle</class>

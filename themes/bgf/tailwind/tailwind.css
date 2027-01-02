@@ -2525,3 +2525,21 @@
 .cmp-section.background-secondary {
   --color-background: var(--color-secondary);
 }
+
+/* Pale/mid section shades with dark text, as on the old website
+   (primary-100 / primary-200 bands). Pale is the set's border colour,
+   which is the pale ramp step; mid is the secondary colour. */
+.cmp-section.background-pale {
+  --color-background: var(--color-border);
+  --color-foreground: #003150;
+  --color-foreground-strong: #003150;
+  --color-link: #00636e;
+  --color-link-hover: #003150;
+}
+.cmp-section.background-mid {
+  --color-background: var(--color-secondary);
+  --color-foreground: #003150;
+  --color-foreground-strong: #003150;
+  --color-link: #00636e;
+  --color-link-hover: #003150;
+}
