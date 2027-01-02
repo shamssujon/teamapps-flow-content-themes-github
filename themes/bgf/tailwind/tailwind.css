@@ -2339,6 +2339,13 @@
     @apply font-bold underline underline-offset-4;
   }
 
+  /* A standalone link directly in a section container (the "mehr ..."
+     and "Nächstes Kapitel" links) sits on its own line below the
+     preceding block, including two-column paragraphs. */
+  .cmp-section > .cmp-container > .cmp-link {
+    @apply block;
+  }
+
   /* BGF curved-mask image block (same classes as sections), layered as on
      the old website: the figure is the outer block and carries the bg-*
      seam colour showing in the diagonal cut-out (match it to what sits

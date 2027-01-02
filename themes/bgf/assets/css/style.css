@@ -4394,6 +4394,9 @@
     text-decoration-line: underline;
     text-underline-offset: 4px;
   }
+  .cmp-section > .cmp-container > .cmp-link {
+    display: block;
+  }
   .cmp-image {
     &.curved-mask.curved-mask-left, &.curved-mask.curved-mask-right {
       position: relative;

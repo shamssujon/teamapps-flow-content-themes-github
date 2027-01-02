@@ -9,6 +9,7 @@ Snapshot paths mirror the site routes, so nested pages live in folders.
 - `style-sets.html` — style sets (`themes/bgf/sample.style-sets.json`)
 - `bruno-groening.html` — Bruno Gröning page (`themes/bgf/content/bruno-groening.json`)
 - `bruno-groening/biografie.html` — Biografie page (`themes/bgf/content/bruno-groening-biografie.json`)
+- `bruno-groening/biografie/kindheit-und-jugend.html` — Kindheit und Jugend (`themes/bgf/content/bruno-groening-biografie-kindheit-und-jugend.json`)
 
 Cloudflare Pages build settings (dashboard, project `bgf-2026`):
 
