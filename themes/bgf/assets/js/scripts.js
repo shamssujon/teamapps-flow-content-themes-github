@@ -765,28 +765,47 @@ if (window.hljs) {
   }
 })();
 
-// Sidebar menu: vertical accordion. First click on a parent expands it,
-// clicking again while open navigates. Selected ancestors start open.
+// Sidebar menu: vertical accordion driven by the current page.
+// The selected item and its ancestors start open, so the current page's
+// immediate children are visible and every other branch stays collapsed.
+// Clicking a label navigates to that page (which then renders with its own
+// children expanded); clicking the arrow toggles in place without leaving
+// the page, closing sibling branches at the same level.
 (() => {
   const initSidebarMenus = () => {
     document.querySelectorAll(".cmp-menu.sidebar").forEach((menu) => {
+      const syncExpanded = (item) => {
+        const link = item.querySelector(":scope > .nav-link");
+        if (link) {
+          link.setAttribute("aria-expanded", item.classList.contains("is-open") ? "true" : "false");
+        }
+      };
       menu.querySelectorAll(".is-selected").forEach((item) => {
-        let parent = item.parentElement.closest(".has-submenu");
-        while (parent && menu.contains(parent)) {
-          parent.classList.add("is-open");
-          parent = parent.parentElement.closest(".has-submenu");
+        let branch = item.closest(".has-submenu");
+        while (branch && menu.contains(branch)) {
+          branch.classList.add("is-open");
+          branch = branch.parentElement.closest(".has-submenu");
         }
       });
       menu.querySelectorAll(".has-submenu > .nav-link").forEach((link) => {
         const item = link.parentElement;
-        link.setAttribute("aria-expanded", item.classList.contains("is-open") ? "true" : "false");
-        // First click on a parent expands it; clicking again while open
-        // follows the link to the parent page.
+        syncExpanded(item);
         link.addEventListener("click", (event) => {
-          if (item.classList.contains("is-open")) return;
+          if (!event.target.closest(".nav-link-arrow")) return;
           event.preventDefault();
-          item.classList.add("is-open");
-          link.setAttribute("aria-expanded", "true");
+          const opening = !item.classList.contains("is-open");
+          if (opening) {
+            item.parentElement
+              .querySelectorAll(":scope > .has-submenu.is-open")
+              .forEach((sibling) => {
+                if (sibling !== item) {
+                  sibling.classList.remove("is-open");
+                  syncExpanded(sibling);
+                }
+              });
+          }
+          item.classList.toggle("is-open", opening);
+          syncExpanded(item);
         });
       });
     });
