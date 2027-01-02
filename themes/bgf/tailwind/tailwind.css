@@ -29,6 +29,23 @@
 }
 
 @import "tailwindcss";
+/* VenoBox variable defaults (script overrides them at runtime) */
+:root {
+  --sk-color: #d2d2d2;
+  --sk-size: 40px;
+  --sk-wander-distance: 40px;
+  --vb-aspect-ratio: 16/9;
+  --vbox-max-width: 100%;
+  --vbox-padding: 0;
+  --vbox-share-background: #1c1c1c;
+  --vbox-share-radius: 0;
+  --vbox-share-width: 100%;
+  --vbox-title-background: #1c1c1c;
+  --vbox-title-radius: 0;
+  --vbox-title-width: 100%;
+  --vbox-tools-color: #d2d2d2;
+}
+
 
 @theme {
   /* Typography */
@@ -434,6 +451,62 @@
   .has-submenu:focus-within > .submenu {
     @apply opacity-100 visible;
     transform: translateY(0);
+  }
+
+  /* Sidebar menu: vertical accordion navigation (menu with sidebar class).
+     Submenus expand in flow; the arrow toggles, the label navigates. */
+  .cmp-menu.sidebar {
+    @apply w-full gap-0.5;
+
+    .nav-link {
+      @apply flex w-full justify-between whitespace-normal rounded-md px-3 py-2.5 text-start text-base font-normal normal-case text-foreground no-underline hover:bg-subtle hover:text-foreground;
+    }
+
+    > .cmp-menu_item > .nav-link {
+      @apply font-bold;
+    }
+
+    .nav-link-arrow {
+      @apply ms-2 shrink-0;
+    }
+
+    .has-submenu:hover .nav-link-arrow {
+      transform: none;
+    }
+
+    .has-submenu.is-open > .nav-link .nav-link-arrow {
+      @apply rotate-180;
+    }
+
+    .submenu {
+      @apply static hidden min-w-0 border-0 bg-transparent p-0 ps-4 shadow-none;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      transition: none;
+
+      .nav-link {
+        @apply px-3 py-2 text-[15px];
+      }
+    }
+
+    .has-submenu:hover > .submenu,
+    .has-submenu:focus-within > .submenu {
+      @apply hidden;
+    }
+
+    .has-submenu.is-open > .submenu {
+      @apply block;
+    }
+
+    .is-selected > .nav-link {
+      @apply bg-subtle font-bold text-primary;
+    }
+  }
+
+  /* Lightbox image (VenoBox): zoom affordance on the trigger. */
+  .cmp-image.lightbox .venobox {
+    @apply block cursor-zoom-in;
   }
 
 

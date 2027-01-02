@@ -869,7 +869,7 @@ Available fields:
 - node.caption: optional visible caption
 - node.displayType: optional image presentation mode
 */-->
-<th:block th:fragment="cmp_image(node)" th:with="masked=${node.classes != null and #lists.contains(node.classes, 'curved-mask') and (#lists.contains(node.classes, 'curved-mask-left') or #lists.contains(node.classes, 'curved-mask-right'))}">
+<th:block th:fragment="cmp_image(node)" th:with="masked=${node.classes != null and #lists.contains(node.classes, 'curved-mask') and (#lists.contains(node.classes, 'curved-mask-left') or #lists.contains(node.classes, 'curved-mask-right'))}, lightbox=${node.classes != null and #lists.contains(node.classes, 'lightbox')}">
     <figure class="cmp cmp-image" th:id="${linkUtil.elementId(node)}" th:class="|${tmplUtil.componentClasses(node)}|" th:attr="data-style-set=${tmplUtil.styleSet(node)}, data-display-type=${node.displayType}, data-caption-position=${node.attributes['caption-position']}">
         <!--/* Masked image block, as on the old website: the figure is the outer
              block and carries the bg-* seam colour showing in the cut-out;
@@ -877,7 +877,10 @@ Available fields:
         <div th:if="${masked}" class="cmp-image__inner">
             <img th:src="${assetsUtil.imageSrc(node)}" th:alt="${node.altText}" th:loading="${node.attributes['loading']}" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" src="../assets/images/placeholder.svg" alt="Placeholder preview image">
         </div>
-        <img th:unless="${masked}" th:src="${assetsUtil.imageSrc(node)}" th:alt="${node.altText}" th:loading="${node.attributes['loading']}" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" src="../assets/images/placeholder.svg" alt="Placeholder preview image">
+        <a th:if="${lightbox and !masked}" class="venobox" th:href="${assetsUtil.imageSrc(node)}" th:attr="data-gall=${node.attributes['lightbox-group']}, title=${!#strings.isEmpty(node.caption) ? node.caption : node.altText}" href="../assets/images/placeholder.svg">
+            <img th:src="${assetsUtil.imageSrc(node)}" th:alt="${node.altText}" th:loading="${node.attributes['loading']}" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" src="../assets/images/placeholder.svg" alt="Placeholder preview image">
+        </a>
+        <img th:unless="${masked or lightbox}" th:src="${assetsUtil.imageSrc(node)}" th:alt="${node.altText}" th:loading="${node.attributes['loading']}" th:width="${node.attributes['width']}" th:height="${node.attributes['height']}" src="../assets/images/placeholder.svg" alt="Placeholder preview image">
         <figcaption th:if="${!#strings.isEmpty(node.caption)}" th:text="${node.caption}">
             Example caption describing the selected media asset.
         </figcaption>

@@ -12564,6 +12564,396 @@
 							]
 						}
 					]
+				},
+				{
+					"type": "SECTION",
+					"contentNodeId": 3442,
+					"childNodes": [
+						{
+							"type": "HEADLINE",
+							"contentNodeId": 3443,
+							"text": "Sidebar menu",
+							"level": 2
+						},
+						{
+							"type": "PARAGRAPH",
+							"contentNodeId": 3444,
+							"childNodes": [
+								{
+									"type": "TEXT",
+									"contentNodeId": 3445,
+									"text": "A menu with the sidebar class renders as a vertical accordion navigation: three levels, the arrow toggles a submenu, the label navigates, and the selected item's ancestors start open."
+								}
+							]
+						},
+						{
+							"type": "GRID_LAYOUT",
+							"contentNodeId": 3446,
+							"classes": [
+								"cols-3"
+							],
+							"items": [
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 3447,
+									"childNodes": [
+										{
+											"type": "MENU",
+											"contentNodeId": 3401,
+											"menuType": "MAIN_MENU",
+											"classes": [
+												"sidebar"
+											],
+											"attributes": {
+												"aria-label": "Bruno Gröning"
+											},
+											"items": [
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3420,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3421,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/biografie",
+														"text": "Biografie"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3402,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3403,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/kindheit-und-jugend",
+																"text": "Kindheit und Jugend"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3408,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3409,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford",
+																"text": "Der „Wunderdoktor von Herford“"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 3404,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 3405,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/aufsehenerregende-heilungen",
+																		"text": "Aufsehenerregende Heilungen"
+																	}
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 3406,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 3407,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-wunderdoktor-von-herford/ein-rechtswidriges-verbot",
+																		"text": "Ein rechtswidriges Verbot"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3414,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3415,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/der-traberhof",
+																"text": "Der Traberhof"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 3410,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 3411,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-traberhof/heilungen-in-rosenheim",
+																		"text": "Heilungen in Rosenheim"
+																	},
+																	"selected": true
+																},
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 3412,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 3413,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/der-traberhof/massenweise-heilungen-in-rosenheim",
+																		"text": "Massenweise Heilungen in Rosenheim"
+																	}
+																}
+															]
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3418,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3419,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/biografie/sein-weg-endet-in-paris",
+																"text": "Sein Weg endet in Paris"
+															},
+															"subItems": [
+																{
+																	"type": "MENU_ITEM",
+																	"contentNodeId": 3416,
+																	"linkNode": {
+																		"type": "LINK",
+																		"contentNodeId": 3417,
+																		"anchorType": "EXTERNAL",
+																		"url": "/bruno-groening/biografie/sein-weg-endet-in-paris/vermaechtnis",
+																		"text": "Vermächtnis"
+																	}
+																}
+															]
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3428,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3429,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/lehre",
+														"text": "Lehre"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3422,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3423,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/der-heilstrom",
+																"text": "Der Heilstrom"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3424,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3425,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/einstellen",
+																"text": "Einstellen"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3426,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3427,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/lehre/regelungen",
+																"text": "Regelungen"
+															}
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3430,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3431,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/stimmen-zu-bruno-groening",
+														"text": "Stimmen zu Bruno Gröning"
+													}
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3436,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3437,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/zeitzeugen",
+														"text": "Zeitzeugen"
+													},
+													"subItems": [
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3432,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3433,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugen-zu-bestimmten-themen",
+																"text": "Zeitzeugen zu bestimmten Themen"
+															}
+														},
+														{
+															"type": "MENU_ITEM",
+															"contentNodeId": 3434,
+															"linkNode": {
+																"type": "LINK",
+																"contentNodeId": 3435,
+																"anchorType": "EXTERNAL",
+																"url": "/bruno-groening/zeitzeugen/zeitzeugenberichte-und-interviews",
+																"text": "Zeitzeugenberichte und -interviews"
+															}
+														}
+													]
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3438,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3439,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/bruno-groening-in-bildern",
+														"text": "Bruno Gröning in Bildern"
+													}
+												},
+												{
+													"type": "MENU_ITEM",
+													"contentNodeId": 3440,
+													"linkNode": {
+														"type": "LINK",
+														"contentNodeId": 3441,
+														"anchorType": "EXTERNAL",
+														"url": "/bruno-groening/lebensweisheiten",
+														"text": "Lebensweisheiten"
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 3450,
+									"childNodes": [
+										{
+											"type": "PARAGRAPH",
+											"contentNodeId": 3448,
+											"childNodes": [
+												{
+													"type": "TEXT",
+													"contentNodeId": 3449,
+													"text": "Page content sits beside the sidebar, as on the Bruno Gröning section pages."
+												}
+											]
+										}
+									],
+									"classes": [
+										"span-2"
+									]
+								}
+							]
+						},
+						{
+							"type": "HEADLINE",
+							"contentNodeId": 3451,
+							"text": "Lightbox image",
+							"level": 2
+						},
+						{
+							"type": "PARAGRAPH",
+							"contentNodeId": 3452,
+							"childNodes": [
+								{
+									"type": "TEXT",
+									"contentNodeId": 3453,
+									"text": "An image with the lightbox class opens in the VenoBox lightbox. Images sharing a lightbox-group attribute can be navigated together. Click a photo:"
+								}
+							]
+						},
+						{
+							"type": "GRID_LAYOUT",
+							"contentNodeId": 3454,
+							"classes": [
+								"cols-3"
+							],
+							"items": [
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 3456,
+									"childNodes": [
+										{
+											"type": "IMAGE",
+											"contentNodeId": 3455,
+											"collectionId": "images/hero-1.jpg",
+											"resourceId": 101,
+											"altText": "Bruno Gröning",
+											"classes": [
+												"lightbox",
+												"rounded"
+											],
+											"attributes": {
+												"lightbox-group": "demo-gallery"
+											}
+										}
+									]
+								},
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 3458,
+									"childNodes": [
+										{
+											"type": "IMAGE",
+											"contentNodeId": 3457,
+											"collectionId": "images/bruno-0.jpg",
+											"resourceId": 101,
+											"altText": "Bruno Gröning portrait",
+											"classes": [
+												"lightbox",
+												"rounded"
+											],
+											"attributes": {
+												"lightbox-group": "demo-gallery"
+											}
+										}
+									]
+								},
+								{
+									"type": "GRID_ITEM",
+									"contentNodeId": 3460,
+									"childNodes": [
+										{
+											"type": "IMAGE",
+											"contentNodeId": 3459,
+											"collectionId": "images/hero-2.jpg",
+											"resourceId": 101,
+											"altText": "Bruno Gröning with followers",
+											"classes": [
+												"lightbox",
+												"rounded"
+											],
+											"attributes": {
+												"lightbox-group": "demo-gallery"
+											}
+										}
+									]
+								}
+							]
+						}
+					]
 				}
 			]
 		},

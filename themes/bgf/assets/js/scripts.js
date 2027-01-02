@@ -764,3 +764,55 @@ if (window.hljs) {
     initMasonry();
   }
 })();
+
+// Sidebar menu: vertical accordion. The arrow toggles a submenu, the label
+// navigates. Ancestors of the selected item start open.
+(() => {
+  const initSidebarMenus = () => {
+    document.querySelectorAll(".cmp-menu.sidebar").forEach((menu) => {
+      menu.querySelectorAll(".is-selected").forEach((item) => {
+        let parent = item.parentElement.closest(".has-submenu");
+        while (parent && menu.contains(parent)) {
+          parent.classList.add("is-open");
+          parent = parent.parentElement.closest(".has-submenu");
+        }
+      });
+      menu.querySelectorAll(".has-submenu > .nav-link").forEach((link) => {
+        const item = link.parentElement;
+        link.setAttribute("aria-expanded", item.classList.contains("is-open") ? "true" : "false");
+        const arrow = link.querySelector(".nav-link-arrow");
+        if (!arrow) return;
+        arrow.addEventListener("click", (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          const open = item.classList.toggle("is-open");
+          link.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      });
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSidebarMenus, { once: true });
+  } else {
+    initSidebarMenus();
+  }
+})();
+
+// Lightbox (VenoBox 2, included locally): images with the lightbox class.
+(() => {
+  const initLightbox = () => {
+    if (typeof VenoBox === "undefined") return;
+    if (!document.querySelector(".cmp-image.lightbox .venobox")) return;
+    new VenoBox({
+      selector: ".cmp-image.lightbox .venobox",
+      numeration: true,
+      infinigall: true,
+      share: true,
+    });
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initLightbox, { once: true });
+  } else {
+    initLightbox();
+  }
+})();

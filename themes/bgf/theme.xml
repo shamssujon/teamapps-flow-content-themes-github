@@ -362,6 +362,7 @@
             <classes>
                 <class>variant-inline</class>
                 <class>compact</class>
+                <class>sidebar</class>
             </classes>
         </component>
         <component name="menu_item">
@@ -1135,6 +1136,7 @@
                     <option value="lazy"/>
                     <option value="eager"/>
                 </attribute>
+                <attribute name="lightbox-group" description="Optional VenoBox gallery group name; images sharing a group can be navigated together in the lightbox. Requires the lightbox class."/>
                 <attribute name="caption-position" description="Optional placement preset for the image caption.">
                     <option value="above"/>
                     <option value="below"/>
@@ -1162,6 +1164,7 @@
                 <class>curved-mask</class>
                 <class>curved-mask-left</class>
                 <class>curved-mask-right</class>
+                <class>lightbox</class>
                 <class>hero-image</class>
                 <class>framed</class>
                 <class>icon</class>
